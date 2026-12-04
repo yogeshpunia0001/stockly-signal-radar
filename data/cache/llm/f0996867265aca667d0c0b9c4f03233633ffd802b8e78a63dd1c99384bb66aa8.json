@@ -1,0 +1,10 @@
+{
+  "signals": [
+    {
+      "signal_id": "excess_inventory_and_shortages_coexist",
+      "evidence_quote": "Our dependence on selling to distributors and integrators increases the complexity of managing our supply chain and may result in excess inventory or inventory shortages.",
+      "confidence": 0.9,
+      "rationale": "The text explicitly highlights that supply chain complexity results in both excess inventory and inventory shortages coexisting."
+    }
+  ]
+}

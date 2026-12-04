@@ -1,0 +1,16 @@
+{
+  "signals": [
+    {
+      "signal_id": "manual_daily_shortage_reports",
+      "evidence_quote": "shortage tracking, allocation of constrained components, and clear-to-build readiness, while running the build-by-build Material Readiness process under tight deadlines.",
+      "confidence": 0.9,
+      "rationale": "The role involves shortage tracking and clear-to-build readiness processes under tight deadlines."
+    },
+    {
+      "signal_id": "erp_modernization",
+      "evidence_quote": "improve MRP automation and accuracy in our ERP platform.",
+      "confidence": 0.85,
+      "rationale": "The company highlights improving MRP automation and accuracy within its ERP platform."
+    }
+  ]
+}

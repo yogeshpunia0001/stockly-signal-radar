@@ -1,0 +1,68 @@
+{
+  "source": "greenhouse",
+  "query": {
+    "token": "archer"
+  },
+  "cached_at": "2026-12-04T05:36:09.031515+00:00",
+  "payload": {
+    "jobs": [
+      {
+        "absolute_url": "https://boards.greenhouse.io/archer/jobs/4213164002?gh_jid=4213164002",
+        "data_compliance": [
+          {
+            "type": "gdpr",
+            "requires_consent": false,
+            "requires_processing_consent": false,
+            "requires_retention_consent": false,
+            "retention_period": null,
+            "demographic_data_consent_applies": false
+          }
+        ],
+        "internal_job_id": 4107851002,
+        "location": {
+          "name": "Lemont, IL"
+        },
+        "metadata": [
+          {
+            "id": 12115572002,
+            "name": "Priority to Fill",
+            "value": null,
+            "value_type": "single_select"
+          }
+        ],
+        "id": 4213164002,
+        "updated_at": "2026-11-17T12:15:45-05:00",
+        "requisition_id": null,
+        "title": "DVM Student Externship/Preceptorship Program — Archer Veterinary Clinic (Sees Exotics)",
+        "company_name": "Archer Veterinary Clinic",
+        "first_published": "2019-02-15T15:53:46-05:00",
+        "language": "en",
+        "application_deadline": null,
+        "content": "&lt;p&gt;&lt;strong&gt;We&#39;re making an investment in the next generation of veterinary doctors!&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;As part of the professional veterinary curriculum, colleges encourage off-campus educational experiences in practices outside of the teaching hospital. Practical experience in a well-run and contemporary practice can be a valuable component of your veterinary education, preparing you to deliver better care after graduation. Our program is dedicated to contributing to your practice-readiness and to help you hit the ground running after graduation.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Our program structure:&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Our externships are flexible—they can range from two to eight weeks during the year, according to your college curriculum – but are typically two or three weeks in length. Your schedule will include days, evenings and weekends.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;Our externship rotations are designed to allow students, under veterinary supervision, to practice the problem-solving, technical and communication skills that they have acquired during their clinical preparation. Externs are given the opportunity to work alongside our veterinary team and are encouraged to participate in all aspects of patient care.&amp;nbsp;A stipend of $250 per week will be provided.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What you&#39;ll be doing:&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Externs experience the typical caseload of a small animal practice. Under the supervision of your mentor doctor you will gather histories, perform physical examinations, develop diagnostic and therapeutic plans, scrub in to surgery, assist in the management of medical cases, provide wellness care, develop your client communication skills, polish your technical skills and produce appropriate medical records (SOAPs) within the time limits of daily practice.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Who we&#39;re looking for:&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Extern students are expected to be enthusiastic and effective participants in our patient care activities, upholding the professional and ethical standards of our practice. Students participating in the externship program are suggested to review the Veterinary Practice Act in regard to the scope of duties that may be performed, and to be familiar with the type and degree of veterinary supervision that is required. These should be followed carefully in order to protect both yourself and our practice.&lt;/p&gt;\n&lt;p&gt;As a veterinary student extern, we expect you to dress and behave in a professional manner and to meet the expectations that we have of all team members as outlined in our employee handbook.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Requirements:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Be enrolled in an accredited DVM program.&lt;/li&gt;\n&lt;li&gt;You are authorized to work in the United States.&lt;/li&gt;\n&lt;li&gt;You must carry professional liability insurance. AVMA PLIT liability insurance is free for all student members of the AVMA. You may apply for this coverage on their &lt;a href=&quot;http://www.avmaplit.com/products/student-liability/&quot;&gt;website&lt;/a&gt;. Please check to make sure your coverage is current and submit a certificate of coverage with your application.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;About us:&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;As sponsors of the Veterinary Externship Program, we see ourselves to be part of your educational team, providing instruction, mentoring and evaluation of the students who participate. You will be assigned a mentor and work on the learning objectives as defined by your college program or to meet your specific goals. At the end of the externship your mentor will provide a written evaluation of your performance as required by your college program.&lt;/p&gt;\n&lt;p&gt;We look forward to working with you!&lt;/p&gt;",
+        "departments": [
+          {
+            "id": 4012592002,
+            "name": "Externships",
+            "child_ids": [],
+            "parent_id": null
+          }
+        ],
+        "offices": [
+          {
+            "id": 4005333002,
+            "name": "Veterinary Practice Partners",
+            "location": "King Of Prussia, Pennsylvania, United States",
+            "child_ids": [],
+            "parent_id": null
+          }
+        ],
+        "ai_disclaimer": null,
+        "include_ai_disclaimer": null,
+        "ai_opt_out_request_url": null
+      }
+    ],
+    "meta": {
+      "total": 1
+    }
+  }
+}

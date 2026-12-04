@@ -1,0 +1,10 @@
+{
+  "signals": [
+    {
+      "signal_id": "emergency_purchases_expediting",
+      "evidence_quote": "Additionally, as a result of capacity shortages with some of our carriers in Asia, we incurred approximately $4.0 million in additional transportation costs driven by surcharges on shipments and increased market spot rates associated with the use of non-contractual carriers in the third quarter of fiscal 2024.",
+      "confidence": 0.9,
+      "rationale": "The company incurred significant additional transportation costs and market spot rates due to carrier capacity constraints."
+    }
+  ]
+}

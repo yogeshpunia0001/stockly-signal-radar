@@ -1,0 +1,10 @@
+{
+  "signals": [
+    {
+      "signal_id": "manual_daily_shortage_reports",
+      "evidence_quote": "Document and standardize planning processes that currently rely on tribal knowledge and ad-hoc spreadsheets across our senior buyers.",
+      "confidence": 0.9,
+      "rationale": "The mention of processes relying on ad-hoc spreadsheets across buyers highlights manual tracking instead of systematic workflows."
+    }
+  ]
+}

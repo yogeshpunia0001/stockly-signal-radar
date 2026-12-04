@@ -1,0 +1,22 @@
+{
+  "signals": [
+    {
+      "signal_id": "inventory_reduction_mandate_without_service_compromise",
+      "evidence_quote": "Oversee raw material and component inventory levels to support production without overstocking.",
+      "confidence": 0.9,
+      "rationale": "The role requires managing component inventory to support production while avoiding excess stock."
+    },
+    {
+      "signal_id": "frequent_production_schedule_revisions",
+      "evidence_quote": "Manage Master Production Schedule (MPS), capacity planning, and shop floor scheduling in alignment with sales forecasts and inventory targets.",
+      "confidence": 0.8,
+      "rationale": "Managing the Master Production Schedule involves ongoing adjustments to align with changing forecasts and targets."
+    },
+    {
+      "signal_id": "material_shortages_disrupt_production",
+      "evidence_quote": "This role leads all discussions related to supplier capacity constraints and drives suitable allocation of constrains resources.",
+      "confidence": 0.85,
+      "rationale": "Addressing supplier capacity constraints is critical to preventing production delays and disruptions."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "signals": [
+    {
+      "signal_id": "manual_daily_shortage_reports",
+      "evidence_quote": "Partner with Production and Supply Chain on clear-to-build readiness, shortages, inventory and work in process, and recovery plans.",
+      "confidence": 0.9,
+      "rationale": "The role requires managing clear-to-build readiness and shortages, indicating a focus on operational shortage tracking."
+    },
+    {
+      "signal_id": "erp_modernization",
+      "evidence_quote": "Improve planning processes, data quality, and ERP/MRP, MES, spreadsheet, and reporting tools as the organization scales.",
+      "confidence": 0.85,
+      "rationale": "The company is actively looking to improve its ERP/MRP systems, reporting tools, and planning processes during a scaling phase."
+    }
+  ]
+}

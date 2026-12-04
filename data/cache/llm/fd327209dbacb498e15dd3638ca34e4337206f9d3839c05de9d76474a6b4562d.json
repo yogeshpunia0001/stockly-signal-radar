@@ -1,0 +1,10 @@
+{
+  "signals": [
+    {
+      "signal_id": "manual_daily_shortage_reports",
+      "evidence_quote": "Actively manage Clear to Build processes, owning shortage resolution and collaborating cross-functionally to unblock constraints",
+      "confidence": 0.85,
+      "rationale": "The role requires managing Clear to Build processes and shortage resolution, which directly relates to tracking and resolving material shortages."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "signals": [
+    {
+      "signal_id": "material_shortages_disrupt_production",
+      "evidence_quote": "market acceptance of the Company\u2019s products, shortages in components, production delays due to performance quality issues with outsourced components",
+      "confidence": 0.9,
+      "rationale": "The company explicitly mentions component shortages and production delays from outsourced parts."
+    }
+  ]
+}

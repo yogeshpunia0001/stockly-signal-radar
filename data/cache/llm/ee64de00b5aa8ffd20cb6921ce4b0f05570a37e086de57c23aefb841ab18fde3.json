@@ -1,0 +1,16 @@
+{
+  "signals": [
+    {
+      "signal_id": "increasing_product_variety",
+      "evidence_quote": "derive material demand from complex multi-level Bills of Materials (BOMs) and schedules",
+      "confidence": 0.8,
+      "rationale": "The role involves managing complex multi-level Bills of Materials, indicating product variety and engineering complexity."
+    },
+    {
+      "signal_id": "erp_modernization",
+      "evidence_quote": "Participate in the development of Materials Requirements Planning (MRP) systems and processes within ERP platforms",
+      "confidence": 0.8,
+      "rationale": "The position involves participating in the development of MRP and ERP systems to increase planning operations automation."
+    }
+  ]
+}

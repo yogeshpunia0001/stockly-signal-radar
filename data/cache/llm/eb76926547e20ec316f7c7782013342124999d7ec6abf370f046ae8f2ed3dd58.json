@@ -1,0 +1,10 @@
+{
+  "signals": [
+    {
+      "signal_id": "supplier_delays_require_manual_order_impact_investigation",
+      "evidence_quote": "This role turns the consensus demand plan into accurate supplier signals and system loads, then works across Capacity Management, Materials Execution, Procurement, Product Management, and suppliers to resolve the near-term decisions that determine whether customer demand can be fulfilled.",
+      "confidence": 0.85,
+      "rationale": "The role requires active cross-functional coordination between procurement, materials, and suppliers to resolve near-term fulfillment issues and manage execution impacts."
+    }
+  ]
+}

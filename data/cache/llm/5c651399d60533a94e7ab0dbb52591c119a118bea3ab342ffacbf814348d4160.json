@@ -1,0 +1,10 @@
+{
+  "signals": [
+    {
+      "signal_id": "erp_modernization",
+      "evidence_quote": "Maintain static safety stock spreadsheets and update MRP parameters in NetSuite.",
+      "confidence": 0.9,
+      "rationale": "The mention of updating MRP parameters in NetSuite indicates the use of an ERP/MRP system for planning."
+    }
+  ]
+}

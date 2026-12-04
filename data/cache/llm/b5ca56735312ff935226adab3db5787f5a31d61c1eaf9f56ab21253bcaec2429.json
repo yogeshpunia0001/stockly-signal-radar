@@ -1,0 +1,10 @@
+{
+  "signals": [
+    {
+      "signal_id": "material_shortages_disrupt_production",
+      "evidence_quote": "the effects of rising costs and availability of raw fruit and vegetables, steel, ingredients, packaging, other raw materials, distribution and labor;",
+      "confidence": 0.8,
+      "rationale": "The text explicitly highlights material availability risks for raw fruit, vegetables, steel, and packaging which can disrupt manufacturing operations."
+    }
+  ]
+}

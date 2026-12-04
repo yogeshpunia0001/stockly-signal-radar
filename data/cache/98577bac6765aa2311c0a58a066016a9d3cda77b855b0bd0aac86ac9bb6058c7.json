@@ -1,0 +1,83 @@
+{
+  "source": "adzuna",
+  "query": {
+    "what": "materials manager shortage MRP",
+    "results_per_page": 25,
+    "country": "us"
+  },
+  "cached_at": "2026-12-04T05:37:09.187894+00:00",
+  "payload": {
+    "mean": 120000,
+    "results": [
+      {
+        "latitude": 37.353966,
+        "salary_is_predicted": "0",
+        "id": "5850968744",
+        "longitude": -121.952999,
+        "location": {
+          "area": [
+            "US",
+            "California",
+            "Santa Clara County",
+            "Santa Clara"
+          ],
+          "display_name": "Santa Clara, Santa Clara County",
+          "__CLASS__": "Adzuna::API::Response::Location"
+        },
+        "salary_max": 139000,
+        "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTg1MDk2ODc0NCIsInMiOiJGaVpqdjZUdjhSR25yS0hQanotdld3In0.P4RTvGXFoyn_AsNCERxDkjQXNs1nrGtLO8HpO7R7xu0",
+        "created": "2026-08-21T07:40:59Z",
+        "description": "Who We Are Applied Materials is the global leader in materials science and engineering solutions that are at the foundation of virtually every new semiconductor chip and advanced display in the world. The equipment that we create and service is essential to advancing AI and accelerating the commercialization of next-generation semiconductor chips. Join us and push the boundaries of materials science and engineering in a company at the foundation of the electronics industry. The work we do toget…",
+        "category": {
+          "tag": "engineering-jobs",
+          "label": "Engineering Jobs",
+          "__CLASS__": "Adzuna::API::Response::Category"
+        },
+        "title": "Project Status Manager - B3",
+        "salary_min": 101000,
+        "company": {
+          "__CLASS__": "Adzuna::API::Response::Company",
+          "display_name": "Applied Materials"
+        },
+        "redirect_url": "https://www.adzuna.com/details/5850968744?utm_medium=api&utm_source=1c4aa713",
+        "contract_time": "full_time",
+        "__CLASS__": "Adzuna::API::Response::Job"
+      },
+      {
+        "__CLASS__": "Adzuna::API::Response::Job",
+        "description": "Opportunity : Lead and transform the end-to-end supply chain for a purpose-driven manufacturer Help Us Lift Lives Harmar Mobility manufactures vehicle lifts and accessibility products that help people with mobility challenges maintain their independence and keep making meaningful memories. Our purpose is simple: We Lift Lives - for our customers, our team, our dealers, and the communities we serve. We are seeking a Director of Supply Chain who can think strategically, lead decisively, and stay …",
+        "created": "2026-08-22T23:46:15Z",
+        "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTg1MzI3ODkwOCIsInMiOiJGaVpqdjZUdjhSR25yS0hQanotdld3In0.EIIaN-6yhEwMQpQpd4jmtDK3_olTD9GYu00vEWjuSAw",
+        "redirect_url": "https://www.adzuna.com/details/5853278908?utm_medium=api&utm_source=1c4aa713",
+        "company": {
+          "__CLASS__": "Adzuna::API::Response::Company",
+          "display_name": "Harmar Mobility"
+        },
+        "salary_max": 123875.66,
+        "location": {
+          "display_name": "Tallevast, Manatee County",
+          "area": [
+            "US",
+            "Florida",
+            "Manatee County",
+            "Tallevast"
+          ],
+          "__CLASS__": "Adzuna::API::Response::Location"
+        },
+        "salary_min": 123875.66,
+        "longitude": -82.528321,
+        "id": "5853278908",
+        "salary_is_predicted": "1",
+        "title": "Director of Supply Chain",
+        "latitude": 27.367108,
+        "category": {
+          "__CLASS__": "Adzuna::API::Response::Category",
+          "tag": "engineering-jobs",
+          "label": "Engineering Jobs"
+        }
+      }
+    ],
+    "__CLASS__": "Adzuna::API::Response::JobSearchResults",
+    "count": 2
+  }
+}

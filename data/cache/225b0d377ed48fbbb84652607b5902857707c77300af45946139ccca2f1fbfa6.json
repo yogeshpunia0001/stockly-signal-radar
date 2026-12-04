@@ -1,0 +1,4767 @@
+{
+  "source": "sec_edgar",
+  "query": {
+    "params": {
+      "q": "\"excess inventory\" \"shortages\"",
+      "forms": "10-K,10-Q",
+      "dateRange": "custom",
+      "startdt": "2024-01-01",
+      "enddt": "2026-12-04"
+    }
+  },
+  "cached_at": "2026-12-04T05:41:00.248076+00:00",
+  "payload": {
+    "took": 148,
+    "timed_out": false,
+    "_shards": {
+      "total": 50,
+      "successful": 50,
+      "skipped": 0,
+      "failed": 0
+    },
+    "hits": {
+      "total": {
+        "value": 2551,
+        "relation": "eq"
+      },
+      "max_score": 15.404569,
+      "hits": [
+        {
+          "_index": "edgar_file",
+          "_id": "0001410578-25-000872:mbly-20250329x10q.htm",
+          "_score": 15.404569,
+          "_source": {
+            "ciks": [
+              "0001910139"
+            ],
+            "period_ending": "2025-03-29",
+            "file_num": [
+              "001-41541"
+            ],
+            "display_names": [
+              "Mobileye Global Inc.  (MBLY)  (CIK 0001910139)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2025-04-24",
+            "biz_states": [],
+            "sics": [
+              "7372"
+            ],
+            "form": "10-Q",
+            "adsh": "0001410578-25-000872",
+            "film_num": [
+              "25867638"
+            ],
+            "biz_locations": [
+              "Jerusalem"
+            ],
+            "file_type": "10-Q",
+            "file_description": "10-Q",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001410578-24-000632:mbly-20240330x10q.htm",
+          "_score": 15.283669,
+          "_source": {
+            "ciks": [
+              "0001910139"
+            ],
+            "period_ending": "2024-03-30",
+            "file_num": [
+              "001-41541"
+            ],
+            "display_names": [
+              "Mobileye Global Inc.  (MBLY)  (CIK 0001910139)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2024-05-08",
+            "biz_states": [
+              "L3"
+            ],
+            "sics": [
+              "7372"
+            ],
+            "form": "10-Q",
+            "adsh": "0001410578-24-000632",
+            "film_num": [
+              "24926563"
+            ],
+            "biz_locations": [
+              "Jerusalem, L3"
+            ],
+            "file_type": "10-Q",
+            "file_description": "10-Q",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001410578-25-001498:mbly-20250628x10q.htm",
+          "_score": 15.217362,
+          "_source": {
+            "ciks": [
+              "0001910139"
+            ],
+            "period_ending": "2025-06-28",
+            "file_num": [
+              "001-41541"
+            ],
+            "display_names": [
+              "Mobileye Global Inc.  (MBLY)  (CIK 0001910139)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2025-07-24",
+            "biz_states": [],
+            "sics": [
+              "7372"
+            ],
+            "form": "10-Q",
+            "adsh": "0001410578-25-001498",
+            "film_num": [
+              "251147068"
+            ],
+            "biz_locations": [
+              "Jerusalem"
+            ],
+            "file_type": "10-Q",
+            "file_description": "10-Q",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001104659-25-101834:mbly-20250927x10q.htm",
+          "_score": 14.795991,
+          "_source": {
+            "ciks": [
+              "0001910139"
+            ],
+            "period_ending": "2025-09-27",
+            "file_num": [
+              "001-41541"
+            ],
+            "display_names": [
+              "Mobileye Global Inc.  (MBLY)  (CIK 0001910139)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2025-10-23",
+            "biz_states": [],
+            "sics": [
+              "7372"
+            ],
+            "form": "10-Q",
+            "adsh": "0001104659-25-101834",
+            "film_num": [
+              "251413284"
+            ],
+            "biz_locations": [
+              "Jerusalem"
+            ],
+            "file_type": "10-Q",
+            "file_description": "10-Q",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001410578-24-001171:mbly-20240629x10q.htm",
+          "_score": 14.65251,
+          "_source": {
+            "ciks": [
+              "0001910139"
+            ],
+            "period_ending": "2024-06-29",
+            "file_num": [
+              "001-41541"
+            ],
+            "display_names": [
+              "Mobileye Global Inc.  (MBLY)  (CIK 0001910139)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2024-08-07",
+            "biz_states": [
+              "L3"
+            ],
+            "sics": [
+              "7372"
+            ],
+            "form": "10-Q",
+            "adsh": "0001410578-24-001171",
+            "film_num": [
+              "241184457"
+            ],
+            "biz_locations": [
+              "Jerusalem, L3"
+            ],
+            "file_type": "10-Q",
+            "file_description": "10-Q",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001086222-26-000100:akam10q9302026ex103.htm",
+          "_score": 14.520887,
+          "_source": {
+            "ciks": [
+              "0001086222"
+            ],
+            "period_ending": "2026-09-30",
+            "file_num": [
+              "000-27275"
+            ],
+            "display_names": [
+              "AKAMAI TECHNOLOGIES INC  (AKAM)  (CIK 0001086222)"
+            ],
+            "xsl": null,
+            "sequence": "4",
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2026-11-06",
+            "biz_states": [
+              "MA"
+            ],
+            "sics": [
+              "7389"
+            ],
+            "form": "10-Q",
+            "adsh": "0001086222-26-000100",
+            "film_num": [
+              "261531944"
+            ],
+            "biz_locations": [
+              "Cambridge, MA"
+            ],
+            "file_type": "EX-10.3",
+            "ma_i_individual": null,
+            "file_description": "EX-10.3",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001410578-24-001734:mbly-20240928x10q.htm",
+          "_score": 14.072066,
+          "_source": {
+            "ciks": [
+              "0001910139"
+            ],
+            "period_ending": "2024-09-28",
+            "file_num": [
+              "001-41541"
+            ],
+            "display_names": [
+              "Mobileye Global Inc.  (MBLY)  (CIK 0001910139)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2024-10-31",
+            "biz_states": [
+              "L3"
+            ],
+            "sics": [
+              "7372"
+            ],
+            "form": "10-Q",
+            "adsh": "0001410578-24-001734",
+            "film_num": [
+              "241415849"
+            ],
+            "biz_locations": [
+              "Jerusalem, L3"
+            ],
+            "file_type": "10-Q",
+            "file_description": "10-Q",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001213900-24-017771:ea0200540-10k_surgecomp.htm",
+          "_score": 13.382927,
+          "_source": {
+            "ciks": [
+              "0000747540"
+            ],
+            "period_ending": "2023-11-30",
+            "file_num": [
+              "000-27688"
+            ],
+            "display_names": [
+              "SURGE COMPONENTS INC  (SPRS)  (CIK 0000747540)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-K"
+            ],
+            "file_date": "2024-02-28",
+            "biz_states": [
+              "NY"
+            ],
+            "sics": [
+              "5065"
+            ],
+            "form": "10-K",
+            "adsh": "0001213900-24-017771",
+            "film_num": [
+              "24690508"
+            ],
+            "biz_locations": [
+              "Deer Park, NY"
+            ],
+            "file_type": "10-K",
+            "file_description": "ANNUAL REPORT",
+            "inc_states": [
+              "NY"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001045810-25-000116:nvda-20250427.htm",
+          "_score": 13.022689,
+          "_source": {
+            "ciks": [
+              "0001045810"
+            ],
+            "period_ending": "2025-04-27",
+            "file_num": [
+              "000-23985"
+            ],
+            "display_names": [
+              "NVIDIA CORP  (NVDA)  (CIK 0001045810)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2025-05-28",
+            "biz_states": [
+              "CA"
+            ],
+            "sics": [
+              "3674"
+            ],
+            "form": "10-Q",
+            "adsh": "0001045810-25-000116",
+            "film_num": [
+              "25995866"
+            ],
+            "biz_locations": [
+              "Santa Clara, CA"
+            ],
+            "file_type": "10-Q",
+            "file_description": "10-Q",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001213900-25-018755:ea0231937-10k_surgecomp.htm",
+          "_score": 12.958536,
+          "_source": {
+            "ciks": [
+              "0000747540"
+            ],
+            "period_ending": "2024-11-30",
+            "file_num": [
+              "000-27688"
+            ],
+            "display_names": [
+              "SURGE COMPONENTS INC  (SPRS)  (CIK 0000747540)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-K"
+            ],
+            "file_date": "2025-02-28",
+            "biz_states": [
+              "NY"
+            ],
+            "sics": [
+              "5065"
+            ],
+            "form": "10-K",
+            "adsh": "0001213900-25-018755",
+            "film_num": [
+              "25689819"
+            ],
+            "biz_locations": [
+              "Deer Park, NY"
+            ],
+            "file_type": "10-K",
+            "file_description": "ANNUAL REPORT",
+            "inc_states": [
+              "NY"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001104659-26-014300:mbly-20251227x10k.htm",
+          "_score": 12.790886,
+          "_source": {
+            "ciks": [
+              "0001910139"
+            ],
+            "period_ending": "2025-12-27",
+            "file_num": [
+              "001-41541"
+            ],
+            "display_names": [
+              "Mobileye Global Inc.  (MBLY)  (CIK 0001910139)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-K"
+            ],
+            "file_date": "2026-02-12",
+            "biz_states": [],
+            "sics": [
+              "7372"
+            ],
+            "form": "10-K",
+            "adsh": "0001104659-26-014300",
+            "film_num": [
+              "26626528"
+            ],
+            "biz_locations": [
+              "Jerusalem"
+            ],
+            "file_type": "10-K",
+            "file_description": "10-K",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001045810-26-000021:nvda-20260125.htm",
+          "_score": 12.751004,
+          "_source": {
+            "ciks": [
+              "0001045810"
+            ],
+            "period_ending": "2026-01-25",
+            "file_num": [
+              "000-23985"
+            ],
+            "display_names": [
+              "NVIDIA CORP  (NVDA)  (CIK 0001045810)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-K"
+            ],
+            "file_date": "2026-02-25",
+            "biz_states": [
+              "CA"
+            ],
+            "sics": [
+              "3674"
+            ],
+            "form": "10-K",
+            "adsh": "0001045810-26-000021",
+            "film_num": [
+              "26679581"
+            ],
+            "biz_locations": [
+              "Santa Clara, CA"
+            ],
+            "file_type": "10-K",
+            "file_description": "10-K",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001410578-25-000127:mbly-20241228x10k.htm",
+          "_score": 12.590354,
+          "_source": {
+            "ciks": [
+              "0001910139"
+            ],
+            "period_ending": "2024-12-28",
+            "file_num": [
+              "001-41541"
+            ],
+            "display_names": [
+              "Mobileye Global Inc.  (MBLY)  (CIK 0001910139)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-K"
+            ],
+            "file_date": "2025-02-13",
+            "biz_states": [
+              "L3"
+            ],
+            "sics": [
+              "7372"
+            ],
+            "form": "10-K",
+            "adsh": "0001410578-25-000127",
+            "film_num": [
+              "25620490"
+            ],
+            "biz_locations": [
+              "Jerusalem, L3"
+            ],
+            "file_type": "10-K",
+            "file_description": "10-K",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001828962-24-000048:crct-20240331.htm",
+          "_score": 12.289741,
+          "_source": {
+            "ciks": [
+              "0001828962"
+            ],
+            "period_ending": "2024-03-31",
+            "file_num": [
+              "001-40257"
+            ],
+            "display_names": [
+              "Cricut, Inc.  (CRCT)  (CIK 0001828962)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2024-05-08",
+            "biz_states": [
+              "UT"
+            ],
+            "sics": [
+              "3559"
+            ],
+            "form": "10-Q",
+            "adsh": "0001828962-24-000048",
+            "film_num": [
+              "24923862"
+            ],
+            "biz_locations": [
+              "South Jordan, UT"
+            ],
+            "file_type": "10-Q",
+            "file_description": "10-Q",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001770787-25-000032:txg-20250331.htm",
+          "_score": 12.266255,
+          "_source": {
+            "ciks": [
+              "0001770787"
+            ],
+            "period_ending": "2025-03-31",
+            "file_num": [
+              "001-39035"
+            ],
+            "display_names": [
+              "10x Genomics, Inc.  (TXG)  (CIK 0001770787)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2025-05-09",
+            "biz_states": [
+              "CA"
+            ],
+            "sics": [
+              "3826"
+            ],
+            "form": "10-Q",
+            "adsh": "0001770787-25-000032",
+            "film_num": [
+              "25927587"
+            ],
+            "biz_locations": [
+              "Pleasanton, CA"
+            ],
+            "file_type": "10-Q",
+            "file_description": "10-Q",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001104659-26-047712:mbly-20260328x10q.htm",
+          "_score": 12.202,
+          "_source": {
+            "ciks": [
+              "0001910139"
+            ],
+            "period_ending": "2026-03-28",
+            "file_num": [
+              "001-41541"
+            ],
+            "display_names": [
+              "Mobileye Global Inc.  (MBLY)  (CIK 0001910139)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2026-04-23",
+            "biz_states": [],
+            "sics": [
+              "7372"
+            ],
+            "form": "10-Q",
+            "adsh": "0001104659-26-047712",
+            "film_num": [
+              "26888859"
+            ],
+            "biz_locations": [
+              "Jerusalem"
+            ],
+            "file_type": "10-Q",
+            "file_description": "10-Q",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001140361-26-010409:ef20060524_10k.htm",
+          "_score": 12.141472,
+          "_source": {
+            "ciks": [
+              "0001639300"
+            ],
+            "period_ending": "2026-01-31",
+            "file_num": [
+              "001-37501"
+            ],
+            "display_names": [
+              "Ollie's Bargain Outlet Holdings, Inc.  (OLLI)  (CIK 0001639300)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-K"
+            ],
+            "file_date": "2026-03-19",
+            "biz_states": [
+              "PA"
+            ],
+            "sics": [
+              "5331"
+            ],
+            "form": "10-K",
+            "adsh": "0001140361-26-010409",
+            "film_num": [
+              "26774472"
+            ],
+            "biz_locations": [
+              "Harrisburg, PA"
+            ],
+            "file_type": "10-K",
+            "file_description": "10-K",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001262039-24-000020:ftnt-20240331.htm",
+          "_score": 12.119708,
+          "_source": {
+            "ciks": [
+              "0001262039"
+            ],
+            "period_ending": "2024-03-31",
+            "file_num": [
+              "001-34511"
+            ],
+            "display_names": [
+              "Fortinet, Inc.  (FTNT)  (CIK 0001262039)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2024-05-06",
+            "biz_states": [
+              "CA"
+            ],
+            "sics": [
+              "3577"
+            ],
+            "form": "10-Q",
+            "adsh": "0001262039-24-000020",
+            "film_num": [
+              "24918082"
+            ],
+            "biz_locations": [
+              "Sunnyvale, CA"
+            ],
+            "file_type": "10-Q",
+            "file_description": "FORM 10-Q",
+            "inc_states": [],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000950170-24-032168:cmbm-20231231.htm",
+          "_score": 11.941469,
+          "_source": {
+            "ciks": [
+              "0001738177"
+            ],
+            "period_ending": "2023-12-31",
+            "file_num": [
+              "001-38952"
+            ],
+            "display_names": [
+              "Cambium Networks Corp  (CMBM)  (CIK 0001738177)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-K"
+            ],
+            "file_date": "2024-03-15",
+            "biz_states": [
+              "E9"
+            ],
+            "sics": [
+              "3663"
+            ],
+            "form": "10-K",
+            "adsh": "0000950170-24-032168",
+            "film_num": [
+              "24754701"
+            ],
+            "biz_locations": [
+              "Grand Cayman, E9"
+            ],
+            "file_type": "10-K",
+            "file_description": "10-K",
+            "inc_states": [
+              "E9"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001140361-25-010065:ef20039038_10k.htm",
+          "_score": 11.895872,
+          "_source": {
+            "ciks": [
+              "0001017303"
+            ],
+            "period_ending": "2024-12-31",
+            "file_num": [
+              "000-21121"
+            ],
+            "display_names": [
+              "TRANSACT TECHNOLOGIES INC  (TACT)  (CIK 0001017303)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-K"
+            ],
+            "file_date": "2025-03-24",
+            "biz_states": [
+              "CT"
+            ],
+            "sics": [
+              "3577"
+            ],
+            "form": "10-K",
+            "adsh": "0001140361-25-010065",
+            "film_num": [
+              "25765182"
+            ],
+            "biz_locations": [
+              "Hamden, CT"
+            ],
+            "file_type": "10-K",
+            "file_description": "FORM 10-K FOR THE YEAR ENDED DECEMBER 31, 2024",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001140361-24-013040:ef20015290_10k.htm",
+          "_score": 11.782476,
+          "_source": {
+            "ciks": [
+              "0001017303"
+            ],
+            "period_ending": "2023-12-31",
+            "file_num": [
+              "000-21121"
+            ],
+            "display_names": [
+              "TRANSACT TECHNOLOGIES INC  (TACT)  (CIK 0001017303)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-K"
+            ],
+            "file_date": "2024-03-13",
+            "biz_states": [
+              "CT"
+            ],
+            "sics": [
+              "3577"
+            ],
+            "form": "10-K",
+            "adsh": "0001140361-24-013040",
+            "film_num": [
+              "24746900"
+            ],
+            "biz_locations": [
+              "Hamden, CT"
+            ],
+            "file_type": "10-K",
+            "file_description": "FORM 10K FOR THE YEAR ENDED DECEMBER 31, 2023",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001045810-25-000230:nvda-20251026.htm",
+          "_score": 11.752451,
+          "_source": {
+            "ciks": [
+              "0001045810"
+            ],
+            "period_ending": "2025-10-26",
+            "file_num": [
+              "000-23985"
+            ],
+            "display_names": [
+              "NVIDIA CORP  (NVDA)  (CIK 0001045810)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2025-11-19",
+            "biz_states": [
+              "CA"
+            ],
+            "sics": [
+              "3674"
+            ],
+            "form": "10-Q",
+            "adsh": "0001045810-25-000230",
+            "film_num": [
+              "251499810"
+            ],
+            "biz_locations": [
+              "Santa Clara, CA"
+            ],
+            "file_type": "10-Q",
+            "file_description": "10-Q",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001045810-26-000052:nvda-20260426.htm",
+          "_score": 11.74453,
+          "_source": {
+            "ciks": [
+              "0001045810"
+            ],
+            "period_ending": "2026-04-26",
+            "file_num": [
+              "000-23985"
+            ],
+            "display_names": [
+              "NVIDIA CORP  (NVDA)  (CIK 0001045810)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2026-05-20",
+            "biz_states": [
+              "CA"
+            ],
+            "sics": [
+              "3674"
+            ],
+            "form": "10-Q",
+            "adsh": "0001045810-26-000052",
+            "film_num": [
+              "261004576"
+            ],
+            "biz_locations": [
+              "Santa Clara, CA"
+            ],
+            "file_type": "10-Q",
+            "file_description": "10-Q",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000827054-26-000038:mchp-20260630.htm",
+          "_score": 11.740453,
+          "_source": {
+            "ciks": [
+              "0000827054"
+            ],
+            "period_ending": "2026-06-30",
+            "file_num": [
+              "001-42569"
+            ],
+            "display_names": [
+              "MICROCHIP TECHNOLOGY INC  (MCHP, MCHPP)  (CIK 0000827054)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2026-08-06",
+            "biz_states": [
+              "AZ"
+            ],
+            "sics": [
+              "3674"
+            ],
+            "form": "10-Q",
+            "adsh": "0000827054-26-000038",
+            "film_num": [
+              "261249472"
+            ],
+            "biz_locations": [
+              "Chandler, AZ"
+            ],
+            "file_type": "10-Q",
+            "file_description": "10-Q",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001262039-24-000037:ftnt-20240630.htm",
+          "_score": 11.694757,
+          "_source": {
+            "ciks": [
+              "0001262039"
+            ],
+            "period_ending": "2024-06-30",
+            "file_num": [
+              "001-34511"
+            ],
+            "display_names": [
+              "Fortinet, Inc.  (FTNT)  (CIK 0001262039)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2024-08-08",
+            "biz_states": [
+              "CA"
+            ],
+            "sics": [
+              "3577"
+            ],
+            "form": "10-Q",
+            "adsh": "0001262039-24-000037",
+            "film_num": [
+              "241185217"
+            ],
+            "biz_locations": [
+              "Sunnyvale, CA"
+            ],
+            "file_type": "10-Q",
+            "file_description": "FORM 10-Q",
+            "inc_states": [],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000950170-24-011840:sono-20231230.htm",
+          "_score": 11.563675,
+          "_source": {
+            "ciks": [
+              "0001314727"
+            ],
+            "period_ending": "2023-12-30",
+            "file_num": [
+              "001-38603"
+            ],
+            "display_names": [
+              "Sonos Inc  (SONO)  (CIK 0001314727)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2024-02-07",
+            "biz_states": [
+              "CA"
+            ],
+            "sics": [
+              "3651"
+            ],
+            "form": "10-Q",
+            "adsh": "0000950170-24-011840",
+            "film_num": [
+              "24601504"
+            ],
+            "biz_locations": [
+              "Santa Barbara, CA"
+            ],
+            "file_type": "10-Q",
+            "file_description": "10-Q",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001397187-25-000027:lulu-20250504.htm",
+          "_score": 11.554206,
+          "_source": {
+            "ciks": [
+              "0001397187"
+            ],
+            "period_ending": "2025-05-04",
+            "file_num": [
+              "001-33608"
+            ],
+            "display_names": [
+              "lululemon athletica inc.  (LULU)  (CIK 0001397187)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2025-06-05",
+            "biz_states": [
+              "A1"
+            ],
+            "sics": [
+              "2300"
+            ],
+            "form": "10-Q",
+            "adsh": "0001397187-25-000027",
+            "film_num": [
+              "251027244"
+            ],
+            "biz_locations": [
+              "Vancouver, A1"
+            ],
+            "file_type": "10-Q",
+            "file_description": "10-Q",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001397187-24-000024:lulu-20240428.htm",
+          "_score": 11.4847355,
+          "_source": {
+            "ciks": [
+              "0001397187"
+            ],
+            "period_ending": "2024-04-28",
+            "file_num": [
+              "001-33608"
+            ],
+            "display_names": [
+              "lululemon athletica inc.  (LULU)  (CIK 0001397187)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2024-06-05",
+            "biz_states": [
+              "A1"
+            ],
+            "sics": [
+              "2300"
+            ],
+            "form": "10-Q",
+            "adsh": "0001397187-24-000024",
+            "film_num": [
+              "241022153"
+            ],
+            "biz_locations": [
+              "Vancouver, A1"
+            ],
+            "file_type": "10-Q",
+            "file_description": "10-Q",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001140361-26-009238:ef20064326_10k.htm",
+          "_score": 11.479642,
+          "_source": {
+            "ciks": [
+              "0001017303"
+            ],
+            "period_ending": "2025-12-31",
+            "file_num": [
+              "000-21121"
+            ],
+            "display_names": [
+              "TRANSACT TECHNOLOGIES INC  (TACT)  (CIK 0001017303)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-K"
+            ],
+            "file_date": "2026-03-12",
+            "biz_states": [
+              "CT"
+            ],
+            "sics": [
+              "3577"
+            ],
+            "form": "10-K",
+            "adsh": "0001140361-26-009238",
+            "film_num": [
+              "26748313"
+            ],
+            "biz_locations": [
+              "Hamden, CT"
+            ],
+            "file_type": "10-K",
+            "file_description": "FORM 10-K FOR THE YEAR ENDED DECEMBER 31, 2025",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001397187-26-000078:lulu-20260503.htm",
+          "_score": 11.427026,
+          "_source": {
+            "ciks": [
+              "0001397187"
+            ],
+            "period_ending": "2026-05-03",
+            "file_num": [
+              "001-33608"
+            ],
+            "display_names": [
+              "lululemon athletica inc.  (LULU)  (CIK 0001397187)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2026-06-04",
+            "biz_states": [
+              "A1"
+            ],
+            "sics": [
+              "2300"
+            ],
+            "form": "10-Q",
+            "adsh": "0001397187-26-000078",
+            "film_num": [
+              "261065071"
+            ],
+            "biz_locations": [
+              "Vancouver, A1"
+            ],
+            "file_type": "10-Q",
+            "file_description": "10-Q",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001140361-24-015681:ef20015294_10k.htm",
+          "_score": 11.424873,
+          "_source": {
+            "ciks": [
+              "0001639300"
+            ],
+            "period_ending": "2024-02-03",
+            "file_num": [
+              "001-37501"
+            ],
+            "display_names": [
+              "Ollie's Bargain Outlet Holdings, Inc.  (OLLI)  (CIK 0001639300)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-K"
+            ],
+            "file_date": "2024-03-27",
+            "biz_states": [
+              "PA"
+            ],
+            "sics": [
+              "5331"
+            ],
+            "form": "10-K",
+            "adsh": "0001140361-24-015681",
+            "film_num": [
+              "24791881"
+            ],
+            "biz_locations": [
+              "Harrisburg, PA"
+            ],
+            "file_type": "10-K",
+            "file_description": "10-K",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001140361-25-010442:ef20040177_10k.htm",
+          "_score": 11.421652,
+          "_source": {
+            "ciks": [
+              "0001639300"
+            ],
+            "period_ending": "2025-02-01",
+            "file_num": [
+              "001-37501"
+            ],
+            "display_names": [
+              "Ollie's Bargain Outlet Holdings, Inc.  (OLLI)  (CIK 0001639300)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-K"
+            ],
+            "file_date": "2025-03-26",
+            "biz_states": [
+              "PA"
+            ],
+            "sics": [
+              "5331"
+            ],
+            "form": "10-K",
+            "adsh": "0001140361-25-010442",
+            "film_num": [
+              "25773698"
+            ],
+            "biz_locations": [
+              "Harrisburg, PA"
+            ],
+            "file_type": "10-K",
+            "file_description": "10-K",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001262039-24-000043:ftnt-20240930.htm",
+          "_score": 11.35713,
+          "_source": {
+            "ciks": [
+              "0001262039"
+            ],
+            "period_ending": "2024-09-30",
+            "file_num": [
+              "001-34511"
+            ],
+            "display_names": [
+              "Fortinet, Inc.  (FTNT)  (CIK 0001262039)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2024-11-08",
+            "biz_states": [
+              "CA"
+            ],
+            "sics": [
+              "3577"
+            ],
+            "form": "10-Q",
+            "adsh": "0001262039-24-000043",
+            "film_num": [
+              "241440411"
+            ],
+            "biz_locations": [
+              "Sunnyvale, CA"
+            ],
+            "file_type": "10-Q",
+            "file_description": "FORM 10-Q",
+            "inc_states": [],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001606757-24-000008:ke-20231231.htm",
+          "_score": 11.309081,
+          "_source": {
+            "ciks": [
+              "0001606757"
+            ],
+            "period_ending": "2023-12-31",
+            "file_num": [
+              "001-36454"
+            ],
+            "display_names": [
+              "Kimball Electronics, Inc.  (KE)  (CIK 0001606757)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2024-02-06",
+            "biz_states": [
+              "IN"
+            ],
+            "sics": [
+              "3672"
+            ],
+            "form": "10-Q",
+            "adsh": "0001606757-24-000008",
+            "film_num": [
+              "24601075"
+            ],
+            "biz_locations": [
+              "Jasper, IN"
+            ],
+            "file_type": "10-Q",
+            "file_description": "KIMBALL ELECTRONICS, INC. FORM 10-Q",
+            "inc_states": [
+              "IN"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001060822-24-000139:cri-20240629.htm",
+          "_score": 11.300106,
+          "_source": {
+            "ciks": [
+              "0001060822"
+            ],
+            "period_ending": "2024-06-29",
+            "file_num": [
+              "001-31829"
+            ],
+            "display_names": [
+              "CARTERS INC  (CRI)  (CIK 0001060822)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2024-07-26",
+            "biz_states": [
+              "GA"
+            ],
+            "sics": [
+              "2300"
+            ],
+            "form": "10-Q",
+            "adsh": "0001060822-24-000139",
+            "film_num": [
+              "241145167"
+            ],
+            "biz_locations": [
+              "Atlanta, GA"
+            ],
+            "file_type": "10-Q",
+            "file_description": "10-Q",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000827054-26-000062:mchp-20260930.htm",
+          "_score": 11.174984,
+          "_source": {
+            "ciks": [
+              "0000827054"
+            ],
+            "period_ending": "2026-09-30",
+            "file_num": [
+              "001-42569"
+            ],
+            "display_names": [
+              "MICROCHIP TECHNOLOGY INC  (MCHP, MCHPP)  (CIK 0000827054)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2026-11-05",
+            "biz_states": [
+              "AZ"
+            ],
+            "sics": [
+              "3674"
+            ],
+            "form": "10-Q",
+            "adsh": "0000827054-26-000062",
+            "film_num": [
+              "261527760"
+            ],
+            "biz_locations": [
+              "Chandler, AZ"
+            ],
+            "file_type": "10-Q",
+            "ma_i_individual": null,
+            "file_description": "10-Q",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000950170-24-053040:ntgr-20240331.htm",
+          "_score": 11.162588,
+          "_source": {
+            "ciks": [
+              "0001122904"
+            ],
+            "period_ending": "2024-03-31",
+            "file_num": [
+              "000-50350"
+            ],
+            "display_names": [
+              "NETGEAR, INC.  (NTGR)  (CIK 0001122904)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2024-05-03",
+            "biz_states": [
+              "CA"
+            ],
+            "sics": [
+              "3661"
+            ],
+            "form": "10-Q",
+            "adsh": "0000950170-24-053040",
+            "film_num": [
+              "24914391"
+            ],
+            "biz_locations": [
+              "San Jose, CA"
+            ],
+            "file_type": "10-Q",
+            "file_description": "10-Q",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001140361-24-049014:jout-20240927.htm",
+          "_score": 11.135738,
+          "_source": {
+            "ciks": [
+              "0000788329"
+            ],
+            "period_ending": "2024-09-27",
+            "file_num": [
+              "000-16255"
+            ],
+            "display_names": [
+              "JOHNSON OUTDOORS INC  (JOUT)  (CIK 0000788329)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-K"
+            ],
+            "file_date": "2024-12-11",
+            "biz_states": [
+              "WI"
+            ],
+            "sics": [
+              "3949"
+            ],
+            "form": "10-K",
+            "adsh": "0001140361-24-049014",
+            "film_num": [
+              "241541324"
+            ],
+            "biz_locations": [
+              "Racine, WI"
+            ],
+            "file_type": "10-K",
+            "file_description": "10-K",
+            "inc_states": [
+              "WI"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000950170-25-062803:ntgr-20250330.htm",
+          "_score": 11.124891,
+          "_source": {
+            "ciks": [
+              "0001122904"
+            ],
+            "period_ending": "2025-03-30",
+            "file_num": [
+              "000-50350"
+            ],
+            "display_names": [
+              "NETGEAR, INC.  (NTGR)  (CIK 0001122904)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2025-05-02",
+            "biz_states": [
+              "CA"
+            ],
+            "sics": [
+              "3661"
+            ],
+            "form": "10-Q",
+            "adsh": "0000950170-25-062803",
+            "film_num": [
+              "25908763"
+            ],
+            "biz_locations": [
+              "San Jose, CA"
+            ],
+            "file_type": "10-Q",
+            "file_description": "10-Q",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001397187-24-000034:lulu-20240728.htm",
+          "_score": 11.123633,
+          "_source": {
+            "ciks": [
+              "0001397187"
+            ],
+            "period_ending": "2024-07-28",
+            "file_num": [
+              "001-33608"
+            ],
+            "display_names": [
+              "lululemon athletica inc.  (LULU)  (CIK 0001397187)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2024-08-29",
+            "biz_states": [
+              "A1"
+            ],
+            "sics": [
+              "2300"
+            ],
+            "form": "10-Q",
+            "adsh": "0001397187-24-000034",
+            "film_num": [
+              "241263916"
+            ],
+            "biz_locations": [
+              "Vancouver, A1"
+            ],
+            "file_type": "10-Q",
+            "file_description": "10-Q",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001050797-25-000088:colm-20250331.htm",
+          "_score": 11.105707,
+          "_source": {
+            "ciks": [
+              "0001050797"
+            ],
+            "period_ending": "2025-03-31",
+            "file_num": [
+              "000-23939"
+            ],
+            "display_names": [
+              "COLUMBIA SPORTSWEAR CO  (COLM)  (CIK 0001050797)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2025-05-08",
+            "biz_states": [
+              "OR"
+            ],
+            "sics": [
+              "2300"
+            ],
+            "form": "10-Q",
+            "adsh": "0001050797-25-000088",
+            "film_num": [
+              "25926217"
+            ],
+            "biz_locations": [
+              "Portland, OR"
+            ],
+            "file_type": "10-Q",
+            "file_description": "10-Q",
+            "inc_states": [
+              "OR"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001213900-24-032766:ea0203458-10q_surge.htm",
+          "_score": 11.081193,
+          "_source": {
+            "ciks": [
+              "0000747540"
+            ],
+            "period_ending": "2024-02-29",
+            "file_num": [
+              "000-27688"
+            ],
+            "display_names": [
+              "SURGE COMPONENTS INC  (SPRS)  (CIK 0000747540)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2024-04-15",
+            "biz_states": [
+              "NY"
+            ],
+            "sics": [
+              "5065"
+            ],
+            "form": "10-Q",
+            "adsh": "0001213900-24-032766",
+            "film_num": [
+              "24843255"
+            ],
+            "biz_locations": [
+              "Deer Park, NY"
+            ],
+            "file_type": "10-Q",
+            "file_description": "QUARTERLY REPORT",
+            "inc_states": [
+              "NY"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001213900-24-061181:ea0209208-10q_surge.htm",
+          "_score": 11.061201,
+          "_source": {
+            "ciks": [
+              "0000747540"
+            ],
+            "period_ending": "2024-05-31",
+            "file_num": [
+              "000-27688"
+            ],
+            "display_names": [
+              "SURGE COMPONENTS INC  (SPRS)  (CIK 0000747540)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2024-07-15",
+            "biz_states": [
+              "NY"
+            ],
+            "sics": [
+              "5065"
+            ],
+            "form": "10-Q",
+            "adsh": "0001213900-24-061181",
+            "film_num": [
+              "241115964"
+            ],
+            "biz_locations": [
+              "Deer Park, NY"
+            ],
+            "file_type": "10-Q",
+            "file_description": "QUARTERLY REPORT",
+            "inc_states": [
+              "NY"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001140361-25-045348:jout-20251003.htm",
+          "_score": 11.06098,
+          "_source": {
+            "ciks": [
+              "0000788329"
+            ],
+            "period_ending": "2025-10-03",
+            "file_num": [
+              "000-16255"
+            ],
+            "display_names": [
+              "JOHNSON OUTDOORS INC  (JOUT)  (CIK 0000788329)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-K"
+            ],
+            "file_date": "2025-12-12",
+            "biz_states": [
+              "WI"
+            ],
+            "sics": [
+              "3949"
+            ],
+            "form": "10-K",
+            "adsh": "0001140361-25-045348",
+            "film_num": [
+              "251567575"
+            ],
+            "biz_locations": [
+              "Racine, WI"
+            ],
+            "file_type": "10-K",
+            "file_description": "10-K",
+            "inc_states": [
+              "WI"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000950170-24-094193:onto-20240629.htm",
+          "_score": 11.053305,
+          "_source": {
+            "ciks": [
+              "0000704532"
+            ],
+            "period_ending": "2024-06-29",
+            "file_num": [
+              "001-39110"
+            ],
+            "display_names": [
+              "ONTO INNOVATION INC.  (ONTO)  (CIK 0000704532)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2024-08-08",
+            "biz_states": [
+              "MA"
+            ],
+            "sics": [
+              "3829"
+            ],
+            "form": "10-Q",
+            "adsh": "0000950170-24-094193",
+            "film_num": [
+              "241189651"
+            ],
+            "biz_locations": [
+              "Wilmington, MA"
+            ],
+            "file_type": "10-Q",
+            "file_description": "10-Q",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000950170-25-066934:onto-20250329.htm",
+          "_score": 11.044597,
+          "_source": {
+            "ciks": [
+              "0000704532"
+            ],
+            "period_ending": "2025-03-29",
+            "file_num": [
+              "001-39110"
+            ],
+            "display_names": [
+              "ONTO INNOVATION INC.  (ONTO)  (CIK 0000704532)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2025-05-08",
+            "biz_states": [
+              "MA"
+            ],
+            "sics": [
+              "3829"
+            ],
+            "form": "10-Q",
+            "adsh": "0000950170-25-066934",
+            "film_num": [
+              "25926047"
+            ],
+            "biz_locations": [
+              "Wilmington, MA"
+            ],
+            "file_type": "10-Q",
+            "file_description": "10-Q",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001045810-24-000029:nvda-20240128.htm",
+          "_score": 11.044355,
+          "_source": {
+            "ciks": [
+              "0001045810"
+            ],
+            "period_ending": "2024-01-28",
+            "file_num": [
+              "000-23985"
+            ],
+            "display_names": [
+              "NVIDIA CORP  (NVDA)  (CIK 0001045810)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-K"
+            ],
+            "file_date": "2024-02-21",
+            "biz_states": [
+              "CA"
+            ],
+            "sics": [
+              "3674"
+            ],
+            "form": "10-K",
+            "adsh": "0001045810-24-000029",
+            "film_num": [
+              "24660316"
+            ],
+            "biz_locations": [
+              "Santa Clara, CA"
+            ],
+            "file_type": "10-K",
+            "file_description": "10-K",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000950170-24-057270:onto-20240330.htm",
+          "_score": 11.037378,
+          "_source": {
+            "ciks": [
+              "0000704532"
+            ],
+            "period_ending": "2024-03-30",
+            "file_num": [
+              "001-39110"
+            ],
+            "display_names": [
+              "ONTO INNOVATION INC.  (ONTO)  (CIK 0000704532)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2024-05-09",
+            "biz_states": [
+              "MA"
+            ],
+            "sics": [
+              "3829"
+            ],
+            "form": "10-Q",
+            "adsh": "0000950170-24-057270",
+            "film_num": [
+              "24931957"
+            ],
+            "biz_locations": [
+              "Wilmington, MA"
+            ],
+            "file_type": "10-Q",
+            "file_description": "10-Q",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000950170-24-089944:ntgr-20240630.htm",
+          "_score": 11.035727,
+          "_source": {
+            "ciks": [
+              "0001122904"
+            ],
+            "period_ending": "2024-06-30",
+            "file_num": [
+              "000-50350"
+            ],
+            "display_names": [
+              "NETGEAR, INC.  (NTGR)  (CIK 0001122904)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2024-08-02",
+            "biz_states": [
+              "CA"
+            ],
+            "sics": [
+              "3661"
+            ],
+            "form": "10-Q",
+            "adsh": "0000950170-24-089944",
+            "film_num": [
+              "241170947"
+            ],
+            "biz_locations": [
+              "San Jose, CA"
+            ],
+            "file_type": "10-Q",
+            "file_description": "10-Q",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001213900-24-087502:ea0217115-10q_surge.htm",
+          "_score": 10.997566,
+          "_source": {
+            "ciks": [
+              "0000747540"
+            ],
+            "period_ending": "2024-08-31",
+            "file_num": [
+              "000-27688"
+            ],
+            "display_names": [
+              "SURGE COMPONENTS INC  (SPRS)  (CIK 0000747540)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2024-10-15",
+            "biz_states": [
+              "NY"
+            ],
+            "sics": [
+              "5065"
+            ],
+            "form": "10-Q",
+            "adsh": "0001213900-24-087502",
+            "film_num": [
+              "241369573"
+            ],
+            "biz_locations": [
+              "Deer Park, NY"
+            ],
+            "file_type": "10-Q",
+            "file_description": "QUARTERLY REPORT",
+            "inc_states": [
+              "NY"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000719733-25-000011:ktcc-20241228.htm",
+          "_score": 10.994204,
+          "_source": {
+            "ciks": [
+              "0000719733"
+            ],
+            "period_ending": "2024-12-28",
+            "file_num": [
+              "000-11559"
+            ],
+            "display_names": [
+              "KEY TRONIC CORP  (KTCC)  (CIK 0000719733)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2025-02-07",
+            "biz_states": [
+              "WA"
+            ],
+            "sics": [
+              "3672"
+            ],
+            "form": "10-Q",
+            "adsh": "0000719733-25-000011",
+            "film_num": [
+              "25601559"
+            ],
+            "biz_locations": [
+              "Spokane, WA"
+            ],
+            "file_type": "10-Q",
+            "file_description": "10-Q",
+            "inc_states": [
+              "WA"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001040161-25-000010:pxlw-20241231.htm",
+          "_score": 10.946244,
+          "_source": {
+            "ciks": [
+              "0001040161"
+            ],
+            "period_ending": "2024-12-31",
+            "file_num": [
+              "000-30269"
+            ],
+            "display_names": [
+              "PIXELWORKS, INC  (PXLW)  (CIK 0001040161)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-K"
+            ],
+            "file_date": "2025-03-13",
+            "biz_states": [
+              "OR"
+            ],
+            "sics": [
+              "3674"
+            ],
+            "form": "10-K",
+            "adsh": "0001040161-25-000010",
+            "film_num": [
+              "25735695"
+            ],
+            "biz_locations": [
+              "Portland, OR"
+            ],
+            "file_type": "10-K",
+            "file_description": "FORM 10-K",
+            "inc_states": [
+              "OR"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001050797-24-000129:colm-20240630.htm",
+          "_score": 10.944127,
+          "_source": {
+            "ciks": [
+              "0001050797"
+            ],
+            "period_ending": "2024-06-30",
+            "file_num": [
+              "000-23939"
+            ],
+            "display_names": [
+              "COLUMBIA SPORTSWEAR CO  (COLM)  (CIK 0001050797)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2024-08-01",
+            "biz_states": [
+              "OR"
+            ],
+            "sics": [
+              "2300"
+            ],
+            "form": "10-Q",
+            "adsh": "0001050797-24-000129",
+            "film_num": [
+              "241167002"
+            ],
+            "biz_locations": [
+              "Portland, OR"
+            ],
+            "file_type": "10-Q",
+            "file_description": "10-Q",
+            "inc_states": [
+              "OR"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001040161-24-000010:pxlw-20231231.htm",
+          "_score": 10.938143,
+          "_source": {
+            "ciks": [
+              "0001040161"
+            ],
+            "period_ending": "2023-12-31",
+            "file_num": [
+              "000-30269"
+            ],
+            "display_names": [
+              "PIXELWORKS, INC  (PXLW)  (CIK 0001040161)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-K"
+            ],
+            "file_date": "2024-03-13",
+            "biz_states": [
+              "OR"
+            ],
+            "sics": [
+              "3674"
+            ],
+            "form": "10-K",
+            "adsh": "0001040161-24-000010",
+            "film_num": [
+              "24746586"
+            ],
+            "biz_locations": [
+              "Portland, OR"
+            ],
+            "file_type": "10-K",
+            "file_description": "FORM 10-K",
+            "inc_states": [
+              "OR"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001045810-25-000023:nvda-20250126.htm",
+          "_score": 10.938044,
+          "_source": {
+            "ciks": [
+              "0001045810"
+            ],
+            "period_ending": "2025-01-26",
+            "file_num": [
+              "000-23985"
+            ],
+            "display_names": [
+              "NVIDIA CORP  (NVDA)  (CIK 0001045810)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-K"
+            ],
+            "file_date": "2025-02-26",
+            "biz_states": [
+              "CA"
+            ],
+            "sics": [
+              "3674"
+            ],
+            "form": "10-K",
+            "adsh": "0001045810-25-000023",
+            "film_num": [
+              "25670928"
+            ],
+            "biz_locations": [
+              "Santa Clara, CA"
+            ],
+            "file_type": "10-K",
+            "file_description": "10-K",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001770787-25-000013:txg-20241231.htm",
+          "_score": 10.934635,
+          "_source": {
+            "ciks": [
+              "0001770787"
+            ],
+            "period_ending": "2024-12-31",
+            "file_num": [
+              "001-39035"
+            ],
+            "display_names": [
+              "10x Genomics, Inc.  (TXG)  (CIK 0001770787)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-K"
+            ],
+            "file_date": "2025-02-13",
+            "biz_states": [
+              "CA"
+            ],
+            "sics": [
+              "3826"
+            ],
+            "form": "10-K",
+            "adsh": "0001770787-25-000013",
+            "film_num": [
+              "25616454"
+            ],
+            "biz_locations": [
+              "Pleasanton, CA"
+            ],
+            "file_type": "10-K",
+            "file_description": "10-K",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001104659-26-086264:mbly-20260627x10q.htm",
+          "_score": 10.860338,
+          "_source": {
+            "ciks": [
+              "0001910139"
+            ],
+            "period_ending": "2026-06-27",
+            "file_num": [
+              "001-41541"
+            ],
+            "display_names": [
+              "Mobileye Global Inc.  (MBLY)  (CIK 0001910139)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2026-07-23",
+            "biz_states": [],
+            "sics": [
+              "7372"
+            ],
+            "form": "10-Q",
+            "adsh": "0001104659-26-086264",
+            "film_num": [
+              "261197235"
+            ],
+            "biz_locations": [
+              "Jerusalem"
+            ],
+            "file_type": "10-Q",
+            "file_description": "10-Q",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001397187-26-000127:lulu-20260802.htm",
+          "_score": 10.858896,
+          "_source": {
+            "ciks": [
+              "0001397187"
+            ],
+            "period_ending": "2026-08-02",
+            "file_num": [
+              "001-33608"
+            ],
+            "display_names": [
+              "lululemon athletica inc.  (LULU)  (CIK 0001397187)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2026-09-03",
+            "biz_states": [
+              "A1"
+            ],
+            "sics": [
+              "2300"
+            ],
+            "form": "10-Q",
+            "adsh": "0001397187-26-000127",
+            "film_num": [
+              "261358460"
+            ],
+            "biz_locations": [
+              "Vancouver, A1"
+            ],
+            "file_type": "10-Q",
+            "file_description": "10-Q",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001050797-24-000071:colm-20240331.htm",
+          "_score": 10.81528,
+          "_source": {
+            "ciks": [
+              "0001050797"
+            ],
+            "period_ending": "2024-03-31",
+            "file_num": [
+              "000-23939"
+            ],
+            "display_names": [
+              "COLUMBIA SPORTSWEAR CO  (COLM)  (CIK 0001050797)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2024-05-02",
+            "biz_states": [
+              "OR"
+            ],
+            "sics": [
+              "2300"
+            ],
+            "form": "10-Q",
+            "adsh": "0001050797-24-000071",
+            "film_num": [
+              "24909374"
+            ],
+            "biz_locations": [
+              "Portland, OR"
+            ],
+            "file_type": "10-Q",
+            "file_description": "10-Q",
+            "inc_states": [
+              "OR"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001045810-24-000264:nvda-20240728.htm",
+          "_score": 10.80875,
+          "_source": {
+            "ciks": [
+              "0001045810"
+            ],
+            "period_ending": "2024-07-28",
+            "file_num": [
+              "000-23985"
+            ],
+            "display_names": [
+              "NVIDIA CORP  (NVDA)  (CIK 0001045810)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2024-08-28",
+            "biz_states": [
+              "CA"
+            ],
+            "sics": [
+              "3674"
+            ],
+            "form": "10-Q",
+            "adsh": "0001045810-24-000264",
+            "film_num": [
+              "241256524"
+            ],
+            "biz_locations": [
+              "Santa Clara, CA"
+            ],
+            "file_type": "10-Q",
+            "file_description": "10-Q",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001045810-24-000316:nvda-20241027.htm",
+          "_score": 10.792643,
+          "_source": {
+            "ciks": [
+              "0001045810"
+            ],
+            "period_ending": "2024-10-27",
+            "file_num": [
+              "000-23985"
+            ],
+            "display_names": [
+              "NVIDIA CORP  (NVDA)  (CIK 0001045810)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2024-11-20",
+            "biz_states": [
+              "CA"
+            ],
+            "sics": [
+              "3674"
+            ],
+            "form": "10-Q",
+            "adsh": "0001045810-24-000316",
+            "film_num": [
+              "241480830"
+            ],
+            "biz_locations": [
+              "Santa Clara, CA"
+            ],
+            "file_type": "10-Q",
+            "file_description": "10-Q",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001397187-25-000055:lulu-20251102.htm",
+          "_score": 10.785833,
+          "_source": {
+            "ciks": [
+              "0001397187"
+            ],
+            "period_ending": "2025-11-02",
+            "file_num": [
+              "001-33608"
+            ],
+            "display_names": [
+              "lululemon athletica inc.  (LULU)  (CIK 0001397187)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2025-12-11",
+            "biz_states": [
+              "A1"
+            ],
+            "sics": [
+              "2300"
+            ],
+            "form": "10-Q",
+            "adsh": "0001397187-25-000055",
+            "film_num": [
+              "251565086"
+            ],
+            "biz_locations": [
+              "Vancouver, A1"
+            ],
+            "file_type": "10-Q",
+            "file_description": "10-Q",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001193125-26-253198:amba-20260430.htm",
+          "_score": 10.750683,
+          "_source": {
+            "ciks": [
+              "0001280263"
+            ],
+            "period_ending": "2026-04-30",
+            "file_num": [
+              "001-35667"
+            ],
+            "display_names": [
+              "AMBARELLA INC  (AMBA)  (CIK 0001280263)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2026-06-02",
+            "biz_states": [
+              "CA"
+            ],
+            "sics": [
+              "3674"
+            ],
+            "form": "10-Q",
+            "adsh": "0001193125-26-253198",
+            "film_num": [
+              "261055186"
+            ],
+            "biz_locations": [
+              "Santa Clara, CA"
+            ],
+            "file_type": "10-Q",
+            "file_description": "10-Q",
+            "inc_states": [],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001193125-26-383365:amba-20260731.htm",
+          "_score": 10.74472,
+          "_source": {
+            "ciks": [
+              "0001280263"
+            ],
+            "period_ending": "2026-07-31",
+            "file_num": [
+              "001-35667"
+            ],
+            "display_names": [
+              "AMBARELLA INC  (AMBA)  (CIK 0001280263)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2026-09-04",
+            "biz_states": [
+              "CA"
+            ],
+            "sics": [
+              "3674"
+            ],
+            "form": "10-Q",
+            "adsh": "0001193125-26-383365",
+            "film_num": [
+              "261361516"
+            ],
+            "biz_locations": [
+              "Santa Clara, CA"
+            ],
+            "file_type": "10-Q",
+            "file_description": "10-Q",
+            "inc_states": [],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000950170-24-027341:airg-20231231.htm",
+          "_score": 10.7373905,
+          "_source": {
+            "ciks": [
+              "0001272842"
+            ],
+            "period_ending": "2023-12-31",
+            "file_num": [
+              "001-37851"
+            ],
+            "display_names": [
+              "AIRGAIN INC  (AIRG)  (CIK 0001272842)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-K"
+            ],
+            "file_date": "2024-03-06",
+            "biz_states": [
+              "CA"
+            ],
+            "sics": [
+              "3663"
+            ],
+            "form": "10-K",
+            "adsh": "0000950170-24-027341",
+            "film_num": [
+              "24727129"
+            ],
+            "biz_locations": [
+              "San Diego, CA"
+            ],
+            "file_type": "10-K",
+            "file_description": "10-K",
+            "inc_states": [],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001314727-24-000009:sono-20240330.htm",
+          "_score": 10.722397,
+          "_source": {
+            "ciks": [
+              "0001314727"
+            ],
+            "period_ending": "2024-03-30",
+            "file_num": [
+              "001-38603"
+            ],
+            "display_names": [
+              "Sonos Inc  (SONO)  (CIK 0001314727)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2024-05-08",
+            "biz_states": [
+              "CA"
+            ],
+            "sics": [
+              "3651"
+            ],
+            "form": "10-Q",
+            "adsh": "0001314727-24-000009",
+            "film_num": [
+              "24923519"
+            ],
+            "biz_locations": [
+              "Santa Barbara, CA"
+            ],
+            "file_type": "10-Q",
+            "file_description": "10-Q",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000950170-25-101450:ntgr-20250629.htm",
+          "_score": 10.712373,
+          "_source": {
+            "ciks": [
+              "0001122904"
+            ],
+            "period_ending": "2025-06-29",
+            "file_num": [
+              "000-50350"
+            ],
+            "display_names": [
+              "NETGEAR, INC.  (NTGR)  (CIK 0001122904)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2025-08-01",
+            "biz_states": [
+              "CA"
+            ],
+            "sics": [
+              "3661"
+            ],
+            "form": "10-Q",
+            "adsh": "0000950170-25-101450",
+            "film_num": [
+              "251176567"
+            ],
+            "biz_locations": [
+              "San Jose, CA"
+            ],
+            "file_type": "10-Q",
+            "file_description": "10-Q",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000950170-24-021415:crsr-20231231.htm",
+          "_score": 10.697058,
+          "_source": {
+            "ciks": [
+              "0001743759"
+            ],
+            "period_ending": "2023-12-31",
+            "file_num": [
+              "001-39533"
+            ],
+            "display_names": [
+              "Corsair Gaming, Inc.  (CRSR)  (CIK 0001743759)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-K"
+            ],
+            "file_date": "2024-02-27",
+            "biz_states": [
+              "CA"
+            ],
+            "sics": [
+              "3577"
+            ],
+            "form": "10-K",
+            "adsh": "0000950170-24-021415",
+            "film_num": [
+              "24688600"
+            ],
+            "biz_locations": [
+              "Milpitas, CA"
+            ],
+            "file_type": "10-K",
+            "file_description": "10-K",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000950170-24-119668:onto-20240928.htm",
+          "_score": 10.69696,
+          "_source": {
+            "ciks": [
+              "0000704532"
+            ],
+            "period_ending": "2024-09-28",
+            "file_num": [
+              "001-39110"
+            ],
+            "display_names": [
+              "ONTO INNOVATION INC.  (ONTO)  (CIK 0000704532)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2024-10-31",
+            "biz_states": [
+              "MA"
+            ],
+            "sics": [
+              "3829"
+            ],
+            "form": "10-Q",
+            "adsh": "0000950170-24-119668",
+            "film_num": [
+              "241416290"
+            ],
+            "biz_locations": [
+              "Wilmington, MA"
+            ],
+            "file_type": "10-Q",
+            "file_description": "10-Q",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000950170-24-120104:ntgr-20240929.htm",
+          "_score": 10.692129,
+          "_source": {
+            "ciks": [
+              "0001122904"
+            ],
+            "period_ending": "2024-09-29",
+            "file_num": [
+              "000-50350"
+            ],
+            "display_names": [
+              "NETGEAR, INC.  (NTGR)  (CIK 0001122904)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2024-11-01",
+            "biz_states": [
+              "CA"
+            ],
+            "sics": [
+              "3661"
+            ],
+            "form": "10-Q",
+            "adsh": "0000950170-24-120104",
+            "film_num": [
+              "241419401"
+            ],
+            "biz_locations": [
+              "San Jose, CA"
+            ],
+            "file_type": "10-Q",
+            "file_description": "10-Q",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001060822-24-000155:cri-20240928.htm",
+          "_score": 10.689933,
+          "_source": {
+            "ciks": [
+              "0001060822"
+            ],
+            "period_ending": "2024-09-28",
+            "file_num": [
+              "001-31829"
+            ],
+            "display_names": [
+              "CARTERS INC  (CRI)  (CIK 0001060822)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2024-10-25",
+            "biz_states": [
+              "GA"
+            ],
+            "sics": [
+              "2300"
+            ],
+            "form": "10-Q",
+            "adsh": "0001060822-24-000155",
+            "film_num": [
+              "241395703"
+            ],
+            "biz_locations": [
+              "Atlanta, GA"
+            ],
+            "file_type": "10-Q",
+            "file_description": "10-Q",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001397187-25-000039:lulu-20250803.htm",
+          "_score": 10.688225,
+          "_source": {
+            "ciks": [
+              "0001397187"
+            ],
+            "period_ending": "2025-08-03",
+            "file_num": [
+              "001-33608"
+            ],
+            "display_names": [
+              "lululemon athletica inc.  (LULU)  (CIK 0001397187)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2025-09-04",
+            "biz_states": [
+              "A1"
+            ],
+            "sics": [
+              "2300"
+            ],
+            "form": "10-Q",
+            "adsh": "0001397187-25-000039",
+            "film_num": [
+              "251293542"
+            ],
+            "biz_locations": [
+              "Vancouver, A1"
+            ],
+            "file_type": "10-Q",
+            "file_description": "10-Q",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001314727-24-000017:sono-20240629.htm",
+          "_score": 10.684878,
+          "_source": {
+            "ciks": [
+              "0001314727"
+            ],
+            "period_ending": "2024-06-29",
+            "file_num": [
+              "001-38603"
+            ],
+            "display_names": [
+              "Sonos Inc  (SONO)  (CIK 0001314727)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2024-08-08",
+            "biz_states": [
+              "CA"
+            ],
+            "sics": [
+              "3651"
+            ],
+            "form": "10-Q",
+            "adsh": "0001314727-24-000017",
+            "film_num": [
+              "241185357"
+            ],
+            "biz_locations": [
+              "Santa Barbara, CA"
+            ],
+            "file_type": "10-Q",
+            "file_description": "10-Q",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001262039-26-000013:ftnt-20260331.htm",
+          "_score": 10.647795,
+          "_source": {
+            "ciks": [
+              "0001262039"
+            ],
+            "period_ending": "2026-03-31",
+            "file_num": [
+              "001-34511"
+            ],
+            "display_names": [
+              "Fortinet, Inc.  (FTNT)  (CIK 0001262039)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2026-05-08",
+            "biz_states": [
+              "CA"
+            ],
+            "sics": [
+              "3577"
+            ],
+            "form": "10-Q",
+            "adsh": "0001262039-26-000013",
+            "film_num": [
+              "26955443"
+            ],
+            "biz_locations": [
+              "Sunnyvale, CA"
+            ],
+            "file_type": "10-Q",
+            "file_description": "FORM 10-Q",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001641172-25-023986:form10-q.htm",
+          "_score": 10.591846,
+          "_source": {
+            "ciks": [
+              "0001622345"
+            ],
+            "period_ending": "2025-06-30",
+            "file_num": [
+              "001-37960"
+            ],
+            "display_names": [
+              "Polar Power, Inc.  (POLA)  (CIK 0001622345)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2025-08-14",
+            "biz_states": [
+              "CA"
+            ],
+            "sics": [
+              "3690"
+            ],
+            "form": "10-Q",
+            "adsh": "0001641172-25-023986",
+            "film_num": [
+              "251218887"
+            ],
+            "biz_locations": [
+              "Gardena, CA"
+            ],
+            "file_type": "10-Q",
+            "file_description": "10-Q",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000050863-25-000109:intc-20250628.htm",
+          "_score": 10.59183,
+          "_source": {
+            "ciks": [
+              "0000050863"
+            ],
+            "period_ending": "2025-06-28",
+            "file_num": [
+              "000-06217"
+            ],
+            "display_names": [
+              "INTEL CORP  (INTC)  (CIK 0000050863)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2025-07-24",
+            "biz_states": [
+              "CA"
+            ],
+            "sics": [
+              "3674"
+            ],
+            "form": "10-Q",
+            "adsh": "0000050863-25-000109",
+            "film_num": [
+              "251146966"
+            ],
+            "biz_locations": [
+              "Santa Clara, CA"
+            ],
+            "file_type": "10-Q",
+            "file_description": "10-Q",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001104659-26-120226:mbly-20260926x10q.htm",
+          "_score": 10.56671,
+          "_source": {
+            "ciks": [
+              "0001910139"
+            ],
+            "period_ending": "2026-09-26",
+            "file_num": [
+              "001-41541"
+            ],
+            "display_names": [
+              "Mobileye Global Inc.  (MBLY)  (CIK 0001910139)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2026-10-29",
+            "biz_states": [],
+            "sics": [
+              "7372"
+            ],
+            "form": "10-Q",
+            "adsh": "0001104659-26-120226",
+            "film_num": [
+              "261502324"
+            ],
+            "biz_locations": [
+              "Jerusalem"
+            ],
+            "file_type": "10-Q",
+            "ma_i_individual": null,
+            "file_description": "10-Q",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001040161-25-000043:pxlw-20250630.htm",
+          "_score": 10.553039,
+          "_source": {
+            "ciks": [
+              "0001040161"
+            ],
+            "period_ending": "2025-06-30",
+            "file_num": [
+              "000-30269"
+            ],
+            "display_names": [
+              "PIXELWORKS, INC  (PXLW)  (CIK 0001040161)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2025-08-13",
+            "biz_states": [
+              "OR"
+            ],
+            "sics": [
+              "3674"
+            ],
+            "form": "10-Q",
+            "adsh": "0001040161-25-000043",
+            "film_num": [
+              "251211372"
+            ],
+            "biz_locations": [
+              "Portland, OR"
+            ],
+            "file_type": "10-Q",
+            "file_description": "FORM 10-Q",
+            "inc_states": [
+              "OR"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001040161-25-000027:pxlw-20250331.htm",
+          "_score": 10.547255,
+          "_source": {
+            "ciks": [
+              "0001040161"
+            ],
+            "period_ending": "2025-03-31",
+            "file_num": [
+              "000-30269"
+            ],
+            "display_names": [
+              "PIXELWORKS, INC  (PXLW)  (CIK 0001040161)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2025-05-14",
+            "biz_states": [
+              "OR"
+            ],
+            "sics": [
+              "3674"
+            ],
+            "form": "10-Q",
+            "adsh": "0001040161-25-000027",
+            "film_num": [
+              "25945212"
+            ],
+            "biz_locations": [
+              "Portland, OR"
+            ],
+            "file_type": "10-Q",
+            "file_description": "FORM 10-Q",
+            "inc_states": [
+              "OR"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001606757-24-000024:ke-20240630.htm",
+          "_score": 10.547211,
+          "_source": {
+            "ciks": [
+              "0001606757"
+            ],
+            "period_ending": "2024-06-30",
+            "file_num": [
+              "001-36454"
+            ],
+            "display_names": [
+              "Kimball Electronics, Inc.  (KE)  (CIK 0001606757)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-K"
+            ],
+            "file_date": "2024-08-23",
+            "biz_states": [
+              "IN"
+            ],
+            "sics": [
+              "3672"
+            ],
+            "form": "10-K",
+            "adsh": "0001606757-24-000024",
+            "film_num": [
+              "241236345"
+            ],
+            "biz_locations": [
+              "Jasper, IN"
+            ],
+            "file_type": "10-K",
+            "file_description": "KIMBALL ELECTRONICS, INC. FORM 10-K",
+            "inc_states": [
+              "IN"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001628280-26-071199:txg-20260930.htm",
+          "_score": 10.530308,
+          "_source": {
+            "ciks": [
+              "0001770787"
+            ],
+            "period_ending": "2026-09-30",
+            "file_num": [
+              "001-39035"
+            ],
+            "display_names": [
+              "10x Genomics, Inc.  (TXG)  (CIK 0001770787)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2026-11-06",
+            "biz_states": [
+              "CA"
+            ],
+            "sics": [
+              "3826"
+            ],
+            "form": "10-Q",
+            "adsh": "0001628280-26-071199",
+            "film_num": [
+              "261528703"
+            ],
+            "biz_locations": [
+              "Pleasanton, CA"
+            ],
+            "file_type": "10-Q",
+            "ma_i_individual": null,
+            "file_description": "10-Q",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001193125-26-201463:ntgr-20260329.htm",
+          "_score": 10.487751,
+          "_source": {
+            "ciks": [
+              "0001122904"
+            ],
+            "period_ending": "2026-03-29",
+            "file_num": [
+              "000-50350"
+            ],
+            "display_names": [
+              "NETGEAR, INC.  (NTGR)  (CIK 0001122904)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2026-05-01",
+            "biz_states": [
+              "CA"
+            ],
+            "sics": [
+              "3661"
+            ],
+            "form": "10-Q",
+            "adsh": "0001193125-26-201463",
+            "film_num": [
+              "26932749"
+            ],
+            "biz_locations": [
+              "San Jose, CA"
+            ],
+            "file_type": "10-Q",
+            "file_description": "10-Q",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001040161-24-000031:pxlw-20240630.htm",
+          "_score": 10.483185,
+          "_source": {
+            "ciks": [
+              "0001040161"
+            ],
+            "period_ending": "2024-06-30",
+            "file_num": [
+              "000-30269"
+            ],
+            "display_names": [
+              "PIXELWORKS, INC  (PXLW)  (CIK 0001040161)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2024-08-12",
+            "biz_states": [
+              "OR"
+            ],
+            "sics": [
+              "3674"
+            ],
+            "form": "10-Q",
+            "adsh": "0001040161-24-000031",
+            "film_num": [
+              "241196621"
+            ],
+            "biz_locations": [
+              "Portland, OR"
+            ],
+            "file_type": "10-Q",
+            "file_description": "FORM 10-Q",
+            "inc_states": [
+              "OR"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001193125-26-338402:ntgr-20260628.htm",
+          "_score": 10.480843,
+          "_source": {
+            "ciks": [
+              "0001122904"
+            ],
+            "period_ending": "2026-06-28",
+            "file_num": [
+              "000-50350"
+            ],
+            "display_names": [
+              "NETGEAR, INC.  (NTGR)  (CIK 0001122904)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2026-08-06",
+            "biz_states": [
+              "CA"
+            ],
+            "sics": [
+              "3576"
+            ],
+            "form": "10-Q",
+            "adsh": "0001193125-26-338402",
+            "film_num": [
+              "261250287"
+            ],
+            "biz_locations": [
+              "San Jose, CA"
+            ],
+            "file_type": "10-Q",
+            "file_description": "10-Q",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001040161-24-000018:pxlw-20240331.htm",
+          "_score": 10.475103,
+          "_source": {
+            "ciks": [
+              "0001040161"
+            ],
+            "period_ending": "2024-03-31",
+            "file_num": [
+              "000-30269"
+            ],
+            "display_names": [
+              "PIXELWORKS, INC  (PXLW)  (CIK 0001040161)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2024-05-14",
+            "biz_states": [
+              "OR"
+            ],
+            "sics": [
+              "3674"
+            ],
+            "form": "10-Q",
+            "adsh": "0001040161-24-000018",
+            "film_num": [
+              "24945692"
+            ],
+            "biz_locations": [
+              "Portland, OR"
+            ],
+            "file_type": "10-Q",
+            "file_description": "FORM 10-Q",
+            "inc_states": [
+              "OR"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001040161-24-000042:pxlw-20240930.htm",
+          "_score": 10.475103,
+          "_source": {
+            "ciks": [
+              "0001040161"
+            ],
+            "period_ending": "2024-09-30",
+            "file_num": [
+              "000-30269"
+            ],
+            "display_names": [
+              "PIXELWORKS, INC  (PXLW)  (CIK 0001040161)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2024-11-12",
+            "biz_states": [
+              "OR"
+            ],
+            "sics": [
+              "3674"
+            ],
+            "form": "10-Q",
+            "adsh": "0001040161-24-000042",
+            "film_num": [
+              "241449683"
+            ],
+            "biz_locations": [
+              "Portland, OR"
+            ],
+            "file_type": "10-Q",
+            "file_description": "FORM 10-Q",
+            "inc_states": [
+              "OR"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001606757-24-000014:ke-20240331.htm",
+          "_score": 10.454639,
+          "_source": {
+            "ciks": [
+              "0001606757"
+            ],
+            "period_ending": "2024-03-31",
+            "file_num": [
+              "001-36454"
+            ],
+            "display_names": [
+              "Kimball Electronics, Inc.  (KE)  (CIK 0001606757)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2024-05-08",
+            "biz_states": [
+              "IN"
+            ],
+            "sics": [
+              "3672"
+            ],
+            "form": "10-Q",
+            "adsh": "0001606757-24-000014",
+            "film_num": [
+              "24926852"
+            ],
+            "biz_locations": [
+              "Jasper, IN"
+            ],
+            "file_type": "10-Q",
+            "file_description": "KIMBALL ELECTRONICS, INC. FORM 10-Q",
+            "inc_states": [
+              "IN"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001397187-24-000041:lulu-20241027.htm",
+          "_score": 10.426117,
+          "_source": {
+            "ciks": [
+              "0001397187"
+            ],
+            "period_ending": "2024-10-27",
+            "file_num": [
+              "001-33608"
+            ],
+            "display_names": [
+              "lululemon athletica inc.  (LULU)  (CIK 0001397187)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2024-12-05",
+            "biz_states": [
+              "A1"
+            ],
+            "sics": [
+              "2300"
+            ],
+            "form": "10-Q",
+            "adsh": "0001397187-24-000041",
+            "film_num": [
+              "241529256"
+            ],
+            "biz_locations": [
+              "Vancouver, A1"
+            ],
+            "file_type": "10-Q",
+            "file_description": "10-Q",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001045810-24-000124:nvda-20240428.htm",
+          "_score": 10.414194,
+          "_source": {
+            "ciks": [
+              "0001045810"
+            ],
+            "period_ending": "2024-04-28",
+            "file_num": [
+              "000-23985"
+            ],
+            "display_names": [
+              "NVIDIA CORP  (NVDA)  (CIK 0001045810)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2024-05-29",
+            "biz_states": [
+              "CA"
+            ],
+            "sics": [
+              "3674"
+            ],
+            "form": "10-Q",
+            "adsh": "0001045810-24-000124",
+            "film_num": [
+              "24999072"
+            ],
+            "biz_locations": [
+              "Santa Clara, CA"
+            ],
+            "file_type": "10-Q",
+            "file_description": "10-Q",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001262039-25-000011:ftnt-20241231.htm",
+          "_score": 10.385468,
+          "_source": {
+            "ciks": [
+              "0001262039"
+            ],
+            "period_ending": "2024-12-31",
+            "file_num": [
+              "001-34511"
+            ],
+            "display_names": [
+              "Fortinet, Inc.  (FTNT)  (CIK 0001262039)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-K"
+            ],
+            "file_date": "2025-02-21",
+            "biz_states": [
+              "CA"
+            ],
+            "sics": [
+              "3577"
+            ],
+            "form": "10-K",
+            "adsh": "0001262039-25-000011",
+            "film_num": [
+              "25653318"
+            ],
+            "biz_locations": [
+              "Sunnyvale, CA"
+            ],
+            "file_type": "10-K",
+            "file_description": "FORM 10-K",
+            "inc_states": [],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001628280-26-059261:aosl-20260630.htm",
+          "_score": 10.360525,
+          "_source": {
+            "ciks": [
+              "0001387467"
+            ],
+            "period_ending": "2026-06-30",
+            "file_num": [
+              "001-34717"
+            ],
+            "display_names": [
+              "ALPHA & OMEGA SEMICONDUCTOR Ltd  (AOSL)  (CIK 0001387467)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-K"
+            ],
+            "file_date": "2026-08-27",
+            "biz_states": [
+              "CA"
+            ],
+            "sics": [
+              "3674"
+            ],
+            "form": "10-K",
+            "adsh": "0001628280-26-059261",
+            "film_num": [
+              "261330808"
+            ],
+            "biz_locations": [
+              "Sunnyvale, CA"
+            ],
+            "file_type": "10-K",
+            "file_description": "10-K",
+            "inc_states": [],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001262039-25-000017:ftnt-20250331.htm",
+          "_score": 10.311367,
+          "_source": {
+            "ciks": [
+              "0001262039"
+            ],
+            "period_ending": "2025-03-31",
+            "file_num": [
+              "001-34511"
+            ],
+            "display_names": [
+              "Fortinet, Inc.  (FTNT)  (CIK 0001262039)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2025-05-08",
+            "biz_states": [
+              "CA"
+            ],
+            "sics": [
+              "3577"
+            ],
+            "form": "10-Q",
+            "adsh": "0001262039-25-000017",
+            "film_num": [
+              "25927007"
+            ],
+            "biz_locations": [
+              "Sunnyvale, CA"
+            ],
+            "file_type": "10-Q",
+            "file_description": "FORM 10-Q",
+            "inc_states": [],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001493152-26-012988:form10-k.htm",
+          "_score": 10.309323,
+          "_source": {
+            "ciks": [
+              "0002079720"
+            ],
+            "period_ending": "2025-12-31",
+            "file_num": [
+              "001-43043"
+            ],
+            "display_names": [
+              "BUDA JUICE, INC.  (BUDA)  (CIK 0002079720)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-K"
+            ],
+            "file_date": "2026-03-26",
+            "biz_states": [
+              "TX"
+            ],
+            "sics": [
+              "2080"
+            ],
+            "form": "10-K",
+            "adsh": "0001493152-26-012988",
+            "film_num": [
+              "26799327"
+            ],
+            "biz_locations": [
+              "Dallas, TX"
+            ],
+            "file_type": "10-K",
+            "file_description": "10-K",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001262039-24-000014:ftnt-20231231.htm",
+          "_score": 10.278833,
+          "_source": {
+            "ciks": [
+              "0001262039"
+            ],
+            "period_ending": "2023-12-31",
+            "file_num": [
+              "001-34511"
+            ],
+            "display_names": [
+              "Fortinet, Inc.  (FTNT)  (CIK 0001262039)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-K"
+            ],
+            "file_date": "2024-02-26",
+            "biz_states": [
+              "CA"
+            ],
+            "sics": [
+              "3577"
+            ],
+            "form": "10-K",
+            "adsh": "0001262039-24-000014",
+            "film_num": [
+              "24673045"
+            ],
+            "biz_locations": [
+              "Sunnyvale, CA"
+            ],
+            "file_type": "10-K",
+            "file_description": "FORM 10-K",
+            "inc_states": [],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001770787-24-000017:txg-20231231.htm",
+          "_score": 10.270164,
+          "_source": {
+            "ciks": [
+              "0001770787"
+            ],
+            "period_ending": "2023-12-31",
+            "file_num": [
+              "001-39035"
+            ],
+            "display_names": [
+              "10x Genomics, Inc.  (TXG)  (CIK 0001770787)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-K"
+            ],
+            "file_date": "2024-02-15",
+            "biz_states": [
+              "CA"
+            ],
+            "sics": [
+              "3826"
+            ],
+            "form": "10-K",
+            "adsh": "0001770787-24-000017",
+            "film_num": [
+              "24644838"
+            ],
+            "biz_locations": [
+              "Pleasanton, CA"
+            ],
+            "file_type": "10-K",
+            "file_description": "10-K",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001137789-26-000309:stx-20261002.htm",
+          "_score": 10.263996,
+          "_source": {
+            "ciks": [
+              "0001137789"
+            ],
+            "period_ending": "2026-10-02",
+            "file_num": [
+              "001-31560"
+            ],
+            "display_names": [
+              "Seagate Technology Holdings plc  (STX)  (CIK 0001137789)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2026-10-29",
+            "biz_states": [
+              "U0"
+            ],
+            "sics": [
+              "3572"
+            ],
+            "form": "10-Q",
+            "adsh": "0001137789-26-000309",
+            "film_num": [
+              "261501935"
+            ],
+            "biz_locations": [
+              "Singapore, U0"
+            ],
+            "file_type": "10-Q",
+            "ma_i_individual": null,
+            "file_description": "10-Q",
+            "inc_states": [],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001262039-26-000021:ftnt-20260630.htm",
+          "_score": 10.254568,
+          "_source": {
+            "ciks": [
+              "0001262039"
+            ],
+            "period_ending": "2026-06-30",
+            "file_num": [
+              "001-34511"
+            ],
+            "display_names": [
+              "Fortinet, Inc.  (FTNT)  (CIK 0001262039)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2026-07-30",
+            "biz_states": [
+              "CA"
+            ],
+            "sics": [
+              "3577"
+            ],
+            "form": "10-Q",
+            "adsh": "0001262039-26-000021",
+            "film_num": [
+              "261224631"
+            ],
+            "biz_locations": [
+              "Sunnyvale, CA"
+            ],
+            "file_type": "10-Q",
+            "file_description": "FORM 10-Q",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001262039-26-000027:ftnt-20260930.htm",
+          "_score": 10.202513,
+          "_source": {
+            "ciks": [
+              "0001262039"
+            ],
+            "period_ending": "2026-09-30",
+            "file_num": [
+              "001-34511"
+            ],
+            "display_names": [
+              "Fortinet, Inc.  (FTNT)  (CIK 0001262039)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2026-10-30",
+            "biz_states": [
+              "CA"
+            ],
+            "sics": [
+              "3577"
+            ],
+            "form": "10-Q",
+            "adsh": "0001262039-26-000027",
+            "film_num": [
+              "261503177"
+            ],
+            "biz_locations": [
+              "Sunnyvale, CA"
+            ],
+            "file_type": "10-Q",
+            "ma_i_individual": null,
+            "file_description": "FORM 10-Q",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001558370-24-001628:acls-20231231x10k.htm",
+          "_score": 10.156029,
+          "_source": {
+            "ciks": [
+              "0001113232"
+            ],
+            "period_ending": "2023-12-31",
+            "file_num": [
+              "000-30941"
+            ],
+            "display_names": [
+              "AXCELIS TECHNOLOGIES INC  (ACLS)  (CIK 0001113232)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-K"
+            ],
+            "file_date": "2024-02-23",
+            "biz_states": [
+              "MA"
+            ],
+            "sics": [
+              "3559"
+            ],
+            "form": "10-K",
+            "adsh": "0001558370-24-001628",
+            "film_num": [
+              "24672653"
+            ],
+            "biz_locations": [
+              "Beverly, MA"
+            ],
+            "file_type": "10-K",
+            "file_description": "10-K",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000772406-26-000018:crus-20260328.htm",
+          "_score": 10.152149,
+          "_source": {
+            "ciks": [
+              "0000772406"
+            ],
+            "period_ending": "2026-03-28",
+            "file_num": [
+              "000-17795"
+            ],
+            "display_names": [
+              "CIRRUS LOGIC, INC.  (CRUS)  (CIK 0000772406)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-K"
+            ],
+            "file_date": "2026-05-21",
+            "biz_states": [
+              "TX"
+            ],
+            "sics": [
+              "3674"
+            ],
+            "form": "10-K",
+            "adsh": "0000772406-26-000018",
+            "film_num": [
+              "261008548"
+            ],
+            "biz_locations": [
+              "Austin, TX"
+            ],
+            "file_type": "10-K",
+            "file_description": "10-K",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        }
+      ]
+    },
+    "aggregations": {
+      "entity_filter": {
+        "doc_count_error_upper_bound": 10,
+        "sum_other_doc_count": 2193,
+        "buckets": [
+          {
+            "key": "SITIME Corp  (SITM)  (CIK 0001451809)",
+            "doc_count": 15
+          },
+          {
+            "key": "ACCURAY INC  (ARAY)  (CIK 0001138723)",
+            "doc_count": 14
+          },
+          {
+            "key": "ADVANCED MICRO DEVICES INC  (AMD)  (CIK 0000002488)",
+            "doc_count": 12
+          },
+          {
+            "key": "ALLEGRO MICROSYSTEMS, INC.  (ALGM)  (CIK 0000866291)",
+            "doc_count": 12
+          },
+          {
+            "key": "ARTIVION, INC.  (AORT)  (CIK 0000784199)",
+            "doc_count": 12
+          },
+          {
+            "key": "AXT INC  (AXTI)  (CIK 0001051627)",
+            "doc_count": 12
+          },
+          {
+            "key": "Akebia Therapeutics, Inc.  (AKBA)  (CIK 0001517022)",
+            "doc_count": 12
+          },
+          {
+            "key": "Arista Networks, Inc.  (ANET)  (CIK 0001596532)",
+            "doc_count": 12
+          },
+          {
+            "key": "Arteris, Inc.  (AIP)  (CIK 0001667011)",
+            "doc_count": 12
+          },
+          {
+            "key": "CALIX, INC  (CALX)  (CIK 0001406666)",
+            "doc_count": 12
+          },
+          {
+            "key": "CISCO SYSTEMS, INC.  (CSCO)  (CIK 0000858877)",
+            "doc_count": 12
+          },
+          {
+            "key": "COLUMBIA SPORTSWEAR CO  (COLM)  (CIK 0001050797)",
+            "doc_count": 12
+          },
+          {
+            "key": "Camping World Holdings, Inc.  (CWH)  (CIK 0001669779)",
+            "doc_count": 12
+          },
+          {
+            "key": "ChargePoint Holdings, Inc.  (CHPT)  (CIK 0001777393)",
+            "doc_count": 12
+          },
+          {
+            "key": "Distribution Solutions Group, Inc.  (DSGR)  (CIK 0000703604)",
+            "doc_count": 12
+          },
+          {
+            "key": "Dolby Laboratories, Inc.  (DLB)  (CIK 0001308547)",
+            "doc_count": 12
+          },
+          {
+            "key": "ENERGY FOCUS, INC/DE  (EFOI)  (CIK 0000924168)",
+            "doc_count": 12
+          },
+          {
+            "key": "FIGS, Inc.  (FIGS)  (CIK 0001846576)",
+            "doc_count": 12
+          },
+          {
+            "key": "Fortinet, Inc.  (FTNT)  (CIK 0001262039)",
+            "doc_count": 12
+          },
+          {
+            "key": "GILEAD SCIENCES, INC.  (GILD)  (CIK 0000882095)",
+            "doc_count": 12
+          },
+          {
+            "key": "IMPINJ INC  (PI)  (CIK 0001114995)",
+            "doc_count": 12
+          },
+          {
+            "key": "INTEL CORP  (INTC)  (CIK 0000050863)",
+            "doc_count": 12
+          },
+          {
+            "key": "KEY TRONIC CORP  (KTCC)  (CIK 0000719733)",
+            "doc_count": 12
+          },
+          {
+            "key": "LANTRONIX INC  (LTRX)  (CIK 0001114925)",
+            "doc_count": 12
+          },
+          {
+            "key": "Lucid Group, Inc.  (LCID)  (CIK 0001811210)",
+            "doc_count": 12
+          },
+          {
+            "key": "MANNKIND CORP  (MNKD)  (CIK 0000899460)",
+            "doc_count": 12
+          },
+          {
+            "key": "MOSAIC CO  (MOS)  (CIK 0001285785)",
+            "doc_count": 12
+          },
+          {
+            "key": "Macy's, Inc.  (M)  (CIK 0000794367)",
+            "doc_count": 12
+          },
+          {
+            "key": "Marvell Technology, Inc.  (MRVL)  (CIK 0001835632)",
+            "doc_count": 12
+          },
+          {
+            "key": "Mobileye Global Inc.  (MBLY)  (CIK 0001910139)",
+            "doc_count": 12
+          }
+        ]
+      },
+      "sic_filter": {
+        "doc_count_error_upper_bound": 0,
+        "sum_other_doc_count": 937,
+        "buckets": [
+          {
+            "key": "3674",
+            "doc_count": 321
+          },
+          {
+            "key": "2834",
+            "doc_count": 149
+          },
+          {
+            "key": "3841",
+            "doc_count": 122
+          },
+          {
+            "key": "3690",
+            "doc_count": 87
+          },
+          {
+            "key": "2300",
+            "doc_count": 69
+          },
+          {
+            "key": "2836",
+            "doc_count": 56
+          },
+          {
+            "key": "3576",
+            "doc_count": 54
+          },
+          {
+            "key": "3826",
+            "doc_count": 48
+          },
+          {
+            "key": "5961",
+            "doc_count": 46
+          },
+          {
+            "key": "3577",
+            "doc_count": 45
+          },
+          {
+            "key": "3663",
+            "doc_count": 44
+          },
+          {
+            "key": "3711",
+            "doc_count": 44
+          },
+          {
+            "key": "7372",
+            "doc_count": 42
+          },
+          {
+            "key": "3845",
+            "doc_count": 38
+          },
+          {
+            "key": "3661",
+            "doc_count": 37
+          },
+          {
+            "key": "3714",
+            "doc_count": 37
+          },
+          {
+            "key": "3679",
+            "doc_count": 34
+          },
+          {
+            "key": "3672",
+            "doc_count": 32
+          },
+          {
+            "key": "3949",
+            "doc_count": 32
+          },
+          {
+            "key": "3572",
+            "doc_count": 31
+          },
+          {
+            "key": "5331",
+            "doc_count": 30
+          },
+          {
+            "key": "5651",
+            "doc_count": 30
+          },
+          {
+            "key": "3559",
+            "doc_count": 28
+          },
+          {
+            "key": "3480",
+            "doc_count": 25
+          },
+          {
+            "key": "7373",
+            "doc_count": 25
+          },
+          {
+            "key": "2870",
+            "doc_count": 24
+          },
+          {
+            "key": "3669",
+            "doc_count": 23
+          },
+          {
+            "key": "5500",
+            "doc_count": 22
+          },
+          {
+            "key": "2510",
+            "doc_count": 21
+          },
+          {
+            "key": "2080",
+            "doc_count": 20
+          }
+        ]
+      },
+      "biz_states_filter": {
+        "doc_count_error_upper_bound": 0,
+        "sum_other_doc_count": 144,
+        "buckets": [
+          {
+            "key": "CA",
+            "doc_count": 921
+          },
+          {
+            "key": "NY",
+            "doc_count": 160
+          },
+          {
+            "key": "MA",
+            "doc_count": 148
+          },
+          {
+            "key": "TX",
+            "doc_count": 143
+          },
+          {
+            "key": "FL",
+            "doc_count": 117
+          },
+          {
+            "key": "GA",
+            "doc_count": 61
+          },
+          {
+            "key": "WI",
+            "doc_count": 59
+          },
+          {
+            "key": "AZ",
+            "doc_count": 53
+          },
+          {
+            "key": "NJ",
+            "doc_count": 52
+          },
+          {
+            "key": "OH",
+            "doc_count": 52
+          },
+          {
+            "key": "WA",
+            "doc_count": 51
+          },
+          {
+            "key": "UT",
+            "doc_count": 49
+          },
+          {
+            "key": "CO",
+            "doc_count": 48
+          },
+          {
+            "key": "IL",
+            "doc_count": 48
+          },
+          {
+            "key": "PA",
+            "doc_count": 46
+          },
+          {
+            "key": "CT",
+            "doc_count": 45
+          },
+          {
+            "key": "NC",
+            "doc_count": 41
+          },
+          {
+            "key": "OR",
+            "doc_count": 37
+          },
+          {
+            "key": "MO",
+            "doc_count": 34
+          },
+          {
+            "key": "IN",
+            "doc_count": 31
+          },
+          {
+            "key": "MD",
+            "doc_count": 30
+          },
+          {
+            "key": "MN",
+            "doc_count": 29
+          },
+          {
+            "key": "TN",
+            "doc_count": 25
+          },
+          {
+            "key": "NV",
+            "doc_count": 19
+          },
+          {
+            "key": "VA",
+            "doc_count": 19
+          },
+          {
+            "key": "DE",
+            "doc_count": 18
+          },
+          {
+            "key": "NH",
+            "doc_count": 15
+          },
+          {
+            "key": "U0",
+            "doc_count": 14
+          },
+          {
+            "key": "A1",
+            "doc_count": 12
+          },
+          {
+            "key": "NE",
+            "doc_count": 12
+          }
+        ]
+      },
+      "form_filter": {
+        "doc_count_error_upper_bound": 0,
+        "sum_other_doc_count": 0,
+        "buckets": [
+          {
+            "key": "10-K",
+            "doc_count": 1657
+          },
+          {
+            "key": "10-Q",
+            "doc_count": 894
+          }
+        ]
+      }
+    },
+    "query": {
+      "_source": {
+        "exclude": [
+          "doc_text"
+        ]
+      },
+      "query": {
+        "bool": {
+          "must": [
+            {
+              "match_phrase": {
+                "doc_text": "excess inventory"
+              }
+            },
+            {
+              "match_phrase": {
+                "doc_text": "shortages"
+              }
+            }
+          ],
+          "must_not": [],
+          "should": [],
+          "filter": [
+            {
+              "terms": {
+                "root_forms": [
+                  "10-K",
+                  "10-Q"
+                ]
+              }
+            },
+            {
+              "range": {
+                "file_date": {
+                  "gte": "2024-01-01",
+                  "lte": "2026-12-04"
+                }
+              }
+            }
+          ]
+        }
+      },
+      "from": 0,
+      "size": 100,
+      "aggregations": {
+        "form_filter": {
+          "terms": {
+            "field": "root_forms",
+            "size": 30
+          }
+        },
+        "entity_filter": {
+          "terms": {
+            "field": "display_names.raw",
+            "size": 30
+          }
+        },
+        "sic_filter": {
+          "terms": {
+            "field": "sics",
+            "size": 30
+          }
+        },
+        "biz_states_filter": {
+          "terms": {
+            "field": "biz_states",
+            "size": 30
+          }
+        }
+      }
+    }
+  }
+}

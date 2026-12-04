@@ -1,0 +1,10 @@
+{
+  "signals": [
+    {
+      "signal_id": "excess_inventory_and_shortages_coexist",
+      "evidence_quote": "The Company records provisions for excess and obsolete inventory based on assumptions about future demand and market conditions and the amounts incurred were $ 1.4 million and $ 1.1 million for the three months ended March 30, 2025 and March 31, 2024, respectively.",
+      "confidence": 0.8,
+      "rationale": "The company reports holding provisions for excess and obsolete inventory based on future demand forecasts."
+    }
+  ]
+}

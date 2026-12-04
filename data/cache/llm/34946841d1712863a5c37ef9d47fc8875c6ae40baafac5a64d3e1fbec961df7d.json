@@ -1,0 +1,10 @@
+{
+  "signals": [
+    {
+      "signal_id": "corporate_ai_initiative",
+      "evidence_quote": "For your first three quarters, your focus is AI enablement: getting real, measurable adoption of the tools we already have.",
+      "confidence": 0.9,
+      "rationale": "The company has an active corporate initiative focused on AI enablement and tool adoption across teams."
+    }
+  ]
+}

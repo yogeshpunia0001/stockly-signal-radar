@@ -1,0 +1,16 @@
+{
+  "signals": [
+    {
+      "signal_id": "material_shortages_disrupt_production",
+      "evidence_quote": "Finished machines remained stalled in final test awaiting harness subassemblies",
+      "confidence": 1.0,
+      "rationale": "The text explicitly states that finished machines are stalled awaiting specific subassemblies, halting final testing."
+    },
+    {
+      "signal_id": "excess_inventory_and_shortages_coexist",
+      "evidence_quote": "Finished machines remained stalled in final test awaiting harness subassemblies, even as total raw inventory dollars climbed 22% year-over-year due to over-buffered commodity brackets.",
+      "confidence": 1.0,
+      "rationale": "The company is experiencing component shortages (stalled machines) while simultaneously carrying excess inventory (over-buffered commodity brackets)."
+    }
+  ]
+}

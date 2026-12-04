@@ -1,0 +1,10 @@
+{
+  "signals": [
+    {
+      "signal_id": "excess_inventory_and_shortages_coexist",
+      "evidence_quote": "Management has initiated an inventory reduction mandate aimed at lowering working capital by $18M over the next four quarters while protecting OTIF customer service levels above 97%.",
+      "confidence": 0.85,
+      "rationale": "The company is executing a working capital reduction mandate via inventory reduction while maintaining high customer service level targets, reflecting the balance between excess stock and service requirements."
+    }
+  ]
+}

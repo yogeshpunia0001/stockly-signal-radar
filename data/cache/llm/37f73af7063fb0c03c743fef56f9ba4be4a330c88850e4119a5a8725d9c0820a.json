@@ -1,0 +1,10 @@
+{
+  "signals": [
+    {
+      "signal_id": "supplier_delays_require_manual_order_impact_investigation",
+      "evidence_quote": "works across Capacity Management, Materials Execution, Procurement, Product Management, and suppliers to resolve the near-term decisions that determine whether customer demand can be fulfilled.",
+      "confidence": 0.8,
+      "rationale": "The role requires cross-functional coordination across procurement and materials execution to resolve near-term supply and fulfillment impacts."
+    }
+  ]
+}

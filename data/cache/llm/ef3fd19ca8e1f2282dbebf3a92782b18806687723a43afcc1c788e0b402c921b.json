@@ -1,0 +1,22 @@
+{
+  "signals": [
+    {
+      "signal_id": "inventory_reduction_mandate_without_service_compromise",
+      "evidence_quote": "Analyze system parameters, replenishment signals, and inventory levels to recommend actions that balance production continuity, cost control, and obsolescence risk.",
+      "confidence": 0.85,
+      "rationale": "The role requires balancing production continuity and cost control while managing inventory levels."
+    },
+    {
+      "signal_id": "emergency_purchases_expediting",
+      "evidence_quote": "Own day-to-day supplier follow-up for assigned parts, driving delivery commitments, issue resolution, and recovery plans when supply risk threatens production readiness.",
+      "confidence": 0.8,
+      "rationale": "Planners are responsible for supplier follow-up and executing recovery plans when supply risks occur."
+    },
+    {
+      "signal_id": "frequent_production_schedule_revisions",
+      "evidence_quote": "The team partners closely with Purchasing, Manufacturing, Engineering, Supplier Quality, Logistics, and New Product Introduction to anticipate constraints, solve material challenges, and protect production schedules.",
+      "confidence": 0.8,
+      "rationale": "The role involves solving material challenges to protect production schedules from disruptions."
+    }
+  ]
+}

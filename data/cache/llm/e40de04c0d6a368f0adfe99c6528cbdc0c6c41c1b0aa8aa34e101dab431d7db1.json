@@ -1,0 +1,10 @@
+{
+  "signals": [
+    {
+      "signal_id": "material_shortages_disrupt_production",
+      "evidence_quote": "industrial dispute or disturbance, energy shortages, raw material shortages or delays, power outages;",
+      "confidence": 0.8,
+      "rationale": "The document references raw material shortages or delays as potential disruptive events."
+    }
+  ]
+}

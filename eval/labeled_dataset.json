@@ -1,0 +1,748 @@
+[
+  {
+    "doc_id": "pos_01",
+    "source_type": "greenhouse",
+    "source_category": "job_posting",
+    "company_name": "Apex Precision Manufacturing",
+    "company_domain": "apexprecision.com",
+    "country": "US",
+    "naics_code": "332710",
+    "employee_count": 320,
+    "published_date": "2026-11-18",
+    "title": "Materials Manager",
+    "text": "Materials Manager\nApex Precision Manufacturing is seeking a Materials Manager in Columbus, OH. Over the past two quarters, material shortages disrupted production across three CNC machining cells and caused assembly line delays. You will own daily clear-to-build reports in Excel and lead morning shortage calls with purchasing.",
+    "expected_icp_qualified": true,
+    "expected_signals": [
+      {"signal_id": "material_shortages_disrupt_production", "match_type": "Direct"},
+      {"signal_id": "manual_daily_shortage_reports", "match_type": "Direct"}
+    ]
+  },
+  {
+    "doc_id": "pos_02",
+    "source_type": "sec_edgar",
+    "source_category": "sec_filing",
+    "company_name": "Vanguard Industrial Systems Corp",
+    "company_domain": "vanguardindustrial.com",
+    "country": "US",
+    "naics_code": "333999",
+    "employee_count": 1400,
+    "published_date": "2026-10-30",
+    "title": "SEC Form 10-Q (2026-10-30)",
+    "text": "Item 2. Management's Discussion and Analysis. During the third quarter, we carried excess inventory of slow-moving mechanical housings while simultaneously experiencing component shortages on power control boards that delayed customer shipments.",
+    "expected_icp_qualified": true,
+    "expected_signals": [
+      {"signal_id": "excess_inventory_and_shortages_coexist", "match_type": "Direct"}
+    ]
+  },
+  {
+    "doc_id": "pos_03",
+    "source_type": "greenhouse",
+    "source_category": "job_posting",
+    "company_name": "Beacon Robotics",
+    "company_domain": "beaconrobotics.com",
+    "country": "US",
+    "naics_code": "333922",
+    "employee_count": 280,
+    "published_date": "2026-11-12",
+    "title": "Supply Chain Planner",
+    "text": "Supply Chain Planner\nConduct quarterly review of safety stock levels and vendor lead times across 2,400 purchased components. Maintain static safety stock spreadsheets and update MRP parameters in NetSuite.",
+    "expected_icp_qualified": true,
+    "expected_signals": [
+      {"signal_id": "safety_stock_and_lead_times_reviewed_periodically", "match_type": "Direct"}
+    ]
+  },
+  {
+    "doc_id": "pos_04",
+    "source_type": "lever",
+    "source_category": "job_posting",
+    "company_name": "Solstice Battery Systems",
+    "company_domain": "solsticebattery.com",
+    "country": "US",
+    "naics_code": "335910",
+    "employee_count": 620,
+    "published_date": "2026-11-22",
+    "title": "Production Control Specialist",
+    "text": "Production Control Specialist\nWhen supplier delays occur, investigate the downstream impact on open work orders and manually trace which battery pack builds are affected. Coordinate closely with customer operations on revised ship dates.",
+    "expected_icp_qualified": true,
+    "expected_signals": [
+      {"signal_id": "supplier_delays_require_manual_order_impact_investigation", "match_type": "Direct"}
+    ]
+  },
+  {
+    "doc_id": "pos_05",
+    "source_type": "greenhouse",
+    "source_category": "job_posting",
+    "company_name": "Kestrel Aerospace",
+    "company_domain": "kestrelaero.com",
+    "country": "US",
+    "naics_code": "336411",
+    "employee_count": 850,
+    "published_date": "2026-11-05",
+    "title": "Continuous Improvement Engineer - Materials",
+    "text": "Continuous Improvement Engineer - Materials\nLead our Plan For Every Part (PFEP) rollout across final assembly. Design two-bin kanban replenishment supermarkets and standardize line-side material presentation.",
+    "expected_icp_qualified": true,
+    "expected_signals": [
+      {"signal_id": "pfep_or_kanban_implementation", "match_type": "Direct"}
+    ]
+  },
+  {
+    "doc_id": "pos_06",
+    "source_type": "sec_edgar",
+    "source_category": "sec_filing",
+    "company_name": "Meridian MedTech Inc",
+    "company_domain": "meridianmedtech.com",
+    "country": "US",
+    "naics_code": "339112",
+    "employee_count": 2100,
+    "published_date": "2026-11-02",
+    "title": "SEC Form 10-K (2026-11-02)",
+    "text": "Liquidity and Capital Resources. Management has initiated an inventory reduction mandate aimed at lowering working capital by $18M over the next four quarters while protecting OTIF customer service levels above 97%.",
+    "expected_icp_qualified": true,
+    "expected_signals": [
+      {"signal_id": "inventory_reduction_mandate_without_service_compromise", "match_type": "Direct"}
+    ]
+  },
+  {
+    "doc_id": "pos_07",
+    "source_type": "adzuna",
+    "source_category": "job_posting",
+    "company_name": "Ironclad Hydraulics LLC",
+    "company_domain": "ironcladhydraulics.com",
+    "country": "US",
+    "naics_code": "333996",
+    "employee_count": 410,
+    "published_date": "2026-11-25",
+    "title": "Senior Buyer / Expediter",
+    "text": "Senior Buyer / Expediter\nExpedite past-due critical materials from domestic and overseas foundries. Authorize spot buys and premium freight shipments to prevent shop-floor downtime.",
+    "expected_icp_qualified": true,
+    "expected_signals": [
+      {"signal_id": "emergency_purchases_expediting", "match_type": "Direct"}
+    ]
+  },
+  {
+    "doc_id": "pos_08",
+    "source_type": "greenhouse",
+    "source_category": "job_posting",
+    "company_name": "Titan Valve Works",
+    "company_domain": "titanvalve.com",
+    "country": "US",
+    "naics_code": "332911",
+    "employee_count": 530,
+    "published_date": "2026-11-19",
+    "title": "Procurement Operations Analyst",
+    "text": "Procurement Operations Analyst\nReconcile supplier order acknowledgments where confirmed dates differ from requested need-by dates in SAP. Manage open PO exceptions daily with suppliers.",
+    "expected_icp_qualified": true,
+    "expected_signals": [
+      {"signal_id": "confirmed_dates_differ_from_requested_dates", "match_type": "Direct"}
+    ]
+  },
+  {
+    "doc_id": "pos_09",
+    "source_type": "lever",
+    "source_category": "job_posting",
+    "company_name": "Northstar Automation",
+    "company_domain": "northstarauto.com",
+    "country": "US",
+    "naics_code": "333249",
+    "employee_count": 375,
+    "published_date": "2026-11-10",
+    "title": "Master Production Scheduler",
+    "text": "Master Production Scheduler\nManage frequent production schedule revisions and re-sequence work orders on the assembly floor as component availability shifts.",
+    "expected_icp_qualified": true,
+    "expected_signals": [
+      {"signal_id": "frequent_production_schedule_revisions", "match_type": "Direct"}
+    ]
+  },
+  {
+    "doc_id": "pos_10",
+    "source_type": "greenhouse",
+    "source_category": "job_posting",
+    "company_name": "Cascade Photonics",
+    "company_domain": "cascadephotonics.com",
+    "country": "US",
+    "naics_code": "334516",
+    "employee_count": 460,
+    "published_date": "2026-11-08",
+    "title": "NPI Supply Chain Program Manager",
+    "text": "NPI Supply Chain Program Manager\nSupport high-mix low-volume manufacturing and SKU proliferation across 8,000 SKUs and complex multi-level BOM assemblies during new product introduction ramps.",
+    "expected_icp_qualified": true,
+    "expected_signals": [
+      {"signal_id": "increasing_product_variety", "match_type": "Direct"}
+    ]
+  },
+  {
+    "doc_id": "pos_11",
+    "source_type": "adzuna",
+    "source_category": "job_posting",
+    "company_name": "Granite State Machining",
+    "company_domain": "granitestatemachining.com",
+    "country": "US",
+    "naics_code": "332710",
+    "employee_count": 190,
+    "published_date": "2026-11-21",
+    "title": "Experienced Production Planner",
+    "text": "Experienced Production Planner\nUrgent need for an experienced production planner to cover a critical planning bottleneck in our New Hampshire plant. Must have hands-on Epicor MRP experience.",
+    "expected_icp_qualified": true,
+    "expected_signals": [
+      {"signal_id": "difficulty_hiring_experienced_planners", "match_type": "Direct"}
+    ]
+  },
+  {
+    "doc_id": "pos_12",
+    "source_type": "greenhouse",
+    "source_category": "job_posting",
+    "company_name": "Heartland Composites",
+    "company_domain": "heartlandcomposites.com",
+    "country": "US",
+    "naics_code": "326199",
+    "employee_count": 260,
+    "published_date": "2026-11-14",
+    "title": "Supply Chain Process Lead",
+    "text": "Supply Chain Process Lead\nDocument and standardize planning processes that currently rely on tribal knowledge and ad-hoc spreadsheets across our senior buyers.",
+    "expected_icp_qualified": true,
+    "expected_signals": [
+      {"signal_id": "knowledge_concentrated_in_few_employees", "match_type": "Direct"}
+    ]
+  },
+  {
+    "doc_id": "pos_13",
+    "source_type": "greenhouse",
+    "source_category": "job_posting",
+    "company_name": "Redstone Power Electronics",
+    "company_domain": "redstonepower.com",
+    "country": "US",
+    "naics_code": "335312",
+    "employee_count": 690,
+    "published_date": "2026-11-16",
+    "title": "ERP Business Analyst - Manufacturing",
+    "text": "ERP Business Analyst - Manufacturing\nLead our NetSuite ERP implementation and MRP migration across two US assembly facilities, replacing legacy order-management tools.",
+    "expected_icp_qualified": true,
+    "expected_signals": [
+      {"signal_id": "erp_modernization", "match_type": "Direct"}
+    ]
+  },
+  {
+    "doc_id": "pos_14",
+    "source_type": "sec_edgar",
+    "source_category": "sec_filing",
+    "company_name": "Summit Electric Motors Corp",
+    "company_domain": "summitmotors.com",
+    "country": "US",
+    "naics_code": "335312",
+    "employee_count": 1800,
+    "published_date": "2026-10-28",
+    "title": "SEC Form 10-K (2026-10-28)",
+    "text": "Operations Overview. We are investing in digital twin initiatives and machine learning applied to supply chain demand forecasting across our North American factories.",
+    "expected_icp_qualified": true,
+    "expected_signals": [
+      {"signal_id": "corporate_ai_initiative", "match_type": "Direct"}
+    ]
+  },
+  {
+    "doc_id": "pos_15",
+    "source_type": "sec_edgar",
+    "source_category": "sec_filing",
+    "company_name": "Atlas Semiconductor Equipment",
+    "company_domain": "atlassemi.com",
+    "country": "US",
+    "naics_code": "333242",
+    "employee_count": 2300,
+    "published_date": "2026-11-04",
+    "title": "SEC Form 10-Q (2026-11-04)",
+    "text": "Risk Factors. Our cleanroom assembly bays experienced repeated idle hours during the quarter because specialized optical sensors failed to arrive in time to complete customer systems, deferring $12.4M of revenue into next quarter.",
+    "expected_icp_qualified": true,
+    "expected_signals": [
+      {"signal_id": "material_shortages_disrupt_production", "match_type": "Indirect"}
+    ]
+  },
+  {
+    "doc_id": "pos_16",
+    "source_type": "sec_edgar",
+    "source_category": "sec_filing",
+    "company_name": "Boreal Packaging Machinery",
+    "company_domain": "borealpackaging.com",
+    "country": "US",
+    "naics_code": "333993",
+    "employee_count": 950,
+    "published_date": "2026-10-22",
+    "title": "SEC Form 10-Q (2026-10-22)",
+    "text": "Working Capital Discussion. Finished machines remained stalled in final test awaiting harness subassemblies, even as total raw inventory dollars climbed 22% year-over-year due to over-buffered commodity brackets.",
+    "expected_icp_qualified": true,
+    "expected_signals": [
+      {"signal_id": "excess_inventory_and_shortages_coexist", "match_type": "Indirect"}
+    ]
+  },
+  {
+    "doc_id": "pos_17",
+    "source_type": "greenhouse",
+    "source_category": "job_posting",
+    "company_name": "Harbor Crane & Hoist",
+    "company_domain": "harborcrane.com",
+    "country": "US",
+    "naics_code": "333923",
+    "employee_count": 480,
+    "published_date": "2026-11-11",
+    "title": "Inventory & MRP Analyst",
+    "text": "Inventory & MRP Analyst\nOnce per year, partner with commodity buyers to re-evaluate buffer quantities and vendor transit assumptions stored in our ERP item master.",
+    "expected_icp_qualified": true,
+    "expected_signals": [
+      {"signal_id": "safety_stock_and_lead_times_reviewed_periodically", "match_type": "Indirect"}
+    ]
+  },
+  {
+    "doc_id": "pos_18",
+    "source_type": "lever",
+    "source_category": "job_posting",
+    "company_name": "Sierra Thermal Systems",
+    "company_domain": "sierrathermal.com",
+    "country": "US",
+    "naics_code": "333415",
+    "employee_count": 340,
+    "published_date": "2026-11-17",
+    "title": "Materials Coordinator",
+    "text": "Materials Coordinator\nWhenever an inbound container slips at port, cross-reference affected part numbers against open customer build tickets to figure out which shipments are now at risk.",
+    "expected_icp_qualified": true,
+    "expected_signals": [
+      {"signal_id": "supplier_delays_require_manual_order_impact_investigation", "match_type": "Indirect"}
+    ]
+  },
+  {
+    "doc_id": "pos_19",
+    "source_type": "greenhouse",
+    "source_category": "job_posting",
+    "company_name": "Delta Flow Controls",
+    "company_domain": "deltaflow.com",
+    "country": "US",
+    "naics_code": "332912",
+    "employee_count": 510,
+    "published_date": "2026-11-09",
+    "title": "Lean Material Flow Engineer",
+    "text": "Lean Material Flow Engineer\nTransition our machine shop from push-based batch kitting to point-of-use pull replenishment cards and right-sized floor supermarkets for every machined SKU.",
+    "expected_icp_qualified": true,
+    "expected_signals": [
+      {"signal_id": "pfep_or_kanban_implementation", "match_type": "Indirect"}
+    ]
+  },
+  {
+    "doc_id": "pos_20",
+    "source_type": "sec_edgar",
+    "source_category": "sec_filing",
+    "company_name": "Calumet Pump & Compressor",
+    "company_domain": "calumetpump.com",
+    "country": "US",
+    "naics_code": "333914",
+    "employee_count": 1150,
+    "published_date": "2026-11-01",
+    "title": "SEC Form 10-K (2026-11-01)",
+    "text": "Strategic Priorities. In fiscal 2027, our leadership team is committed to freeing $25 million in cash tied up on warehouse shelves without sacrificing our 98% customer delivery commitment.",
+    "expected_icp_qualified": true,
+    "expected_signals": [
+      {"signal_id": "inventory_reduction_mandate_without_service_compromise", "match_type": "Indirect"}
+    ]
+  },
+  {
+    "doc_id": "pos_21",
+    "source_type": "adzuna",
+    "source_category": "job_posting",
+    "company_name": "Prairie Ag Equipment",
+    "company_domain": "prairieag.com",
+    "country": "US",
+    "naics_code": "333111",
+    "employee_count": 780,
+    "published_date": "2026-11-23",
+    "title": "Production Control Analyst",
+    "text": "Production Control Analyst\nEvery morning at 6:30 AM, compile the missing-components workbook from ERP CSV exports so plant supervisors know which tractor subassemblies cannot start.",
+    "expected_icp_qualified": true,
+    "expected_signals": [
+      {"signal_id": "manual_daily_shortage_reports", "match_type": "Indirect"}
+    ]
+  },
+  {
+    "doc_id": "pos_22",
+    "source_type": "sec_edgar",
+    "source_category": "sec_filing",
+    "company_name": "Orion Flight Controls",
+    "company_domain": "orionflight.com",
+    "country": "US",
+    "naics_code": "334511",
+    "employee_count": 1300,
+    "published_date": "2026-10-29",
+    "title": "SEC Form 10-Q (2026-10-29)",
+    "text": "Gross Margin Commentary. Gross margin declined 190 bps primarily due to chartered air shipments and broker purchases required to recover late electronics deliveries.",
+    "expected_icp_qualified": true,
+    "expected_signals": [
+      {"signal_id": "emergency_purchases_expediting", "match_type": "Indirect"}
+    ]
+  },
+  {
+    "doc_id": "pos_23",
+    "source_type": "greenhouse",
+    "source_category": "job_posting",
+    "company_name": "Keystone Medical Devices",
+    "company_domain": "keystonemed.com",
+    "country": "US",
+    "naics_code": "339113",
+    "employee_count": 430,
+    "published_date": "2026-11-14",
+    "title": "Purchasing Specialist",
+    "text": "Purchasing Specialist\nFollow up by email with contract manufacturers whenever their promised dock arrival slips past the ERP due date, and manually key in revised delivery schedules.",
+    "expected_icp_qualified": true,
+    "expected_signals": [
+      {"signal_id": "confirmed_dates_differ_from_requested_dates", "match_type": "Indirect"}
+    ]
+  },
+  {
+    "doc_id": "pos_24",
+    "source_type": "lever",
+    "source_category": "job_posting",
+    "company_name": "Lumen Optical Instruments",
+    "company_domain": "lumenoptical.com",
+    "country": "US",
+    "naics_code": "333314",
+    "employee_count": 295,
+    "published_date": "2026-11-16",
+    "title": "Manufacturing Scheduler",
+    "text": "Manufacturing Scheduler\nPlanners constantly reshuffle cleanroom build priorities mid-week as engineering change orders and sub-tier material constraints alter line readiness.",
+    "expected_icp_qualified": true,
+    "expected_signals": [
+      {"signal_id": "frequent_production_schedule_revisions", "match_type": "Indirect"}
+    ]
+  },
+  {
+    "doc_id": "pos_25",
+    "source_type": "greenhouse",
+    "source_category": "job_posting",
+    "company_name": "Cobalt Laser Fabrication",
+    "company_domain": "cobaltlaser.com",
+    "country": "US",
+    "naics_code": "333517",
+    "employee_count": 310,
+    "published_date": "2026-11-20",
+    "title": "Supply Chain Systems Lead",
+    "text": "Supply Chain Systems Lead\nMoving from three standard laser chassis to forty configurable customer variants has stretched our Excel-based BOM planning beyond capacity.",
+    "expected_icp_qualified": true,
+    "expected_signals": [
+      {"signal_id": "increasing_product_variety", "match_type": "Indirect"}
+    ]
+  },
+  {
+    "doc_id": "pos_26",
+    "source_type": "greenhouse",
+    "source_category": "job_posting",
+    "company_name": "Ridgeway Industrial Valves",
+    "company_domain": "ridgewayvalves.com",
+    "country": "US",
+    "naics_code": "332911",
+    "employee_count": 470,
+    "published_date": "2026-11-18",
+    "title": "Senior Materials Lead",
+    "text": "Senior Materials Lead\nOur three-person planning desk relies heavily on undocumented rules in the heads of two retiring schedulers; you will capture those workflows into repeatable playbooks.",
+    "expected_icp_qualified": true,
+    "expected_signals": [
+      {"signal_id": "knowledge_concentrated_in_few_employees", "match_type": "Indirect"}
+    ]
+  },
+  {
+    "doc_id": "pos_27",
+    "source_type": "greenhouse",
+    "source_category": "job_posting",
+    "company_name": "Bayside Marine Propulsion",
+    "company_domain": "baysidemarine.com",
+    "country": "US",
+    "naics_code": "333618",
+    "employee_count": 560,
+    "published_date": "2026-11-06",
+    "title": "Operations Transformation Manager",
+    "text": "Operations Transformation Manager\nWe are retiring our 18-year-old green-screen AS/400 order system and rolling out a cloud planning platform across four boat-engine plants.",
+    "expected_icp_qualified": true,
+    "expected_signals": [
+      {"signal_id": "erp_modernization", "match_type": "Indirect"}
+    ]
+  },
+  {
+    "doc_id": "pos_28",
+    "source_type": "greenhouse",
+    "source_category": "job_posting",
+    "company_name": "Veridian Robotics",
+    "company_domain": "veridianrobotics.com",
+    "country": "US",
+    "naics_code": "333999",
+    "employee_count": 390,
+    "published_date": "2026-11-24",
+    "title": "Supply Chain Data Scientist",
+    "text": "Supply Chain Data Scientist\nPartner with procurement to pilot predictive analytics models that flag supplier risk before shipments slip.",
+    "expected_icp_qualified": true,
+    "expected_signals": [
+      {"signal_id": "corporate_ai_initiative", "match_type": "Direct"}
+    ]
+  },
+  {
+    "doc_id": "pos_29",
+    "source_type": "greenhouse",
+    "source_category": "job_posting",
+    "company_name": "Pacific Battery Works",
+    "company_domain": "pacificbattery.com",
+    "country": "US",
+    "naics_code": "335910",
+    "employee_count": 820,
+    "published_date": "2026-11-26",
+    "title": "Senior Production Planner",
+    "text": "Senior Production Planner\nOwn daily scheduling for cell formation lines and manage high-mix electrode SKU ramps while maintaining schedule adherence.",
+    "expected_icp_qualified": true,
+    "expected_signals": [
+      {"signal_id": "increasing_product_variety", "match_type": "Indirect"},
+      {"signal_id": "frequent_production_schedule_revisions", "match_type": "Indirect"}
+    ]
+  },
+  {
+    "doc_id": "pos_30",
+    "source_type": "sec_edgar",
+    "source_category": "sec_filing",
+    "company_name": "Allegheny Specialty Metals",
+    "company_domain": "alleghenymetals.com",
+    "country": "US",
+    "naics_code": "331491",
+    "employee_count": 1650,
+    "published_date": "2026-10-25",
+    "title": "SEC Form 10-K (2026-10-25)",
+    "text": "Supply Chain Risks. Extended vendor lead times and spot shortages of nickel alloys forced unscheduled rolling-mill changeovers and expedited air freight charges totaling $3.1M.",
+    "expected_icp_qualified": true,
+    "expected_signals": [
+      {"signal_id": "emergency_purchases_expediting", "match_type": "Direct"},
+      {"signal_id": "frequent_production_schedule_revisions", "match_type": "Indirect"}
+    ]
+  },
+  {
+    "doc_id": "pos_31",
+    "source_type": "greenhouse",
+    "source_category": "job_posting",
+    "company_name": "Cedar Creek Cabinetry",
+    "company_domain": "cedarcreekcab.com",
+    "country": "US",
+    "naics_code": "337110",
+    "employee_count": 410,
+    "published_date": "2026-11-15",
+    "title": "Inventory Optimization Lead",
+    "text": "Inventory Optimization Lead\nReduce excess inventory and lower working capital while protecting 99% fill rates across custom kitchen cabinet lines.",
+    "expected_icp_qualified": true,
+    "expected_signals": [
+      {"signal_id": "inventory_reduction_mandate_without_service_compromise", "match_type": "Direct"}
+    ]
+  },
+  {
+    "doc_id": "pos_32",
+    "source_type": "lever",
+    "source_category": "job_posting",
+    "company_name": "Sentinel Defense Electronics",
+    "company_domain": "sentineldefense.com",
+    "country": "US",
+    "naics_code": "334511",
+    "employee_count": 1250,
+    "published_date": "2026-11-21",
+    "title": "Material Program Manager",
+    "text": "Material Program Manager\nTrack component shortages impacting CCA assembly schedules and lead daily clear-to-build reviews across 40 critical suppliers.",
+    "expected_icp_qualified": true,
+    "expected_signals": [
+      {"signal_id": "material_shortages_disrupt_production", "match_type": "Direct"},
+      {"signal_id": "manual_daily_shortage_reports", "match_type": "Direct"}
+    ]
+  },
+  {
+    "doc_id": "pos_33",
+    "source_type": "greenhouse",
+    "source_category": "job_posting",
+    "company_name": "Horizon Solar Inverters",
+    "company_domain": "horizonsolar.com",
+    "country": "US",
+    "naics_code": "335999",
+    "employee_count": 900,
+    "published_date": "2026-11-19",
+    "title": "Supplier Collaboration Specialist",
+    "text": "Supplier Collaboration Specialist\nOur global planners are stretched thin chasing late supplier confirmations; automate purchase order date reconciliation and build a kanban pull system for chassis parts.",
+    "expected_icp_qualified": true,
+    "expected_signals": [
+      {"signal_id": "confirmed_dates_differ_from_requested_dates", "match_type": "Indirect"},
+      {"signal_id": "pfep_or_kanban_implementation", "match_type": "Direct"}
+    ]
+  },
+  {
+    "doc_id": "neg_01",
+    "source_type": "adzuna",
+    "source_category": "job_posting",
+    "company_name": "Aerotek Recruiting",
+    "company_domain": "aerotek.com",
+    "country": "US",
+    "naics_code": null,
+    "employee_count": null,
+    "published_date": "2026-11-22",
+    "title": "Production Planner - Contract",
+    "text": "Production Planner - Contract\nAerotek is hiring a Production Planner for our client in Detroit. You will manage shortage reports and expedite critical materials.",
+    "expected_icp_qualified": false,
+    "expected_signals": []
+  },
+  {
+    "doc_id": "neg_02",
+    "source_type": "adzuna",
+    "source_category": "job_posting",
+    "company_name": "Robert Half Talent Solutions",
+    "company_domain": "roberthalf.com",
+    "country": "US",
+    "naics_code": null,
+    "employee_count": null,
+    "published_date": "2026-11-20",
+    "title": "Materials Manager",
+    "text": "Materials Manager\nRobert Half is recruiting an experienced materials manager for a Midwest manufacturing client implementing PFEP and kanban.",
+    "expected_icp_qualified": false,
+    "expected_signals": []
+  },
+  {
+    "doc_id": "neg_03",
+    "source_type": "adzuna",
+    "source_category": "job_posting",
+    "company_name": "Randstad USA",
+    "company_domain": "randstadusa.com",
+    "country": "US",
+    "naics_code": null,
+    "employee_count": null,
+    "published_date": "2026-11-18",
+    "title": "Supply Chain Coordinator",
+    "text": "Supply Chain Coordinator\nRandstad staffing is seeking a supply chain coordinator to assist with ERP upgrades and inventory audits.",
+    "expected_icp_qualified": false,
+    "expected_signals": []
+  },
+  {
+    "doc_id": "neg_04",
+    "source_type": "adzuna",
+    "source_category": "job_posting",
+    "company_name": "Oracle",
+    "company_domain": "oracle.com",
+    "country": "US",
+    "naics_code": null,
+    "employee_count": null,
+    "published_date": "2026-11-21",
+    "title": "Supply Chain ERP Presales Consultant",
+    "text": "Supply Chain ERP Presales Consultant\nDemonstrate Oracle Fusion Cloud Supply Chain & Manufacturing ERP solutions to enterprise prospects.",
+    "expected_icp_qualified": false,
+    "expected_signals": []
+  },
+  {
+    "doc_id": "neg_05",
+    "source_type": "adzuna",
+    "source_category": "job_posting",
+    "company_name": "Peak Retail Stores",
+    "company_domain": "peakretail.com",
+    "country": "US",
+    "naics_code": "445110",
+    "employee_count": 1200,
+    "published_date": "2026-11-17",
+    "title": "Store Inventory Associate",
+    "text": "Store Inventory Associate\nUnload nightly grocery trucks, stock store shelves, and assist retail shoppers at checkout.",
+    "expected_icp_qualified": false,
+    "expected_signals": []
+  },
+  {
+    "doc_id": "neg_06",
+    "source_type": "greenhouse",
+    "source_category": "job_posting",
+    "company_name": "CloudLedger Software",
+    "company_domain": "cloudledger.io",
+    "country": "US",
+    "naics_code": "511210",
+    "employee_count": 300,
+    "published_date": "2026-11-15",
+    "title": "Senior Backend Engineer",
+    "text": "Senior Backend Engineer\nDesign distributed microservices in Go and PostgreSQL for B2B accounting workflows.",
+    "expected_icp_qualified": false,
+    "expected_signals": []
+  },
+  {
+    "doc_id": "neg_07",
+    "source_type": "greenhouse",
+    "source_category": "job_posting",
+    "company_name": "Great Lakes Precision Mfg",
+    "company_domain": "greatlakesprecision.com",
+    "country": "US",
+    "naics_code": "332710",
+    "employee_count": 350,
+    "published_date": "2026-11-16",
+    "title": "CNC Machinist - 2nd Shift",
+    "text": "CNC Machinist - 2nd Shift\nSet up and operate 5-axis Haas CNC mills, inspect finished aluminum parts with micrometers, and maintain shop cleanliness.",
+    "expected_icp_qualified": true,
+    "expected_signals": []
+  },
+  {
+    "doc_id": "neg_08",
+    "source_type": "greenhouse",
+    "source_category": "job_posting",
+    "company_name": "Great Lakes Precision Mfg",
+    "company_domain": "greatlakesprecision.com",
+    "country": "US",
+    "naics_code": "332710",
+    "employee_count": 350,
+    "published_date": "2026-11-17",
+    "title": "EHS Environmental Safety Specialist",
+    "text": "EHS Environmental Safety Specialist\nConduct monthly OSHA safety walkthroughs, oversee PPE compliance, and lead ergonomics training for shop floor operators.",
+    "expected_icp_qualified": true,
+    "expected_signals": []
+  },
+  {
+    "doc_id": "neg_09",
+    "source_type": "lever",
+    "source_category": "job_posting",
+    "company_name": "Midwest Stamping Co",
+    "company_domain": "midweststamping.com",
+    "country": "US",
+    "naics_code": "332119",
+    "employee_count": 420,
+    "published_date": "2026-11-19",
+    "title": "Accounts Payable Clerk",
+    "text": "Accounts Payable Clerk\nProcess vendor invoices, perform three-way match against packing slips, and prepare weekly ACH check runs.",
+    "expected_icp_qualified": true,
+    "expected_signals": []
+  },
+  {
+    "doc_id": "neg_10",
+    "source_type": "sec_edgar",
+    "source_category": "sec_filing",
+    "company_name": "BlueRidge Instrumentation Corp",
+    "company_domain": "blueridgeinst.com",
+    "country": "US",
+    "naics_code": "334513",
+    "employee_count": 1100,
+    "published_date": "2026-10-20",
+    "title": "SEC Form 10-Q (2026-10-20)",
+    "text": "Supply Chain Update. Global component supply chains have normalized and we experienced no material shortages or supplier delays during the quarter, allowing smooth factory operations.",
+    "expected_icp_qualified": true,
+    "expected_signals": []
+  },
+  {
+    "doc_id": "neg_11",
+    "source_type": "greenhouse",
+    "source_category": "job_posting",
+    "company_name": "Buckeye Plastics Group",
+    "company_domain": "buckeyeplastics.com",
+    "country": "US",
+    "naics_code": "326199",
+    "employee_count": 640,
+    "published_date": "2026-11-12",
+    "title": "Maintenance Millwright",
+    "text": "Maintenance Millwright\nPerform preventive maintenance on injection molding presses, troubleshoot hydraulic actuators, and log repairs in CMMS.",
+    "expected_icp_qualified": true,
+    "expected_signals": []
+  },
+  {
+    "doc_id": "neg_12",
+    "source_type": "adzuna",
+    "source_category": "job_posting",
+    "company_name": "EuroMachining GmbH",
+    "company_domain": "euromachining.de",
+    "country": "DE",
+    "naics_code": "332710",
+    "employee_count": 450,
+    "published_date": "2026-11-14",
+    "title": "Production Planner",
+    "text": "Production Planner\nManage material shortages disrupting production lines in Munich, Germany.",
+    "expected_icp_qualified": false,
+    "expected_signals": []
+  }
+]

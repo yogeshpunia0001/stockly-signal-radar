@@ -1,0 +1,1145 @@
+{
+  "source": "sec_edgar",
+  "query": {
+    "params": {
+      "q": "\"reduce inventory\" \"service\" manufacturing",
+      "forms": "10-K,10-Q",
+      "dateRange": "custom",
+      "startdt": "2024-01-01",
+      "entityName": "First Solar"
+    }
+  },
+  "cached_at": "2026-12-04T05:29:29.339486+00:00",
+  "payload": {
+    "took": 269,
+    "timed_out": false,
+    "_shards": {
+      "total": 50,
+      "successful": 50,
+      "skipped": 0,
+      "failed": 0
+    },
+    "hits": {
+      "total": {
+        "value": 23,
+        "relation": "eq"
+      },
+      "max_score": 1385.7256,
+      "hits": [
+        {
+          "_index": "edgar_file",
+          "_id": "0001274494-15-000006:fslrdec1410-k.htm",
+          "_score": 1385.7256,
+          "_source": {
+            "ciks": [
+              "0001274494"
+            ],
+            "period_ending": "2014-12-31",
+            "file_num": [
+              "001-33156"
+            ],
+            "display_names": [
+              "FIRST SOLAR, INC.  (FSLR)  (CIK 0001274494)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-K"
+            ],
+            "file_date": "2015-02-25",
+            "biz_states": [
+              "AZ"
+            ],
+            "sics": [
+              "3674"
+            ],
+            "form": "10-K",
+            "adsh": "0001274494-15-000006",
+            "film_num": [
+              "15645646"
+            ],
+            "biz_locations": [
+              "Tempe, AZ"
+            ],
+            "file_type": "10-K",
+            "file_description": "FORM 10-K",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001274494-16-000101:fslrseptember30201610q.htm",
+          "_score": 1359.8519,
+          "_source": {
+            "ciks": [
+              "0001274494"
+            ],
+            "period_ending": "2016-09-30",
+            "file_num": [
+              "001-33156"
+            ],
+            "display_names": [
+              "FIRST SOLAR, INC.  (FSLR)  (CIK 0001274494)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2016-11-03",
+            "biz_states": [
+              "AZ"
+            ],
+            "sics": [
+              "3674"
+            ],
+            "form": "10-Q",
+            "adsh": "0001274494-16-000101",
+            "film_num": [
+              "161969505"
+            ],
+            "biz_locations": [
+              "Tempe, AZ"
+            ],
+            "file_type": "10-Q",
+            "file_description": "FORM 10-Q",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001274494-14-000020:fslrmarch1410qdraft.htm",
+          "_score": 1358.8307,
+          "_source": {
+            "ciks": [
+              "0001274494"
+            ],
+            "period_ending": "2014-03-31",
+            "file_num": [
+              "001-33156"
+            ],
+            "display_names": [
+              "FIRST SOLAR, INC.  (FSLR)  (CIK 0001274494)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2014-05-07",
+            "biz_states": [
+              "AZ"
+            ],
+            "sics": [
+              "3674"
+            ],
+            "form": "10-Q",
+            "adsh": "0001274494-14-000020",
+            "film_num": [
+              "14818457"
+            ],
+            "biz_locations": [
+              "Tempe, AZ"
+            ],
+            "file_type": "10-Q",
+            "file_description": "10-Q",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001274494-14-000011:fslrdec1310k.htm",
+          "_score": 1357.4327,
+          "_source": {
+            "ciks": [
+              "0001274494"
+            ],
+            "period_ending": "2013-12-31",
+            "file_num": [
+              "001-33156"
+            ],
+            "display_names": [
+              "FIRST SOLAR, INC.  (FSLR)  (CIK 0001274494)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-K"
+            ],
+            "file_date": "2014-02-26",
+            "biz_states": [
+              "AZ"
+            ],
+            "sics": [
+              "3674"
+            ],
+            "form": "10-K",
+            "adsh": "0001274494-14-000011",
+            "film_num": [
+              "14642196"
+            ],
+            "biz_locations": [
+              "Tempe, AZ"
+            ],
+            "file_type": "10-K",
+            "file_description": "10-K",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001274494-16-000087:fslrjune30201610q.htm",
+          "_score": 1355.7831,
+          "_source": {
+            "ciks": [
+              "0001274494"
+            ],
+            "period_ending": "2016-06-30",
+            "file_num": [
+              "001-33156"
+            ],
+            "display_names": [
+              "FIRST SOLAR, INC.  (FSLR)  (CIK 0001274494)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2016-08-04",
+            "biz_states": [
+              "AZ"
+            ],
+            "sics": [
+              "3674"
+            ],
+            "form": "10-Q",
+            "adsh": "0001274494-16-000087",
+            "film_num": [
+              "161805091"
+            ],
+            "biz_locations": [
+              "Tempe, AZ"
+            ],
+            "file_type": "10-Q",
+            "file_description": "FORM 10-Q",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001274494-13-000006:fslrdec1210k.htm",
+          "_score": 1354.5684,
+          "_source": {
+            "ciks": [
+              "0001274494"
+            ],
+            "period_ending": "2012-12-31",
+            "file_num": [
+              "001-33156"
+            ],
+            "display_names": [
+              "FIRST SOLAR, INC.  (FSLR)  (CIK 0001274494)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-K"
+            ],
+            "file_date": "2013-02-27",
+            "biz_states": [
+              "AZ"
+            ],
+            "sics": [
+              "3674"
+            ],
+            "form": "10-K",
+            "adsh": "0001274494-13-000006",
+            "film_num": [
+              "13644815"
+            ],
+            "biz_locations": [
+              "Tempe, AZ"
+            ],
+            "file_type": "10-K",
+            "file_description": "10-K",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001274494-13-000040:fslrjune1310qdraft.htm",
+          "_score": 1352.2999,
+          "_source": {
+            "ciks": [
+              "0001274494"
+            ],
+            "period_ending": "2013-06-30",
+            "file_num": [
+              "001-33156"
+            ],
+            "display_names": [
+              "FIRST SOLAR, INC.  (FSLR)  (CIK 0001274494)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2013-08-07",
+            "biz_states": [
+              "AZ"
+            ],
+            "sics": [
+              "3674"
+            ],
+            "form": "10-Q",
+            "adsh": "0001274494-13-000040",
+            "film_num": [
+              "131015198"
+            ],
+            "biz_locations": [
+              "Tempe, AZ"
+            ],
+            "file_type": "10-Q",
+            "file_description": "10-Q",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001274494-13-000052:fslrseptember1310qdraft.htm",
+          "_score": 1351.6547,
+          "_source": {
+            "ciks": [
+              "0001274494"
+            ],
+            "period_ending": "2013-09-30",
+            "file_num": [
+              "001-33156"
+            ],
+            "display_names": [
+              "FIRST SOLAR, INC.  (FSLR)  (CIK 0001274494)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2013-11-01",
+            "biz_states": [
+              "AZ"
+            ],
+            "sics": [
+              "3674"
+            ],
+            "form": "10-Q",
+            "adsh": "0001274494-13-000052",
+            "film_num": [
+              "131183885"
+            ],
+            "biz_locations": [
+              "Tempe, AZ"
+            ],
+            "file_type": "10-Q",
+            "file_description": "10-Q",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001274494-15-000042:fslrseptember30201510q.htm",
+          "_score": 1351.41,
+          "_source": {
+            "ciks": [
+              "0001274494"
+            ],
+            "period_ending": "2015-09-30",
+            "file_num": [
+              "001-33156"
+            ],
+            "display_names": [
+              "FIRST SOLAR, INC.  (FSLR)  (CIK 0001274494)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2015-11-09",
+            "biz_states": [
+              "AZ"
+            ],
+            "sics": [
+              "3674"
+            ],
+            "form": "10-Q",
+            "adsh": "0001274494-15-000042",
+            "film_num": [
+              "151216301"
+            ],
+            "biz_locations": [
+              "Tempe, AZ"
+            ],
+            "file_type": "10-Q",
+            "file_description": "FORM 10-Q",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001274494-12-000015:fslrdec1110k.htm",
+          "_score": 1349.416,
+          "_source": {
+            "ciks": [
+              "0001274494"
+            ],
+            "period_ending": "2011-12-31",
+            "file_num": [
+              "001-33156"
+            ],
+            "display_names": [
+              "FIRST SOLAR, INC.  (FSLR)  (CIK 0001274494)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-K"
+            ],
+            "file_date": "2012-02-29",
+            "biz_states": [
+              "AZ"
+            ],
+            "sics": [
+              "3674"
+            ],
+            "form": "10-K",
+            "adsh": "0001274494-12-000015",
+            "film_num": [
+              "12654562"
+            ],
+            "biz_locations": [
+              "Tempe, AZ"
+            ],
+            "file_type": "10-K",
+            "file_description": "FORM 10-K PERIOD ENDED DECEMBER 31, 2011",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001274494-10-000007:form10-k.htm",
+          "_score": 1348.845,
+          "_source": {
+            "ciks": [
+              "0001274494"
+            ],
+            "period_ending": "2009-12-26",
+            "file_num": [
+              "001-33156"
+            ],
+            "display_names": [
+              "FIRST SOLAR, INC.  (FSLR)  (CIK 0001274494)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-K"
+            ],
+            "file_date": "2010-02-22",
+            "biz_states": [
+              "AZ"
+            ],
+            "sics": [
+              "3674"
+            ],
+            "form": "10-K",
+            "adsh": "0001274494-10-000007",
+            "film_num": [
+              "10621527"
+            ],
+            "biz_locations": [
+              "Tempe, AZ"
+            ],
+            "file_type": "10-K",
+            "file_description": "FORM 10-K DATED FEBRUARY 19, 2010",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001274494-14-000033:fslrjune1410qdraft.htm",
+          "_score": 1348.7858,
+          "_source": {
+            "ciks": [
+              "0001274494"
+            ],
+            "period_ending": "2014-06-30",
+            "file_num": [
+              "001-33156"
+            ],
+            "display_names": [
+              "FIRST SOLAR, INC.  (FSLR)  (CIK 0001274494)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2014-08-06",
+            "biz_states": [
+              "AZ"
+            ],
+            "sics": [
+              "3674"
+            ],
+            "form": "10-Q",
+            "adsh": "0001274494-14-000033",
+            "film_num": [
+              "141017603"
+            ],
+            "biz_locations": [
+              "Tempe, AZ"
+            ],
+            "file_type": "10-Q",
+            "file_description": "10-Q",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001274494-16-000067:fslr10-k12x31x2015.htm",
+          "_score": 1348.6605,
+          "_source": {
+            "ciks": [
+              "0001274494"
+            ],
+            "period_ending": "2015-12-31",
+            "file_num": [
+              "001-33156"
+            ],
+            "display_names": [
+              "FIRST SOLAR, INC.  (FSLR)  (CIK 0001274494)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-K"
+            ],
+            "file_date": "2016-02-24",
+            "biz_states": [
+              "AZ"
+            ],
+            "sics": [
+              "3674"
+            ],
+            "form": "10-K",
+            "adsh": "0001274494-16-000067",
+            "film_num": [
+              "161450545"
+            ],
+            "biz_locations": [
+              "Tempe, AZ"
+            ],
+            "file_type": "10-K",
+            "file_description": "FORM 10-K",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001274494-14-000042:fslrsept1410qdraft.htm",
+          "_score": 1348.5009,
+          "_source": {
+            "ciks": [
+              "0001274494"
+            ],
+            "period_ending": "2014-09-30",
+            "file_num": [
+              "001-33156"
+            ],
+            "display_names": [
+              "FIRST SOLAR, INC.  (FSLR)  (CIK 0001274494)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2014-11-07",
+            "biz_states": [
+              "AZ"
+            ],
+            "sics": [
+              "3674"
+            ],
+            "form": "10-Q",
+            "adsh": "0001274494-14-000042",
+            "film_num": [
+              "141202025"
+            ],
+            "biz_locations": [
+              "Tempe, AZ"
+            ],
+            "file_type": "10-Q",
+            "file_description": "10-Q",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000950134-09-003635:p14089e10vk.htm",
+          "_score": 1345.404,
+          "_source": {
+            "ciks": [
+              "0001274494"
+            ],
+            "period_ending": "2008-12-27",
+            "file_num": [
+              "001-33156"
+            ],
+            "display_names": [
+              "FIRST SOLAR, INC.  (FSLR)  (CIK 0001274494)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-K"
+            ],
+            "file_date": "2009-02-25",
+            "biz_states": [
+              "AZ"
+            ],
+            "sics": [
+              "3674"
+            ],
+            "form": "10-K",
+            "adsh": "0000950134-09-003635",
+            "film_num": [
+              "09632194"
+            ],
+            "biz_locations": [
+              "Tempe, AZ"
+            ],
+            "file_type": "10-K",
+            "file_description": "FORM 10-K",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001274494-15-000012:fslrmarch1510q.htm",
+          "_score": 1345.0181,
+          "_source": {
+            "ciks": [
+              "0001274494"
+            ],
+            "period_ending": "2015-03-31",
+            "file_num": [
+              "001-33156"
+            ],
+            "display_names": [
+              "FIRST SOLAR, INC.  (FSLR)  (CIK 0001274494)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2015-05-01",
+            "biz_states": [
+              "AZ"
+            ],
+            "sics": [
+              "3674"
+            ],
+            "form": "10-Q",
+            "adsh": "0001274494-15-000012",
+            "film_num": [
+              "15821448"
+            ],
+            "biz_locations": [
+              "Tempe, AZ"
+            ],
+            "file_type": "10-Q",
+            "file_description": "FORM 10-Q",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000950153-08-000367:p75017e10vk.htm",
+          "_score": 1344.9196,
+          "_source": {
+            "ciks": [
+              "0001274494"
+            ],
+            "period_ending": "2007-12-29",
+            "file_num": [
+              "001-33156"
+            ],
+            "display_names": [
+              "FIRST SOLAR, INC.  (FSLR)  (CIK 0001274494)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-K"
+            ],
+            "file_date": "2008-02-21",
+            "biz_states": [
+              "AZ"
+            ],
+            "sics": [
+              "3674"
+            ],
+            "form": "10-K",
+            "adsh": "0000950153-08-000367",
+            "film_num": [
+              "08633899"
+            ],
+            "biz_locations": [
+              "Phoenix, AZ"
+            ],
+            "file_type": "10-K",
+            "file_description": "10-K",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001274494-17-000006:fslr10-k12x31x2016.htm",
+          "_score": 1344.5854,
+          "_source": {
+            "ciks": [
+              "0001274494"
+            ],
+            "period_ending": "2016-12-31",
+            "file_num": [
+              "001-33156"
+            ],
+            "display_names": [
+              "FIRST SOLAR, INC.  (FSLR)  (CIK 0001274494)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-K"
+            ],
+            "file_date": "2017-02-22",
+            "biz_states": [
+              "AZ"
+            ],
+            "sics": [
+              "3674"
+            ],
+            "form": "10-K",
+            "adsh": "0001274494-17-000006",
+            "film_num": [
+              "17627298"
+            ],
+            "biz_locations": [
+              "Tempe, AZ"
+            ],
+            "file_type": "10-K",
+            "file_description": "FORM 10-K",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001274494-15-000033:fslrjune30201510q.htm",
+          "_score": 1343.9703,
+          "_source": {
+            "ciks": [
+              "0001274494"
+            ],
+            "period_ending": "2015-06-30",
+            "file_num": [
+              "001-33156"
+            ],
+            "display_names": [
+              "FIRST SOLAR, INC.  (FSLR)  (CIK 0001274494)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2015-08-05",
+            "biz_states": [
+              "AZ"
+            ],
+            "sics": [
+              "3674"
+            ],
+            "form": "10-Q",
+            "adsh": "0001274494-15-000033",
+            "film_num": [
+              "151027065"
+            ],
+            "biz_locations": [
+              "Tempe, AZ"
+            ],
+            "file_type": "10-Q",
+            "file_description": "FORM 10-Q",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001274494-16-000074:fslrmarch31201610q.htm",
+          "_score": 1341.386,
+          "_source": {
+            "ciks": [
+              "0001274494"
+            ],
+            "period_ending": "2016-03-31",
+            "file_num": [
+              "001-33156"
+            ],
+            "display_names": [
+              "FIRST SOLAR, INC.  (FSLR)  (CIK 0001274494)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2016-04-28",
+            "biz_states": [
+              "AZ"
+            ],
+            "sics": [
+              "3674"
+            ],
+            "form": "10-Q",
+            "adsh": "0001274494-16-000074",
+            "film_num": [
+              "161596727"
+            ],
+            "biz_locations": [
+              "Tempe, AZ"
+            ],
+            "file_type": "10-Q",
+            "file_description": "FORM 10-Q",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000950153-07-000576:p73572e10vk.htm",
+          "_score": 1341.3372,
+          "_source": {
+            "ciks": [
+              "0001274494"
+            ],
+            "period_ending": "2006-12-30",
+            "file_num": [
+              "001-33156"
+            ],
+            "display_names": [
+              "FIRST SOLAR, INC.  (FSLR)  (CIK 0001274494)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-K"
+            ],
+            "file_date": "2007-03-16",
+            "biz_states": [
+              "AZ"
+            ],
+            "sics": [
+              "3674"
+            ],
+            "form": "10-K",
+            "adsh": "0000950153-07-000576",
+            "film_num": [
+              "07697934"
+            ],
+            "biz_locations": [
+              "Phoenix, AZ"
+            ],
+            "file_type": "10-K",
+            "file_description": "10-K",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001274494-13-000017:fslrmar1310qdraft.htm",
+          "_score": 1340.5935,
+          "_source": {
+            "ciks": [
+              "0001274494"
+            ],
+            "period_ending": "2013-03-31",
+            "file_num": [
+              "001-33156"
+            ],
+            "display_names": [
+              "FIRST SOLAR, INC.  (FSLR)  (CIK 0001274494)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2013-05-07",
+            "biz_states": [
+              "AZ"
+            ],
+            "sics": [
+              "3674"
+            ],
+            "form": "10-Q",
+            "adsh": "0001274494-13-000017",
+            "film_num": [
+              "13817540"
+            ],
+            "biz_locations": [
+              "Tempe, AZ"
+            ],
+            "file_type": "10-Q",
+            "file_description": "10-Q",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001274494-11-000007:fslrdec1010k.htm",
+          "_score": 1340.075,
+          "_source": {
+            "ciks": [
+              "0001274494"
+            ],
+            "period_ending": "2010-12-31",
+            "file_num": [
+              "001-33156"
+            ],
+            "display_names": [
+              "FIRST SOLAR, INC.  (FSLR)  (CIK 0001274494)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-K"
+            ],
+            "file_date": "2011-02-28",
+            "biz_states": [
+              "AZ"
+            ],
+            "sics": [
+              "3674"
+            ],
+            "form": "10-K",
+            "adsh": "0001274494-11-000007",
+            "film_num": [
+              "11642857"
+            ],
+            "biz_locations": [
+              "Tempe, AZ"
+            ],
+            "file_type": "10-K",
+            "file_description": "10-K PERIOD ENDED DECEMBER 31, 2010",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        }
+      ]
+    },
+    "aggregations": {
+      "entity_filter": {
+        "doc_count_error_upper_bound": 0,
+        "sum_other_doc_count": 0,
+        "buckets": [
+          {
+            "key": "FIRST SOLAR, INC.  (FSLR)  (CIK 0001274494)",
+            "doc_count": 23
+          }
+        ]
+      },
+      "sic_filter": {
+        "doc_count_error_upper_bound": 0,
+        "sum_other_doc_count": 0,
+        "buckets": [
+          {
+            "key": "3674",
+            "doc_count": 23
+          }
+        ]
+      },
+      "biz_states_filter": {
+        "doc_count_error_upper_bound": 0,
+        "sum_other_doc_count": 0,
+        "buckets": [
+          {
+            "key": "AZ",
+            "doc_count": 23
+          }
+        ]
+      },
+      "form_filter": {
+        "doc_count_error_upper_bound": 0,
+        "sum_other_doc_count": 0,
+        "buckets": [
+          {
+            "key": "10-Q",
+            "doc_count": 12
+          },
+          {
+            "key": "10-K",
+            "doc_count": 11
+          }
+        ]
+      }
+    },
+    "query": {
+      "_source": {
+        "exclude": [
+          "doc_text"
+        ]
+      },
+      "query": {
+        "bool": {
+          "must": [
+            {
+              "match": {
+                "display_names": "First"
+              }
+            },
+            {
+              "match": {
+                "display_names": "Solar"
+              }
+            },
+            {
+              "match_phrase": {
+                "doc_text": "reduce inventory"
+              }
+            },
+            {
+              "match_phrase": {
+                "doc_text": "service"
+              }
+            },
+            {
+              "match_phrase": {
+                "doc_text": "manufacturing"
+              }
+            }
+          ],
+          "must_not": [],
+          "should": [],
+          "filter": [
+            {
+              "terms": {
+                "root_forms": [
+                  "10-K",
+                  "10-Q"
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "from": 0,
+      "size": 100,
+      "aggregations": {
+        "form_filter": {
+          "terms": {
+            "field": "root_forms",
+            "size": 30
+          }
+        },
+        "entity_filter": {
+          "terms": {
+            "field": "display_names.raw",
+            "size": 30
+          }
+        },
+        "sic_filter": {
+          "terms": {
+            "field": "sics",
+            "size": 30
+          }
+        },
+        "biz_states_filter": {
+          "terms": {
+            "field": "biz_states",
+            "size": 30
+          }
+        }
+      }
+    }
+  }
+}

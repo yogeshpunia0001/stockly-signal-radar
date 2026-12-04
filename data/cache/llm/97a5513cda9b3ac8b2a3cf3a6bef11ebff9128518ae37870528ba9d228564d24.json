@@ -1,0 +1,10 @@
+{
+  "signals": [
+    {
+      "signal_id": "increasing_product_variety",
+      "evidence_quote": "Moving from three standard laser chassis to forty configurable customer variants has stretched our Excel-based BOM planning beyond capacity.",
+      "confidence": 0.95,
+      "rationale": "The company highlights a rapid expansion in product configurations from three variants to forty, straining their current planning methods."
+    }
+  ]
+}

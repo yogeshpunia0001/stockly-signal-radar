@@ -1,0 +1,10 @@
+{
+  "signals": [
+    {
+      "signal_id": "material_shortages_disrupt_production",
+      "evidence_quote": "From time to time, the Company has experienced difficulty in obtaining certain materials when needed.",
+      "confidence": 0.85,
+      "rationale": "The company acknowledges experiencing difficulties in obtaining raw materials and components needed for production."
+    }
+  ]
+}

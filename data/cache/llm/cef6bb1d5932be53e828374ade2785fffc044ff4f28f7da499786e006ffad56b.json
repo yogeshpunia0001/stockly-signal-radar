@@ -1,0 +1,16 @@
+{
+  "signals": [
+    {
+      "signal_id": "material_shortages_disrupt_production",
+      "evidence_quote": "The unavailability of these components could substantially disrupt our ability to manufacture our products and fulfill sales orders.",
+      "confidence": 0.9,
+      "rationale": "The text highlights that component unavailability can disrupt manufacturing and order fulfillment."
+    },
+    {
+      "signal_id": "material_shortages_disrupt_production",
+      "evidence_quote": "Supply shortages for key components in our products may result in extended lead times or supply changes, which could disrupt or delay our scheduled product deliveries to our end customers",
+      "confidence": 0.95,
+      "rationale": "Supply shortages directly lead to extended lead times and delayed product deliveries."
+    }
+  ]
+}

@@ -1,0 +1,4787 @@
+{
+  "source": "sec_edgar",
+  "query": {
+    "params": {
+      "q": "\"material shortages\" \"production\"",
+      "forms": "10-K,10-Q",
+      "dateRange": "custom",
+      "startdt": "2024-01-01"
+    }
+  },
+  "cached_at": "2026-12-04T05:29:30.346482+00:00",
+  "payload": {
+    "took": 450,
+    "timed_out": false,
+    "_shards": {
+      "total": 50,
+      "successful": 50,
+      "skipped": 0,
+      "failed": 0
+    },
+    "hits": {
+      "total": {
+        "value": 6503,
+        "relation": "eq"
+      },
+      "max_score": 13.461897,
+      "hits": [
+        {
+          "_index": "edgar_file",
+          "_id": "0000950134-04-008270:c85800e10vq.htm",
+          "_score": 13.461897,
+          "_source": {
+            "ciks": [
+              "0000082166"
+            ],
+            "period_ending": "2004-04-30",
+            "file_num": [
+              "001-07982"
+            ],
+            "display_names": [
+              "RAVEN INDUSTRIES INC  (CIK 0000082166)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2004-06-01",
+            "biz_states": [
+              "SD"
+            ],
+            "sics": [
+              "3672"
+            ],
+            "form": "10-Q",
+            "adsh": "0000950134-04-008270",
+            "film_num": [
+              "04841231"
+            ],
+            "biz_locations": [
+              "Sioux Falls, SD"
+            ],
+            "file_type": "10-Q",
+            "file_description": "FORM 10-Q",
+            "inc_states": [
+              "SD"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001193125-04-195445:d10q.htm",
+          "_score": 12.988325,
+          "_source": {
+            "ciks": [
+              "0001016100"
+            ],
+            "period_ending": "2004-09-30",
+            "file_num": [
+              "001-31770"
+            ],
+            "display_names": [
+              "DIGITAL LIGHTWAVE INC  (CIK 0001016100)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2004-11-12",
+            "biz_states": [
+              "FL"
+            ],
+            "sics": [
+              "3663"
+            ],
+            "form": "10-Q",
+            "adsh": "0001193125-04-195445",
+            "film_num": [
+              "041140060"
+            ],
+            "biz_locations": [
+              "Clearwater, FL"
+            ],
+            "file_type": "10-Q",
+            "file_description": "FOR THE QUARTERLY PERIOD ENDED SEPTEMBER 30, 2004",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000950124-01-500408:k61783ex99.htm",
+          "_score": 12.526957,
+          "_source": {
+            "ciks": [
+              "0001072342"
+            ],
+            "period_ending": "2001-03-31",
+            "file_num": [
+              "001-14787"
+            ],
+            "display_names": [
+              "DELPHI AUTOMOTIVE SYSTEMS CORP  (CIK 0001072342)"
+            ],
+            "xsl": null,
+            "sequence": 2,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2001-04-19",
+            "biz_states": [
+              "MI"
+            ],
+            "sics": [
+              "3714"
+            ],
+            "form": "10-Q",
+            "adsh": "0000950124-01-500408",
+            "film_num": [
+              "1606490"
+            ],
+            "biz_locations": [
+              "Troy, MI"
+            ],
+            "file_type": "EX-99",
+            "file_description": "2001 FIRST QUARTER FINANCIAL RESULTS",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001193125-05-052193:d10k.htm",
+          "_score": 12.391783,
+          "_source": {
+            "ciks": [
+              "0000060849"
+            ],
+            "period_ending": "2004-12-31",
+            "file_num": [
+              "000-02612"
+            ],
+            "display_names": [
+              "LUFKIN INDUSTRIES INC  (CIK 0000060849)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-K"
+            ],
+            "file_date": "2005-03-16",
+            "biz_states": [
+              "TX"
+            ],
+            "sics": [
+              "3560"
+            ],
+            "form": "10-K",
+            "adsh": "0001193125-05-052193",
+            "film_num": [
+              "05683811"
+            ],
+            "biz_locations": [
+              "Lufkin, TX"
+            ],
+            "file_type": "10-K",
+            "file_description": "FORM 10-K FOR YEAR ENDING DECEMBER 31, 2004",
+            "inc_states": [
+              "TX"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000950124-01-503558:k65455ex99.txt",
+          "_score": 12.28151,
+          "_source": {
+            "ciks": [
+              "0001072342"
+            ],
+            "period_ending": "2001-09-30",
+            "file_num": [
+              "001-14787"
+            ],
+            "display_names": [
+              "DELPHI AUTOMOTIVE SYSTEMS CORP  (CIK 0001072342)"
+            ],
+            "xsl": null,
+            "sequence": 3,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2001-10-16",
+            "biz_states": [
+              "MI"
+            ],
+            "sics": [
+              "3714"
+            ],
+            "form": "10-Q",
+            "adsh": "0000950124-01-503558",
+            "film_num": [
+              "1759969"
+            ],
+            "biz_locations": [
+              "Troy, MI"
+            ],
+            "file_type": "EX-99",
+            "file_description": "PRESS RELEASE DATED OCTOBER 16, 2001",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001193125-11-045207:R25.xml",
+          "_score": 12.127595,
+          "_source": {
+            "ciks": [
+              "0000912513"
+            ],
+            "period_ending": "2010-12-31",
+            "file_num": [
+              "001-12372"
+            ],
+            "display_names": [
+              "CYTEC INDUSTRIES INC/DE/  (CIK 0000912513)"
+            ],
+            "xsl": null,
+            "sequence": 52,
+            "root_forms": [
+              "10-K"
+            ],
+            "file_date": "2011-02-24",
+            "biz_states": [
+              "NJ"
+            ],
+            "sics": [
+              "2890"
+            ],
+            "form": "10-K",
+            "adsh": "0001193125-11-045207",
+            "film_num": [
+              "11636027"
+            ],
+            "biz_locations": [
+              "West Paterson, NJ"
+            ],
+            "file_type": "XML",
+            "file_description": "IDEA: RISKS AND UNCERTAINTIES",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000721371-18-000020:a18q2_10qx123117xexhibit991.htm",
+          "_score": 11.999758,
+          "_source": {
+            "ciks": [
+              "0000721371"
+            ],
+            "period_ending": "2017-12-31",
+            "file_num": [
+              "001-11373"
+            ],
+            "display_names": [
+              "CARDINAL HEALTH INC  (CAH)  (CIK 0000721371)"
+            ],
+            "xsl": null,
+            "sequence": 10,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2018-02-08",
+            "biz_states": [
+              "OH"
+            ],
+            "sics": [
+              "5122"
+            ],
+            "form": "10-Q",
+            "adsh": "0000721371-18-000020",
+            "film_num": [
+              "18586213"
+            ],
+            "biz_locations": [
+              "Dublin, OH"
+            ],
+            "file_type": "EX-99.1",
+            "file_description": "EXHIBIT 99.1",
+            "inc_states": [
+              "OH"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001140361-07-004726:form10k.htm",
+          "_score": 11.984701,
+          "_source": {
+            "ciks": [
+              "0000060849"
+            ],
+            "period_ending": "2006-12-31",
+            "file_num": [
+              "000-02612"
+            ],
+            "display_names": [
+              "LUFKIN INDUSTRIES INC  (CIK 0000060849)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-K"
+            ],
+            "file_date": "2007-03-01",
+            "biz_states": [
+              "TX"
+            ],
+            "sics": [
+              "3560"
+            ],
+            "form": "10-K",
+            "adsh": "0001140361-07-004726",
+            "film_num": [
+              "07663574"
+            ],
+            "biz_locations": [
+              "Lufkin, TX"
+            ],
+            "file_type": "10-K",
+            "file_description": "FORM 10-K",
+            "inc_states": [
+              "TX"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000950124-01-502354:k62857ex99.txt",
+          "_score": 11.96985,
+          "_source": {
+            "ciks": [
+              "0001072342"
+            ],
+            "period_ending": "2001-06-30",
+            "file_num": [
+              "001-14787"
+            ],
+            "display_names": [
+              "DELPHI AUTOMOTIVE SYSTEMS CORP  (CIK 0001072342)"
+            ],
+            "xsl": null,
+            "sequence": 4,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2001-07-18",
+            "biz_states": [
+              "MI"
+            ],
+            "sics": [
+              "3714"
+            ],
+            "form": "10-Q",
+            "adsh": "0000950124-01-502354",
+            "film_num": [
+              "1683886"
+            ],
+            "biz_locations": [
+              "Troy, MI"
+            ],
+            "file_type": "EX-99",
+            "file_description": "PRESS RELEASE DATED JULY 18, 2001",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000721371-18-000038:a18q3_10qx033118xexhibit991.htm",
+          "_score": 11.9475765,
+          "_source": {
+            "ciks": [
+              "0000721371"
+            ],
+            "period_ending": "2018-03-31",
+            "file_num": [
+              "001-11373"
+            ],
+            "display_names": [
+              "CARDINAL HEALTH INC  (CAH)  (CIK 0000721371)"
+            ],
+            "xsl": null,
+            "sequence": 7,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2018-05-09",
+            "biz_states": [
+              "OH"
+            ],
+            "sics": [
+              "5122"
+            ],
+            "form": "10-Q",
+            "adsh": "0000721371-18-000038",
+            "film_num": [
+              "18816886"
+            ],
+            "biz_locations": [
+              "Dublin, OH"
+            ],
+            "file_type": "EX-99.1",
+            "file_description": "EXHIBIT 99.1",
+            "inc_states": [
+              "OH"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000721371-21-000011:a21q2_10qx123120xexhibit991.htm",
+          "_score": 11.926249,
+          "_source": {
+            "ciks": [
+              "0000721371"
+            ],
+            "period_ending": "2020-12-31",
+            "file_num": [
+              "001-11373"
+            ],
+            "display_names": [
+              "CARDINAL HEALTH INC  (CAH)  (CIK 0000721371)"
+            ],
+            "xsl": null,
+            "sequence": 5,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2021-02-05",
+            "biz_states": [
+              "OH"
+            ],
+            "sics": [
+              "5122"
+            ],
+            "form": "10-Q",
+            "adsh": "0000721371-21-000011",
+            "film_num": [
+              "21596435"
+            ],
+            "biz_locations": [
+              "Dublin, OH"
+            ],
+            "file_type": "EX-99.1",
+            "file_description": "EX-99.1",
+            "inc_states": [
+              "OH"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000721371-17-000083:a17q4_10kx063017xexhibit991.htm",
+          "_score": 11.915636,
+          "_source": {
+            "ciks": [
+              "0000721371"
+            ],
+            "period_ending": "2017-06-30",
+            "file_num": [
+              "001-11373"
+            ],
+            "display_names": [
+              "CARDINAL HEALTH INC  (CAH)  (CIK 0000721371)"
+            ],
+            "xsl": null,
+            "sequence": 13,
+            "root_forms": [
+              "10-K"
+            ],
+            "file_date": "2017-08-10",
+            "biz_states": [
+              "OH"
+            ],
+            "sics": [
+              "5122"
+            ],
+            "form": "10-K",
+            "adsh": "0000721371-17-000083",
+            "film_num": [
+              "171022373"
+            ],
+            "biz_locations": [
+              "Dublin, OH"
+            ],
+            "file_type": "EX-99.1",
+            "file_description": "EXHIBIT 99.1",
+            "inc_states": [
+              "OH"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000721371-17-000145:a18q1_10qx093017xexhibit991.htm",
+          "_score": 11.906584,
+          "_source": {
+            "ciks": [
+              "0000721371"
+            ],
+            "period_ending": "2017-09-30",
+            "file_num": [
+              "001-11373"
+            ],
+            "display_names": [
+              "CARDINAL HEALTH INC  (CAH)  (CIK 0000721371)"
+            ],
+            "xsl": null,
+            "sequence": 12,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2017-11-07",
+            "biz_states": [
+              "OH"
+            ],
+            "sics": [
+              "5122"
+            ],
+            "form": "10-Q",
+            "adsh": "0000721371-17-000145",
+            "film_num": [
+              "171183659"
+            ],
+            "biz_locations": [
+              "Dublin, OH"
+            ],
+            "file_type": "EX-99.1",
+            "file_description": "EXHIBIT 99.1",
+            "inc_states": [
+              "OH"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000721371-18-000077:a18q4_10kx063018xexhibit991.htm",
+          "_score": 11.818579,
+          "_source": {
+            "ciks": [
+              "0000721371"
+            ],
+            "period_ending": "2018-06-30",
+            "file_num": [
+              "001-11373"
+            ],
+            "display_names": [
+              "CARDINAL HEALTH INC  (CAH)  (CIK 0000721371)"
+            ],
+            "xsl": null,
+            "sequence": 10,
+            "root_forms": [
+              "10-K"
+            ],
+            "file_date": "2018-08-22",
+            "biz_states": [
+              "OH"
+            ],
+            "sics": [
+              "5122"
+            ],
+            "form": "10-K",
+            "adsh": "0000721371-18-000077",
+            "film_num": [
+              "181032741"
+            ],
+            "biz_locations": [
+              "Dublin, OH"
+            ],
+            "file_type": "EX-99.1",
+            "file_description": "EXHIBIT 99.1",
+            "inc_states": [
+              "OH"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000721371-19-000030:a19q3_10qx33119xexhibit991.htm",
+          "_score": 11.814682,
+          "_source": {
+            "ciks": [
+              "0000721371"
+            ],
+            "period_ending": "2019-03-31",
+            "file_num": [
+              "001-11373"
+            ],
+            "display_names": [
+              "CARDINAL HEALTH INC  (CAH)  (CIK 0000721371)"
+            ],
+            "xsl": null,
+            "sequence": 5,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2019-05-09",
+            "biz_states": [
+              "OH"
+            ],
+            "sics": [
+              "5122"
+            ],
+            "form": "10-Q",
+            "adsh": "0000721371-19-000030",
+            "film_num": [
+              "19809043"
+            ],
+            "biz_locations": [
+              "Dublin, OH"
+            ],
+            "file_type": "EX-99.1",
+            "file_description": "EXHIBIT 99.1",
+            "inc_states": [
+              "OH"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000721371-19-000010:a19q2_10qx123118xexhibit991.htm",
+          "_score": 11.802352,
+          "_source": {
+            "ciks": [
+              "0000721371"
+            ],
+            "period_ending": "2018-12-31",
+            "file_num": [
+              "001-11373"
+            ],
+            "display_names": [
+              "CARDINAL HEALTH INC  (CAH)  (CIK 0000721371)"
+            ],
+            "xsl": null,
+            "sequence": 7,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2019-02-07",
+            "biz_states": [
+              "OH"
+            ],
+            "sics": [
+              "5122"
+            ],
+            "form": "10-Q",
+            "adsh": "0000721371-19-000010",
+            "film_num": [
+              "19573643"
+            ],
+            "biz_locations": [
+              "Dublin, OH"
+            ],
+            "file_type": "EX-99.1",
+            "file_description": "EXHIBIT 99.1",
+            "inc_states": [
+              "OH"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000721371-18-000100:a19q1_10qx093018xexhibit991.htm",
+          "_score": 11.80221,
+          "_source": {
+            "ciks": [
+              "0000721371"
+            ],
+            "period_ending": "2018-09-30",
+            "file_num": [
+              "001-11373"
+            ],
+            "display_names": [
+              "CARDINAL HEALTH INC  (CAH)  (CIK 0000721371)"
+            ],
+            "xsl": null,
+            "sequence": 7,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2018-11-08",
+            "biz_states": [
+              "OH"
+            ],
+            "sics": [
+              "5122"
+            ],
+            "form": "10-Q",
+            "adsh": "0000721371-18-000100",
+            "film_num": [
+              "181168431"
+            ],
+            "biz_locations": [
+              "Dublin, OH"
+            ],
+            "file_type": "EX-99.1",
+            "file_description": "EXHIBIT 99.1",
+            "inc_states": [
+              "OH"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000721371-19-000090:a19q4_10kx63019xexhibit991.htm",
+          "_score": 11.80221,
+          "_source": {
+            "ciks": [
+              "0000721371"
+            ],
+            "period_ending": "2019-06-30",
+            "file_num": [
+              "001-11373"
+            ],
+            "display_names": [
+              "CARDINAL HEALTH INC  (CAH)  (CIK 0000721371)"
+            ],
+            "xsl": null,
+            "sequence": 10,
+            "root_forms": [
+              "10-K"
+            ],
+            "file_date": "2019-08-20",
+            "biz_states": [
+              "OH"
+            ],
+            "sics": [
+              "5122"
+            ],
+            "form": "10-K",
+            "adsh": "0000721371-19-000090",
+            "film_num": [
+              "191039954"
+            ],
+            "biz_locations": [
+              "Dublin, OH"
+            ],
+            "file_type": "EX-99.1",
+            "file_description": "EXHIBIT 99.1",
+            "inc_states": [
+              "OH"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001193125-06-056441:d10k.htm",
+          "_score": 11.780795,
+          "_source": {
+            "ciks": [
+              "0000060849"
+            ],
+            "period_ending": "2005-12-31",
+            "file_num": [
+              "000-02612"
+            ],
+            "display_names": [
+              "LUFKIN INDUSTRIES INC  (CIK 0000060849)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-K"
+            ],
+            "file_date": "2006-03-16",
+            "biz_states": [
+              "TX"
+            ],
+            "sics": [
+              "3560"
+            ],
+            "form": "10-K",
+            "adsh": "0001193125-06-056441",
+            "film_num": [
+              "06691215"
+            ],
+            "biz_locations": [
+              "Lufkin, TX"
+            ],
+            "file_type": "10-K",
+            "file_description": "FORM 10-K FOR YEAR ENDED DECEMBER 31, 2005",
+            "inc_states": [
+              "TX"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000721371-21-000041:a21q3_10qx033121xexhibit991.htm",
+          "_score": 11.730376,
+          "_source": {
+            "ciks": [
+              "0000721371"
+            ],
+            "period_ending": "2021-03-31",
+            "file_num": [
+              "001-11373"
+            ],
+            "display_names": [
+              "CARDINAL HEALTH INC  (CAH)  (CIK 0000721371)"
+            ],
+            "xsl": null,
+            "sequence": 5,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2021-05-06",
+            "biz_states": [
+              "OH"
+            ],
+            "sics": [
+              "5122"
+            ],
+            "form": "10-Q",
+            "adsh": "0000721371-21-000041",
+            "film_num": [
+              "21898203"
+            ],
+            "biz_locations": [
+              "Dublin, OH"
+            ],
+            "file_type": "EX-99.1",
+            "file_description": "EX-99.1",
+            "inc_states": [
+              "OH"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000721371-19-000127:a20q110q93019exhibit991.htm",
+          "_score": 11.681851,
+          "_source": {
+            "ciks": [
+              "0000721371"
+            ],
+            "period_ending": "2019-09-30",
+            "file_num": [
+              "001-11373"
+            ],
+            "display_names": [
+              "CARDINAL HEALTH INC  (CAH)  (CIK 0000721371)"
+            ],
+            "xsl": null,
+            "sequence": 5,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2019-11-07",
+            "biz_states": [
+              "OH"
+            ],
+            "sics": [
+              "5122"
+            ],
+            "form": "10-Q",
+            "adsh": "0000721371-19-000127",
+            "film_num": [
+              "191200639"
+            ],
+            "biz_locations": [
+              "Dublin, OH"
+            ],
+            "file_type": "EX-99.1",
+            "file_description": "EXHIBIT 99.1",
+            "inc_states": [
+              "OH"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000721371-20-000023:a20q210q123119exhibit9.htm",
+          "_score": 11.666275,
+          "_source": {
+            "ciks": [
+              "0000721371"
+            ],
+            "period_ending": "2019-12-31",
+            "file_num": [
+              "001-11373"
+            ],
+            "display_names": [
+              "CARDINAL HEALTH INC  (CAH)  (CIK 0000721371)"
+            ],
+            "xsl": null,
+            "sequence": 9,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2020-02-06",
+            "biz_states": [
+              "OH"
+            ],
+            "sics": [
+              "5122"
+            ],
+            "form": "10-Q",
+            "adsh": "0000721371-20-000023",
+            "film_num": [
+              "20582888"
+            ],
+            "biz_locations": [
+              "Dublin, OH"
+            ],
+            "file_type": "EX-99.1",
+            "file_description": "EXHIBIT 99.1",
+            "inc_states": [
+              "OH"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001144204-07-061682:v094242_10q.htm",
+          "_score": 11.6652775,
+          "_source": {
+            "ciks": [
+              "0000764039"
+            ],
+            "period_ending": "2007-09-30",
+            "file_num": [
+              "001-13924"
+            ],
+            "display_names": [
+              "SIMCLAR INC  (CIK 0000764039)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2007-11-14",
+            "biz_states": [
+              "FL"
+            ],
+            "sics": [
+              "3679"
+            ],
+            "form": "10-Q",
+            "adsh": "0001144204-07-061682",
+            "film_num": [
+              "071246002"
+            ],
+            "biz_locations": [
+              "Hialeah, FL"
+            ],
+            "file_type": "10-Q",
+            "file_description": null,
+            "inc_states": [
+              "FL"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000721371-20-000043:a20q310q33120exhibit991.htm",
+          "_score": 11.656389,
+          "_source": {
+            "ciks": [
+              "0000721371"
+            ],
+            "period_ending": "2020-03-31",
+            "file_num": [
+              "001-11373"
+            ],
+            "display_names": [
+              "CARDINAL HEALTH INC  (CAH)  (CIK 0000721371)"
+            ],
+            "xsl": null,
+            "sequence": 5,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2020-05-11",
+            "biz_states": [
+              "OH"
+            ],
+            "sics": [
+              "5122"
+            ],
+            "form": "10-Q",
+            "adsh": "0000721371-20-000043",
+            "film_num": [
+              "20862888"
+            ],
+            "biz_locations": [
+              "Dublin, OH"
+            ],
+            "file_type": "EX-99.1",
+            "file_description": "EXHIBIT 99.1",
+            "inc_states": [
+              "OH"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001185185-21-000796:hookerfurn20210502_10q.htm",
+          "_score": 11.6271515,
+          "_source": {
+            "ciks": [
+              "0001077688"
+            ],
+            "period_ending": "2021-05-02",
+            "file_num": [
+              "000-25349"
+            ],
+            "display_names": [
+              "HOOKER FURNITURE CORP  (HOFT)  (CIK 0001077688)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2021-06-10",
+            "biz_states": [
+              "VA"
+            ],
+            "sics": [
+              "2510"
+            ],
+            "form": "10-Q",
+            "adsh": "0001185185-21-000796",
+            "film_num": [
+              "211008534"
+            ],
+            "biz_locations": [
+              "Martinsville, VA"
+            ],
+            "file_type": "10-Q",
+            "file_description": "FORM 10-Q",
+            "inc_states": [
+              "VA"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000721371-24-000121:a25q1_10qx093024xexhibit991.htm",
+          "_score": 11.621131,
+          "_source": {
+            "ciks": [
+              "0000721371"
+            ],
+            "period_ending": "2024-09-30",
+            "file_num": [
+              "001-11373"
+            ],
+            "display_names": [
+              "CARDINAL HEALTH INC  (CAH)  (CIK 0000721371)"
+            ],
+            "xsl": null,
+            "sequence": "5",
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2024-11-01",
+            "biz_states": [
+              "OH"
+            ],
+            "sics": [
+              "5122"
+            ],
+            "form": "10-Q",
+            "adsh": "0000721371-24-000121",
+            "film_num": [
+              "241417215"
+            ],
+            "biz_locations": [
+              "Dublin, OH"
+            ],
+            "file_type": "EX-99.1",
+            "file_description": "EX-99.1",
+            "inc_states": [
+              "OH"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000721371-25-000038:a25q3_10qx33125xexhibit991.htm",
+          "_score": 11.621131,
+          "_source": {
+            "ciks": [
+              "0000721371"
+            ],
+            "period_ending": "2025-03-31",
+            "file_num": [
+              "001-11373"
+            ],
+            "display_names": [
+              "CARDINAL HEALTH INC  (CAH)  (CIK 0000721371)"
+            ],
+            "xsl": null,
+            "sequence": "5",
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2025-05-01",
+            "biz_states": [
+              "OH"
+            ],
+            "sics": [
+              "5122"
+            ],
+            "form": "10-Q",
+            "adsh": "0000721371-25-000038",
+            "film_num": [
+              "25899747"
+            ],
+            "biz_locations": [
+              "Dublin, OH"
+            ],
+            "file_type": "EX-99.1",
+            "file_description": "EX-99.1",
+            "inc_states": [
+              "OH"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000721371-23-000060:a23q4_10kx063023xexhibit991.htm",
+          "_score": 11.617157,
+          "_source": {
+            "ciks": [
+              "0000721371"
+            ],
+            "period_ending": "2023-06-30",
+            "file_num": [
+              "001-11373"
+            ],
+            "display_names": [
+              "CARDINAL HEALTH INC  (CAH)  (CIK 0000721371)"
+            ],
+            "xsl": null,
+            "sequence": 8,
+            "root_forms": [
+              "10-K"
+            ],
+            "file_date": "2023-08-15",
+            "biz_states": [
+              "OH"
+            ],
+            "sics": [
+              "5122"
+            ],
+            "form": "10-K",
+            "adsh": "0000721371-23-000060",
+            "film_num": [
+              "231173335"
+            ],
+            "biz_locations": [
+              "Dublin, OH"
+            ],
+            "file_type": "EX-99.1",
+            "file_description": "EX-99.1",
+            "inc_states": [
+              "OH"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000721371-22-000032:a22q3_10qx033122xexhibit991.htm",
+          "_score": 11.616573,
+          "_source": {
+            "ciks": [
+              "0000721371"
+            ],
+            "period_ending": "2022-03-31",
+            "file_num": [
+              "001-11373"
+            ],
+            "display_names": [
+              "CARDINAL HEALTH INC  (CAH)  (CIK 0000721371)"
+            ],
+            "xsl": null,
+            "sequence": 6,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2022-05-05",
+            "biz_states": [
+              "OH"
+            ],
+            "sics": [
+              "5122"
+            ],
+            "form": "10-Q",
+            "adsh": "0000721371-22-000032",
+            "film_num": [
+              "22896601"
+            ],
+            "biz_locations": [
+              "Dublin, OH"
+            ],
+            "file_type": "EX-99.1",
+            "file_description": "EX-99.1",
+            "inc_states": [
+              "OH"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000721371-24-000056:a24q4_10kx063024xex9911.htm",
+          "_score": 11.616573,
+          "_source": {
+            "ciks": [
+              "0000721371"
+            ],
+            "period_ending": "2024-06-30",
+            "file_num": [
+              "001-11373"
+            ],
+            "display_names": [
+              "CARDINAL HEALTH INC  (CAH)  (CIK 0000721371)"
+            ],
+            "xsl": null,
+            "sequence": 13,
+            "root_forms": [
+              "10-K"
+            ],
+            "file_date": "2024-08-14",
+            "biz_states": [
+              "OH"
+            ],
+            "sics": [
+              "5122"
+            ],
+            "form": "10-K",
+            "adsh": "0000721371-24-000056",
+            "film_num": [
+              "241204403"
+            ],
+            "biz_locations": [
+              "Dublin, OH"
+            ],
+            "file_type": "EX-99.1",
+            "file_description": "EX-99.1",
+            "inc_states": [
+              "OH"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000721371-25-000079:a25q4_10kx063025xexhibit991.htm",
+          "_score": 11.61305,
+          "_source": {
+            "ciks": [
+              "0000721371"
+            ],
+            "period_ending": "2025-06-30",
+            "file_num": [
+              "001-11373"
+            ],
+            "display_names": [
+              "CARDINAL HEALTH INC  (CAH)  (CIK 0000721371)"
+            ],
+            "xsl": null,
+            "sequence": "9",
+            "root_forms": [
+              "10-K"
+            ],
+            "file_date": "2025-08-12",
+            "biz_states": [
+              "OH"
+            ],
+            "sics": [
+              "5122"
+            ],
+            "form": "10-K",
+            "adsh": "0000721371-25-000079",
+            "film_num": [
+              "251204298"
+            ],
+            "biz_locations": [
+              "Dublin, OH"
+            ],
+            "file_type": "EX-99.1",
+            "file_description": "EX-99.1",
+            "inc_states": [
+              "OH"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001628280-24-002813:a24q2_10qx123123xexhibit991.htm",
+          "_score": 11.612209,
+          "_source": {
+            "ciks": [
+              "0000721371"
+            ],
+            "period_ending": "2023-12-31",
+            "file_num": [
+              "001-11373"
+            ],
+            "display_names": [
+              "CARDINAL HEALTH INC  (CAH)  (CIK 0000721371)"
+            ],
+            "xsl": null,
+            "sequence": 6,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2024-02-01",
+            "biz_states": [
+              "OH"
+            ],
+            "sics": [
+              "5122"
+            ],
+            "form": "10-Q",
+            "adsh": "0001628280-24-002813",
+            "film_num": [
+              "24585168"
+            ],
+            "biz_locations": [
+              "Dublin, OH"
+            ],
+            "file_type": "EX-99.1",
+            "file_description": "EX-99.1",
+            "inc_states": [
+              "OH"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000721371-24-000038:a24q3_10qx33124xexhibit991.htm",
+          "_score": 11.611214,
+          "_source": {
+            "ciks": [
+              "0000721371"
+            ],
+            "period_ending": "2024-03-31",
+            "file_num": [
+              "001-11373"
+            ],
+            "display_names": [
+              "CARDINAL HEALTH INC  (CAH)  (CIK 0000721371)"
+            ],
+            "xsl": null,
+            "sequence": 10,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2024-05-02",
+            "biz_states": [
+              "OH"
+            ],
+            "sics": [
+              "5122"
+            ],
+            "form": "10-Q",
+            "adsh": "0000721371-24-000038",
+            "film_num": [
+              "24905575"
+            ],
+            "biz_locations": [
+              "Dublin, OH"
+            ],
+            "file_type": "EX-99.1",
+            "file_description": "EX-99.1",
+            "inc_states": [
+              "OH"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000721371-26-000043:a27q1_10qx093026xexhibit991.htm",
+          "_score": 11.611086,
+          "_source": {
+            "ciks": [
+              "0000721371"
+            ],
+            "period_ending": "2026-09-30",
+            "file_num": [
+              "001-11373"
+            ],
+            "display_names": [
+              "CARDINAL HEALTH INC  (CAH)  (CIK 0000721371)"
+            ],
+            "xsl": null,
+            "sequence": "6",
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2026-11-05",
+            "biz_states": [
+              "OH"
+            ],
+            "sics": [
+              "5122"
+            ],
+            "form": "10-Q",
+            "adsh": "0000721371-26-000043",
+            "film_num": [
+              "261525061"
+            ],
+            "biz_locations": [
+              "Dublin, OH"
+            ],
+            "file_type": "EX-99.1",
+            "ma_i_individual": null,
+            "file_description": "EX-99.1",
+            "inc_states": [
+              "OH"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000721371-26-000018:a26q3_10qx033126xexhibit991.htm",
+          "_score": 11.60585,
+          "_source": {
+            "ciks": [
+              "0000721371"
+            ],
+            "period_ending": "2026-03-31",
+            "file_num": [
+              "001-11373"
+            ],
+            "display_names": [
+              "CARDINAL HEALTH INC  (CAH)  (CIK 0000721371)"
+            ],
+            "xsl": null,
+            "sequence": "5",
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2026-04-30",
+            "biz_states": [
+              "OH"
+            ],
+            "sics": [
+              "5122"
+            ],
+            "form": "10-Q",
+            "adsh": "0000721371-26-000018",
+            "film_num": [
+              "26920391"
+            ],
+            "biz_locations": [
+              "Dublin, OH"
+            ],
+            "file_type": "EX-99.1",
+            "file_description": "EX-99.1",
+            "inc_states": [
+              "OH"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000721371-20-000131:a21q110q093020ex991.htm",
+          "_score": 11.602617,
+          "_source": {
+            "ciks": [
+              "0000721371"
+            ],
+            "period_ending": "2020-09-30",
+            "file_num": [
+              "001-11373"
+            ],
+            "display_names": [
+              "CARDINAL HEALTH INC  (CAH)  (CIK 0000721371)"
+            ],
+            "xsl": null,
+            "sequence": 5,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2020-11-05",
+            "biz_states": [
+              "OH"
+            ],
+            "sics": [
+              "5122"
+            ],
+            "form": "10-Q",
+            "adsh": "0000721371-20-000131",
+            "film_num": [
+              "201290733"
+            ],
+            "biz_locations": [
+              "Dublin, OH"
+            ],
+            "file_type": "EX-99.1",
+            "file_description": "EX-99.1",
+            "inc_states": [
+              "OH"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000721371-21-000116:a22q1_10qx093021xexhibit991.htm",
+          "_score": 11.601025,
+          "_source": {
+            "ciks": [
+              "0000721371"
+            ],
+            "period_ending": "2021-09-30",
+            "file_num": [
+              "001-11373"
+            ],
+            "display_names": [
+              "CARDINAL HEALTH INC  (CAH)  (CIK 0000721371)"
+            ],
+            "xsl": null,
+            "sequence": 7,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2021-11-09",
+            "biz_states": [
+              "OH"
+            ],
+            "sics": [
+              "5122"
+            ],
+            "form": "10-Q",
+            "adsh": "0000721371-21-000116",
+            "film_num": [
+              "211390101"
+            ],
+            "biz_locations": [
+              "Dublin, OH"
+            ],
+            "file_type": "EX-99.1",
+            "file_description": "EX-99.1",
+            "inc_states": [
+              "OH"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000721371-23-000084:a24q1_10qx093023xex99111.htm",
+          "_score": 11.599695,
+          "_source": {
+            "ciks": [
+              "0000721371"
+            ],
+            "period_ending": "2023-09-30",
+            "file_num": [
+              "001-11373"
+            ],
+            "display_names": [
+              "CARDINAL HEALTH INC  (CAH)  (CIK 0000721371)"
+            ],
+            "xsl": null,
+            "sequence": 7,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2023-11-03",
+            "biz_states": [
+              "OH"
+            ],
+            "sics": [
+              "5122"
+            ],
+            "form": "10-Q",
+            "adsh": "0000721371-23-000084",
+            "film_num": [
+              "231374603"
+            ],
+            "biz_locations": [
+              "Dublin, OH"
+            ],
+            "file_type": "EX-99.1",
+            "file_description": "EX-99.1",
+            "inc_states": [
+              "OH"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000721371-22-000013:a22q2_10qx123121xexhibit991.htm",
+          "_score": 11.598299,
+          "_source": {
+            "ciks": [
+              "0000721371"
+            ],
+            "period_ending": "2021-12-31",
+            "file_num": [
+              "001-11373"
+            ],
+            "display_names": [
+              "CARDINAL HEALTH INC  (CAH)  (CIK 0000721371)"
+            ],
+            "xsl": null,
+            "sequence": 9,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2022-02-03",
+            "biz_states": [
+              "OH"
+            ],
+            "sics": [
+              "5122"
+            ],
+            "form": "10-Q",
+            "adsh": "0000721371-22-000013",
+            "film_num": [
+              "22588641"
+            ],
+            "biz_locations": [
+              "Dublin, OH"
+            ],
+            "file_type": "EX-99.1",
+            "file_description": "EX-99.1",
+            "inc_states": [
+              "OH"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000721371-26-000038:a26q4_10kx063026xexhibit991.htm",
+          "_score": 11.582022,
+          "_source": {
+            "ciks": [
+              "0000721371"
+            ],
+            "period_ending": "2026-06-30",
+            "file_num": [
+              "001-11373"
+            ],
+            "display_names": [
+              "CARDINAL HEALTH INC  (CAH)  (CIK 0000721371)"
+            ],
+            "xsl": null,
+            "sequence": "7",
+            "root_forms": [
+              "10-K"
+            ],
+            "file_date": "2026-08-11",
+            "biz_states": [
+              "OH"
+            ],
+            "sics": [
+              "5122"
+            ],
+            "form": "10-K",
+            "adsh": "0000721371-26-000038",
+            "film_num": [
+              "261260842"
+            ],
+            "biz_locations": [
+              "Dublin, OH"
+            ],
+            "file_type": "EX-99.1",
+            "file_description": "EX-99.1",
+            "inc_states": [
+              "OH"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000721371-25-000130:a26q1_10qx093025xexhibit991.htm",
+          "_score": 11.574423,
+          "_source": {
+            "ciks": [
+              "0000721371"
+            ],
+            "period_ending": "2025-09-30",
+            "file_num": [
+              "001-11373"
+            ],
+            "display_names": [
+              "CARDINAL HEALTH INC  (CAH)  (CIK 0000721371)"
+            ],
+            "xsl": null,
+            "sequence": "5",
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2025-10-30",
+            "biz_states": [
+              "OH"
+            ],
+            "sics": [
+              "5122"
+            ],
+            "form": "10-Q",
+            "adsh": "0000721371-25-000130",
+            "film_num": [
+              "251432410"
+            ],
+            "biz_locations": [
+              "Dublin, OH"
+            ],
+            "file_type": "EX-99.1",
+            "file_description": "EX-99.1",
+            "inc_states": [
+              "OH"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000721371-20-000089:a20q410k63020exhibit991.htm",
+          "_score": 11.574051,
+          "_source": {
+            "ciks": [
+              "0000721371"
+            ],
+            "period_ending": "2020-06-30",
+            "file_num": [
+              "001-11373"
+            ],
+            "display_names": [
+              "CARDINAL HEALTH INC  (CAH)  (CIK 0000721371)"
+            ],
+            "xsl": null,
+            "sequence": 7,
+            "root_forms": [
+              "10-K"
+            ],
+            "file_date": "2020-08-13",
+            "biz_states": [
+              "OH"
+            ],
+            "sics": [
+              "5122"
+            ],
+            "form": "10-K",
+            "adsh": "0000721371-20-000089",
+            "film_num": [
+              "201097695"
+            ],
+            "biz_locations": [
+              "Dublin, OH"
+            ],
+            "file_type": "EX-99.1",
+            "file_description": "EXHIBIT 99.1",
+            "inc_states": [
+              "OH"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000721371-25-000013:a25q2_10qx123124xexhibit991.htm",
+          "_score": 11.573467,
+          "_source": {
+            "ciks": [
+              "0000721371"
+            ],
+            "period_ending": "2024-12-31",
+            "file_num": [
+              "001-11373"
+            ],
+            "display_names": [
+              "CARDINAL HEALTH INC  (CAH)  (CIK 0000721371)"
+            ],
+            "xsl": null,
+            "sequence": "5",
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2025-01-30",
+            "biz_states": [
+              "OH"
+            ],
+            "sics": [
+              "5122"
+            ],
+            "form": "10-Q",
+            "adsh": "0000721371-25-000013",
+            "film_num": [
+              "25571293"
+            ],
+            "biz_locations": [
+              "Dublin, OH"
+            ],
+            "file_type": "EX-99.1",
+            "file_description": "EX-99.1",
+            "inc_states": [
+              "OH"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000721371-26-000006:a26q2_10qx123125xexhibit991.htm",
+          "_score": 11.557639,
+          "_source": {
+            "ciks": [
+              "0000721371"
+            ],
+            "period_ending": "2025-12-31",
+            "file_num": [
+              "001-11373"
+            ],
+            "display_names": [
+              "CARDINAL HEALTH INC  (CAH)  (CIK 0000721371)"
+            ],
+            "xsl": null,
+            "sequence": "7",
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2026-02-05",
+            "biz_states": [
+              "OH"
+            ],
+            "sics": [
+              "5122"
+            ],
+            "form": "10-Q",
+            "adsh": "0000721371-26-000006",
+            "film_num": [
+              "26600695"
+            ],
+            "biz_locations": [
+              "Dublin, OH"
+            ],
+            "file_type": "EX-99.1",
+            "file_description": "EX-99.1",
+            "inc_states": [
+              "OH"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000721371-21-000080:a21q4_10kx063021xexhibit991.htm",
+          "_score": 11.550693,
+          "_source": {
+            "ciks": [
+              "0000721371"
+            ],
+            "period_ending": "2021-06-30",
+            "file_num": [
+              "001-11373"
+            ],
+            "display_names": [
+              "CARDINAL HEALTH INC  (CAH)  (CIK 0000721371)"
+            ],
+            "xsl": null,
+            "sequence": 7,
+            "root_forms": [
+              "10-K"
+            ],
+            "file_date": "2021-08-16",
+            "biz_states": [
+              "OH"
+            ],
+            "sics": [
+              "5122"
+            ],
+            "form": "10-K",
+            "adsh": "0000721371-21-000080",
+            "film_num": [
+              "211174800"
+            ],
+            "biz_locations": [
+              "Dublin, OH"
+            ],
+            "file_type": "EX-99.1",
+            "file_description": "EX-99.1",
+            "inc_states": [
+              "OH"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001628280-23-015775:a23q3_10qx33123xexhibit991.htm",
+          "_score": 11.433292,
+          "_source": {
+            "ciks": [
+              "0000721371"
+            ],
+            "period_ending": "2023-03-31",
+            "file_num": [
+              "001-11373"
+            ],
+            "display_names": [
+              "CARDINAL HEALTH INC  (CAH)  (CIK 0000721371)"
+            ],
+            "xsl": null,
+            "sequence": 5,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2023-05-04",
+            "biz_states": [
+              "OH"
+            ],
+            "sics": [
+              "5122"
+            ],
+            "form": "10-Q",
+            "adsh": "0001628280-23-015775",
+            "film_num": [
+              "23889180"
+            ],
+            "biz_locations": [
+              "Dublin, OH"
+            ],
+            "file_type": "EX-99.1",
+            "file_description": "EX-99.1",
+            "inc_states": [
+              "OH"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000107294-04-000026:wq43004.txt",
+          "_score": 11.384555,
+          "_source": {
+            "ciks": [
+              "0000107294"
+            ],
+            "period_ending": "2004-04-30",
+            "file_num": [
+              "000-08190"
+            ],
+            "display_names": [
+              "WILLIAMS INDUSTRIES INC  (CIK 0000107294)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2004-06-10",
+            "biz_states": [
+              "VA"
+            ],
+            "sics": [
+              "3440"
+            ],
+            "form": "10-Q",
+            "adsh": "0000107294-04-000026",
+            "film_num": [
+              "04856836"
+            ],
+            "biz_locations": [
+              "Manassas, VA"
+            ],
+            "file_type": "10-Q",
+            "file_description": null,
+            "inc_states": [
+              "VA"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000950123-05-001290:y05369e10vq.htm",
+          "_score": 11.371931,
+          "_source": {
+            "ciks": [
+              "0000002969"
+            ],
+            "period_ending": "2004-12-31",
+            "file_num": [
+              "001-04534"
+            ],
+            "display_names": [
+              "AIR PRODUCTS & CHEMICALS INC /DE/  (APD)  (CIK 0000002969)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2005-02-08",
+            "biz_states": [
+              "PA"
+            ],
+            "sics": [
+              "2810"
+            ],
+            "form": "10-Q",
+            "adsh": "0000950123-05-001290",
+            "film_num": [
+              "05582132"
+            ],
+            "biz_locations": [
+              "Allentown, PA"
+            ],
+            "file_type": "10-Q",
+            "file_description": "FORM 10-Q",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000721371-22-000058:a22q4_10kx063022xexhibit991.htm",
+          "_score": 11.365658,
+          "_source": {
+            "ciks": [
+              "0000721371"
+            ],
+            "period_ending": "2022-06-30",
+            "file_num": [
+              "001-11373"
+            ],
+            "display_names": [
+              "CARDINAL HEALTH INC  (CAH)  (CIK 0000721371)"
+            ],
+            "xsl": null,
+            "sequence": 8,
+            "root_forms": [
+              "10-K"
+            ],
+            "file_date": "2022-08-11",
+            "biz_states": [
+              "OH"
+            ],
+            "sics": [
+              "5122"
+            ],
+            "form": "10-K",
+            "adsh": "0000721371-22-000058",
+            "film_num": [
+              "221156122"
+            ],
+            "biz_locations": [
+              "Dublin, OH"
+            ],
+            "file_type": "EX-99.1",
+            "file_description": "EX-99.1",
+            "inc_states": [
+              "OH"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000721371-23-000007:a23q2_10qx123122xex9911.htm",
+          "_score": 11.362967,
+          "_source": {
+            "ciks": [
+              "0000721371"
+            ],
+            "period_ending": "2022-12-31",
+            "file_num": [
+              "001-11373"
+            ],
+            "display_names": [
+              "CARDINAL HEALTH INC  (CAH)  (CIK 0000721371)"
+            ],
+            "xsl": null,
+            "sequence": 7,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2023-02-02",
+            "biz_states": [
+              "OH"
+            ],
+            "sics": [
+              "5122"
+            ],
+            "form": "10-Q",
+            "adsh": "0000721371-23-000007",
+            "film_num": [
+              "23581173"
+            ],
+            "biz_locations": [
+              "Dublin, OH"
+            ],
+            "file_type": "EX-99.1",
+            "file_description": "EX-99.1",
+            "inc_states": [
+              "OH"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000721371-22-000133:a23q1_10qx093022xex9911.htm",
+          "_score": 11.347565,
+          "_source": {
+            "ciks": [
+              "0000721371"
+            ],
+            "period_ending": "2022-09-30",
+            "file_num": [
+              "001-11373"
+            ],
+            "display_names": [
+              "CARDINAL HEALTH INC  (CAH)  (CIK 0000721371)"
+            ],
+            "xsl": null,
+            "sequence": 5,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2022-11-04",
+            "biz_states": [
+              "OH"
+            ],
+            "sics": [
+              "5122"
+            ],
+            "form": "10-Q",
+            "adsh": "0000721371-22-000133",
+            "film_num": [
+              "221360418"
+            ],
+            "biz_locations": [
+              "Dublin, OH"
+            ],
+            "file_type": "EX-99.1",
+            "file_description": "EX-99.1",
+            "inc_states": [
+              "OH"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000950124-02-001372:k67372ex99.txt",
+          "_score": 11.319494,
+          "_source": {
+            "ciks": [
+              "0001072342"
+            ],
+            "period_ending": "2002-03-31",
+            "file_num": [
+              "001-14787"
+            ],
+            "display_names": [
+              "DELPHI AUTOMOTIVE SYSTEMS CORP  (CIK 0001072342)"
+            ],
+            "xsl": null,
+            "sequence": 3,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2002-04-17",
+            "biz_states": [
+              "MI"
+            ],
+            "sics": [
+              "3714"
+            ],
+            "form": "10-Q",
+            "adsh": "0000950124-02-001372",
+            "film_num": [
+              "02613279"
+            ],
+            "biz_locations": [
+              "Troy, MI"
+            ],
+            "file_type": "EX-99",
+            "file_description": "PRESS RELEASE DATED APRIL 17, 2002",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001493152-24-050771:form10-k.htm",
+          "_score": 11.318594,
+          "_source": {
+            "ciks": [
+              "0001397016"
+            ],
+            "period_ending": "2024-09-29",
+            "file_num": [
+              "001-41644"
+            ],
+            "display_names": [
+              "Optex Systems Holdings Inc  (OPXS)  (CIK 0001397016)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-K"
+            ],
+            "file_date": "2024-12-19",
+            "biz_states": [
+              "TX"
+            ],
+            "sics": [
+              "3827"
+            ],
+            "form": "10-K",
+            "adsh": "0001493152-24-050771",
+            "film_num": [
+              "241563246"
+            ],
+            "biz_locations": [
+              "Richardson, TX"
+            ],
+            "file_type": "10-K",
+            "file_description": null,
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001493152-23-045259:form10-k.htm",
+          "_score": 11.310445,
+          "_source": {
+            "ciks": [
+              "0001397016"
+            ],
+            "period_ending": "2023-10-01",
+            "file_num": [
+              "001-41644"
+            ],
+            "display_names": [
+              "Optex Systems Holdings Inc  (OPXS)  (CIK 0001397016)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-K"
+            ],
+            "file_date": "2023-12-18",
+            "biz_states": [
+              "TX"
+            ],
+            "sics": [
+              "3827"
+            ],
+            "form": "10-K",
+            "adsh": "0001493152-23-045259",
+            "film_num": [
+              "231493645"
+            ],
+            "biz_locations": [
+              "Richardson, TX"
+            ],
+            "file_type": "10-K",
+            "file_description": null,
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000950133-01-001175:w47107ex10-1_12.txt",
+          "_score": 11.199664,
+          "_source": {
+            "ciks": [
+              "0000824169"
+            ],
+            "period_ending": "2000-12-31",
+            "file_num": [
+              "000-19656"
+            ],
+            "display_names": [
+              "NEXTEL COMMUNICATIONS INC  (CIK 0000824169)"
+            ],
+            "xsl": null,
+            "sequence": 4,
+            "root_forms": [
+              "10-K"
+            ],
+            "file_date": "2001-04-02",
+            "biz_states": [
+              "VA"
+            ],
+            "sics": [
+              "4812"
+            ],
+            "form": "10-K",
+            "adsh": "0000950133-01-001175",
+            "film_num": [
+              "1590460"
+            ],
+            "biz_locations": [
+              "Reston, VA"
+            ],
+            "file_type": "EX-10.1.12",
+            "file_description": "AMEND. IDEN INFRASTRUCTURE SUPPLY AGREEMENT",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000079879-21-000078:ppg-20210930.htm",
+          "_score": 11.183091,
+          "_source": {
+            "ciks": [
+              "0000079879"
+            ],
+            "period_ending": "2021-09-30",
+            "file_num": [
+              "001-01687"
+            ],
+            "display_names": [
+              "PPG INDUSTRIES INC  (PPG)  (CIK 0000079879)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2021-10-21",
+            "biz_states": [
+              "PA"
+            ],
+            "sics": [
+              "2851"
+            ],
+            "form": "10-Q",
+            "adsh": "0000079879-21-000078",
+            "film_num": [
+              "211337843"
+            ],
+            "biz_locations": [
+              "Pittsburgh, PA"
+            ],
+            "file_type": "10-Q",
+            "file_description": "10-Q",
+            "inc_states": [
+              "PA"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000922907-10-000764:form10q_120910.htm",
+          "_score": 11.079519,
+          "_source": {
+            "ciks": [
+              "0000914398"
+            ],
+            "period_ending": "2010-10-31",
+            "file_num": [
+              "001-15057"
+            ],
+            "display_names": [
+              "ELECSYS CORP  (CIK 0000914398)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2010-12-13",
+            "biz_states": [
+              "KS"
+            ],
+            "sics": [
+              "3679"
+            ],
+            "form": "10-Q",
+            "adsh": "0000922907-10-000764",
+            "film_num": [
+              "101246798"
+            ],
+            "biz_locations": [
+              "Lenexa, KS"
+            ],
+            "file_type": "10-Q",
+            "file_description": "FORM 10-Q FOR QUARTERLY PERIOD ENDED OCTOBER 31, 2010",
+            "inc_states": [
+              "KS"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001169567-06-000005:oxford10q6302006.txt",
+          "_score": 11.066624,
+          "_source": {
+            "ciks": [
+              "0001169567"
+            ],
+            "period_ending": "2006-06-30",
+            "file_num": [
+              "000-49854"
+            ],
+            "display_names": [
+              "OXFORD TECHNOLOGIES INC  (CIK 0001169567)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2006-10-12",
+            "biz_states": [
+              "NY"
+            ],
+            "sics": [
+              "9995"
+            ],
+            "form": "10-Q",
+            "adsh": "0001169567-06-000005",
+            "film_num": [
+              "061141783"
+            ],
+            "biz_locations": [
+              "New York, NY"
+            ],
+            "file_type": "10-Q",
+            "file_description": "10-Q, JUNE 30, 2006",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001169567-06-000006:oxford10q9302006.txt",
+          "_score": 11.059418,
+          "_source": {
+            "ciks": [
+              "0001169567"
+            ],
+            "period_ending": "2006-09-30",
+            "file_num": [
+              "000-49854"
+            ],
+            "display_names": [
+              "OXFORD TECHNOLOGIES INC  (CIK 0001169567)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2006-11-28",
+            "biz_states": [
+              "NY"
+            ],
+            "sics": [
+              "9995"
+            ],
+            "form": "10-Q",
+            "adsh": "0001169567-06-000006",
+            "film_num": [
+              "061241862"
+            ],
+            "biz_locations": [
+              "New York, NY"
+            ],
+            "file_type": "10-Q",
+            "file_description": "10Q, SEPTEMBER 30, 2006",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000910655-01-500002:ex-991.txt",
+          "_score": 11.051669,
+          "_source": {
+            "ciks": [
+              "0000910655"
+            ],
+            "period_ending": "2000-12-31",
+            "file_num": [
+              "001-12085"
+            ],
+            "display_names": [
+              "NATIONAL RV HOLDINGS INC  (CIK 0000910655)"
+            ],
+            "xsl": null,
+            "sequence": 5,
+            "root_forms": [
+              "10-K"
+            ],
+            "file_date": "2001-04-02",
+            "biz_states": [
+              "CA"
+            ],
+            "sics": [
+              "3716"
+            ],
+            "form": "10-K",
+            "adsh": "0000910655-01-500002",
+            "film_num": [
+              "1588649"
+            ],
+            "biz_locations": [
+              "Perris, CA"
+            ],
+            "file_type": "EX-99",
+            "file_description": "FACTORS AFFECTING FUTURE OPERATING RESULTS",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000950124-02-002360:k70235exv99.txt",
+          "_score": 11.0228615,
+          "_source": {
+            "ciks": [
+              "0001072342"
+            ],
+            "period_ending": "2002-06-30",
+            "file_num": [
+              "001-14787"
+            ],
+            "display_names": [
+              "DELPHI CORP  (CIK 0001072342)"
+            ],
+            "xsl": null,
+            "sequence": 7,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2002-07-17",
+            "biz_states": [
+              "MI"
+            ],
+            "sics": [
+              "3714"
+            ],
+            "form": "10-Q",
+            "adsh": "0000950124-02-002360",
+            "film_num": [
+              "02704687"
+            ],
+            "biz_locations": [
+              "Troy, MI"
+            ],
+            "file_type": "EX-99",
+            "file_description": "PRESS RELEASE DATED 07/17/02",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000950144-06-008134:g03019exv10w4.htm",
+          "_score": 10.986766,
+          "_source": {
+            "ciks": [
+              "0000797448"
+            ],
+            "period_ending": "2006-06-30",
+            "file_num": [
+              "000-22190"
+            ],
+            "display_names": [
+              "VERSO TECHNOLOGIES INC  (CIK 0000797448)"
+            ],
+            "xsl": null,
+            "sequence": 5,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2006-08-21",
+            "biz_states": [
+              "GA"
+            ],
+            "sics": [
+              "7373"
+            ],
+            "form": "10-Q",
+            "adsh": "0000950144-06-008134",
+            "film_num": [
+              "061046648"
+            ],
+            "biz_locations": [
+              "Atlanta, GA"
+            ],
+            "file_type": "EX-10.4",
+            "file_description": "EX-10.4 MANUFACTURING AGREEMENT DATED 7-12-06",
+            "inc_states": [
+              "MN"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000922907-01-500080:form10q_051401.txt",
+          "_score": 10.976173,
+          "_source": {
+            "ciks": [
+              "0000918541"
+            ],
+            "period_ending": "2001-03-31",
+            "file_num": [
+              "000-23486"
+            ],
+            "display_names": [
+              "NN INC  (NNBR)  (CIK 0000918541)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2001-05-15",
+            "biz_states": [
+              "TN"
+            ],
+            "sics": [
+              "3562"
+            ],
+            "form": "10-Q/A",
+            "adsh": "0000922907-01-500080",
+            "film_num": [
+              "1640678"
+            ],
+            "biz_locations": [
+              "Johnson City, TN"
+            ],
+            "file_type": "10-Q/A",
+            "file_description": null,
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001104659-01-500730:j0457_10q.htm",
+          "_score": 10.930368,
+          "_source": {
+            "ciks": [
+              "0000910619"
+            ],
+            "period_ending": "2001-03-31",
+            "file_num": [
+              "001-14725"
+            ],
+            "display_names": [
+              "MONACO COACH CORP /DE/  (CIK 0000910619)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2001-05-15",
+            "biz_states": [
+              "OR"
+            ],
+            "sics": [
+              "3711"
+            ],
+            "form": "10-Q",
+            "adsh": "0001104659-01-500730",
+            "film_num": [
+              "1636490"
+            ],
+            "biz_locations": [
+              "Coburg, OR"
+            ],
+            "file_type": "10-Q",
+            "file_description": null,
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001193125-05-098796:d10q.htm",
+          "_score": 10.887959,
+          "_source": {
+            "ciks": [
+              "0000066570"
+            ],
+            "period_ending": "2005-03-31",
+            "file_num": [
+              "001-15579"
+            ],
+            "display_names": [
+              "MINE SAFETY APPLIANCES CO  (MSA, MNESP)  (CIK 0000066570)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2005-05-06",
+            "biz_states": [
+              "PA"
+            ],
+            "sics": [
+              "3842"
+            ],
+            "form": "10-Q",
+            "adsh": "0001193125-05-098796",
+            "film_num": [
+              "05806252"
+            ],
+            "biz_locations": [
+              "Pittsburgh, PA"
+            ],
+            "file_type": "10-Q",
+            "file_description": "FOR THE QUARTER ENDED MARCH 31, 2005",
+            "inc_states": [
+              "PA"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001193125-11-085051:dex1049.htm",
+          "_score": 10.876192,
+          "_source": {
+            "ciks": [
+              "0000822411"
+            ],
+            "period_ending": "2010-12-31",
+            "file_num": [
+              "033-17264-NY"
+            ],
+            "display_names": [
+              "ImmunoCellular Therapeutics, Ltd.  (IMUC)  (CIK 0000822411)"
+            ],
+            "xsl": null,
+            "sequence": 3,
+            "root_forms": [
+              "10-K"
+            ],
+            "file_date": "2011-03-31",
+            "biz_states": [
+              "CA"
+            ],
+            "sics": [
+              "2834"
+            ],
+            "form": "10-K",
+            "adsh": "0001193125-11-085051",
+            "film_num": [
+              "11727376"
+            ],
+            "biz_locations": [
+              "Woodland Hills, CA"
+            ],
+            "file_type": "EX-10.49",
+            "file_description": "SPONSORED RESEARCH AND VACCINE PRODUCTION AGREEMENT",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001493152-22-035871:form10-k.htm",
+          "_score": 10.867605,
+          "_source": {
+            "ciks": [
+              "0001397016"
+            ],
+            "period_ending": "2022-10-02",
+            "file_num": [
+              "000-54114"
+            ],
+            "display_names": [
+              "Optex Systems Holdings Inc  (OPXS)  (CIK 0001397016)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-K"
+            ],
+            "file_date": "2022-12-19",
+            "biz_states": [
+              "TX"
+            ],
+            "sics": [
+              "3827"
+            ],
+            "form": "10-K",
+            "adsh": "0001493152-22-035871",
+            "film_num": [
+              "221471034"
+            ],
+            "biz_locations": [
+              "Richardson, TX"
+            ],
+            "file_type": "10-K",
+            "file_description": null,
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001169232-03-002436:d54375_ex10-39.txt",
+          "_score": 10.865341,
+          "_source": {
+            "ciks": [
+              "0000874734"
+            ],
+            "period_ending": "2002-12-31",
+            "file_num": [
+              "000-19278"
+            ],
+            "display_names": [
+              "OSTEOTECH INC  (CIK 0000874734)"
+            ],
+            "xsl": null,
+            "sequence": 5,
+            "root_forms": [
+              "10-K"
+            ],
+            "file_date": "2003-03-31",
+            "biz_states": [
+              "NJ"
+            ],
+            "sics": [
+              "8090"
+            ],
+            "form": "10-K",
+            "adsh": "0001169232-03-002436",
+            "film_num": [
+              "03626961"
+            ],
+            "biz_locations": [
+              "Eatontown, NJ"
+            ],
+            "file_type": "EX-10.39",
+            "file_description": "LETTER AMENDMENT TO AGREEMENT",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000950137-02-002304:c68831e10-k.htm",
+          "_score": 10.864296,
+          "_source": {
+            "ciks": [
+              "0000082166"
+            ],
+            "period_ending": "2002-01-31",
+            "file_num": [
+              "001-07982"
+            ],
+            "display_names": [
+              "RAVEN INDUSTRIES INC  (CIK 0000082166)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-K"
+            ],
+            "file_date": "2002-04-19",
+            "biz_states": [
+              "SD"
+            ],
+            "sics": [
+              "3672"
+            ],
+            "form": "10-K",
+            "adsh": "0000950137-02-002304",
+            "film_num": [
+              "02615282"
+            ],
+            "biz_locations": [
+              "Sioux Falls, SD"
+            ],
+            "file_type": "10-K",
+            "file_description": "ANNUAL REPORT",
+            "inc_states": [
+              "SD"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001171843-11-003697:f10q_121211.htm",
+          "_score": 10.859753,
+          "_source": {
+            "ciks": [
+              "0000914398"
+            ],
+            "period_ending": "2011-10-31",
+            "file_num": [
+              "001-15057"
+            ],
+            "display_names": [
+              "ELECSYS CORP  (CIK 0000914398)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2011-12-12",
+            "biz_states": [
+              "KS"
+            ],
+            "sics": [
+              "3679"
+            ],
+            "form": "10-Q",
+            "adsh": "0001171843-11-003697",
+            "film_num": [
+              "111255058"
+            ],
+            "biz_locations": [
+              "Olathe, KS"
+            ],
+            "file_type": "10-Q",
+            "file_description": "FORM 10-Q",
+            "inc_states": [
+              "KS"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000950153-01-500357:p64952e10-q.htm",
+          "_score": 10.826742,
+          "_source": {
+            "ciks": [
+              "0000032272"
+            ],
+            "period_ending": "2001-03-31",
+            "file_num": [
+              "001-04373"
+            ],
+            "display_names": [
+              "THREE FIVE SYSTEMS INC  (CIK 0000032272)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2001-04-23",
+            "biz_states": [
+              "AR"
+            ],
+            "sics": [
+              "3674"
+            ],
+            "form": "10-Q",
+            "adsh": "0000950153-01-500357",
+            "film_num": [
+              "1608105"
+            ],
+            "biz_locations": [
+              "Tempe, AR"
+            ],
+            "file_type": "10-Q",
+            "file_description": "10-Q",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000922907-11-000216:form10q_031011.htm",
+          "_score": 10.820285,
+          "_source": {
+            "ciks": [
+              "0000914398"
+            ],
+            "period_ending": "2011-01-31",
+            "file_num": [
+              "001-15057"
+            ],
+            "display_names": [
+              "ELECSYS CORP  (CIK 0000914398)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2011-03-14",
+            "biz_states": [
+              "KS"
+            ],
+            "sics": [
+              "3679"
+            ],
+            "form": "10-Q",
+            "adsh": "0000922907-11-000216",
+            "film_num": [
+              "11683858"
+            ],
+            "biz_locations": [
+              "Lenexa, KS"
+            ],
+            "file_type": "10-Q",
+            "file_description": "FOR QUARTERLY PERIOD ENDED JANUARY 31, 2011",
+            "inc_states": [
+              "KS"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001171843-12-000877:f10q_031212.htm",
+          "_score": 10.771938,
+          "_source": {
+            "ciks": [
+              "0000914398"
+            ],
+            "period_ending": "2012-01-31",
+            "file_num": [
+              "001-15057"
+            ],
+            "display_names": [
+              "ELECSYS CORP  (CIK 0000914398)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2012-03-12",
+            "biz_states": [
+              "KS"
+            ],
+            "sics": [
+              "3679"
+            ],
+            "form": "10-Q",
+            "adsh": "0001171843-12-000877",
+            "film_num": [
+              "12682458"
+            ],
+            "biz_locations": [
+              "Olathe, KS"
+            ],
+            "file_type": "10-Q",
+            "file_description": "FORM 10-Q",
+            "inc_states": [
+              "KS"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000026058-05-000006:exhibit99-a.htm",
+          "_score": 10.750544,
+          "_source": {
+            "ciks": [
+              "0000026058"
+            ],
+            "period_ending": "2004-12-31",
+            "file_num": [
+              "001-04639"
+            ],
+            "display_names": [
+              "CTS CORP  (CTS)  (CIK 0000026058)"
+            ],
+            "xsl": null,
+            "sequence": 13,
+            "root_forms": [
+              "10-K"
+            ],
+            "file_date": "2005-03-04",
+            "biz_states": [
+              "IN"
+            ],
+            "sics": [
+              "3670"
+            ],
+            "form": "10-K",
+            "adsh": "0000026058-05-000006",
+            "film_num": [
+              "05659604"
+            ],
+            "biz_locations": [
+              "Elkhart, IN"
+            ],
+            "file_type": "EX-99",
+            "file_description": "(A) RISK FACTORS",
+            "inc_states": [
+              "IN"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000785956-06-000004:text1.txt",
+          "_score": 10.714853,
+          "_source": {
+            "ciks": [
+              "0000785956"
+            ],
+            "period_ending": "2005-12-24",
+            "file_num": [
+              "000-14616"
+            ],
+            "display_names": [
+              "J&J SNACK FOODS CORP  (JJSF)  (CIK 0000785956)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2006-01-23",
+            "biz_states": [
+              "NJ"
+            ],
+            "sics": [
+              "2052"
+            ],
+            "form": "10-Q",
+            "adsh": "0000785956-06-000004",
+            "film_num": [
+              "06543700"
+            ],
+            "biz_locations": [
+              "Pennsauken, NJ"
+            ],
+            "file_type": "10-Q",
+            "file_description": null,
+            "inc_states": [
+              "NJ"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000060849-08-000009:form10_k.htm",
+          "_score": 10.666689,
+          "_source": {
+            "ciks": [
+              "0000060849"
+            ],
+            "period_ending": "2007-12-31",
+            "file_num": [
+              "000-02612"
+            ],
+            "display_names": [
+              "LUFKIN INDUSTRIES INC  (CIK 0000060849)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-K"
+            ],
+            "file_date": "2008-02-29",
+            "biz_states": [
+              "TX"
+            ],
+            "sics": [
+              "3560"
+            ],
+            "form": "10-K",
+            "adsh": "0000060849-08-000009",
+            "film_num": [
+              "08654169"
+            ],
+            "biz_locations": [
+              "Lufkin, TX"
+            ],
+            "file_type": "10-K",
+            "file_description": "FORM 10K",
+            "inc_states": [
+              "TX"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000912057-02-032162:a2086151z10-q.htm",
+          "_score": 10.619747,
+          "_source": {
+            "ciks": [
+              "0000946356"
+            ],
+            "period_ending": "2002-06-30",
+            "file_num": [
+              "001-13848"
+            ],
+            "display_names": [
+              "OAKLEY INC  (CIK 0000946356)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2002-08-14",
+            "biz_states": [
+              "CA"
+            ],
+            "sics": [
+              "3851"
+            ],
+            "form": "10-Q",
+            "adsh": "0000912057-02-032162",
+            "film_num": [
+              "02736934"
+            ],
+            "biz_locations": [
+              "Irvine, CA"
+            ],
+            "file_type": "10-Q",
+            "file_description": "10-Q",
+            "inc_states": [
+              "WA"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001193125-05-162310:d10ka.htm",
+          "_score": 10.552683,
+          "_source": {
+            "ciks": [
+              "0000726990"
+            ],
+            "period_ending": "2004-12-31",
+            "file_num": [
+              "000-18561"
+            ],
+            "display_names": [
+              "AMERICANWEST BANCORPORATION  (CIK 0000726990)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-K"
+            ],
+            "file_date": "2005-08-09",
+            "biz_states": [
+              "WA"
+            ],
+            "sics": [
+              "6022"
+            ],
+            "form": "10-K/A",
+            "adsh": "0001193125-05-162310",
+            "film_num": [
+              "051008883"
+            ],
+            "biz_locations": [
+              "Spokane, WA"
+            ],
+            "file_type": "10-K/A",
+            "file_description": "AMENDMENT NO. 2 TO FORM 10-K",
+            "inc_states": [
+              "WA"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000922907-01-500147:form10qa_081301.txt",
+          "_score": 10.540928,
+          "_source": {
+            "ciks": [
+              "0000918541"
+            ],
+            "period_ending": "2001-03-31",
+            "file_num": [
+              "000-23486"
+            ],
+            "display_names": [
+              "NN INC  (NNBR)  (CIK 0000918541)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2001-08-14",
+            "biz_states": [
+              "TN"
+            ],
+            "sics": [
+              "3562"
+            ],
+            "form": "10-Q/A",
+            "adsh": "0000922907-01-500147",
+            "film_num": [
+              "1714370"
+            ],
+            "biz_locations": [
+              "Johnson City, TN"
+            ],
+            "file_type": "10-Q/A",
+            "file_description": null,
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001493152-25-028071:form10-k.htm",
+          "_score": 10.537498,
+          "_source": {
+            "ciks": [
+              "0001397016"
+            ],
+            "period_ending": "2025-09-28",
+            "file_num": [
+              "001-41644"
+            ],
+            "display_names": [
+              "Optex Systems Holdings Inc  (OPXS)  (CIK 0001397016)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-K"
+            ],
+            "file_date": "2025-12-17",
+            "biz_states": [
+              "TX"
+            ],
+            "sics": [
+              "3827"
+            ],
+            "form": "10-K",
+            "adsh": "0001493152-25-028071",
+            "film_num": [
+              "251577422"
+            ],
+            "biz_locations": [
+              "Richardson, TX"
+            ],
+            "file_type": "10-K",
+            "file_description": "10-K",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000897101-01-500195:raven011104-10k.txt",
+          "_score": 10.526581,
+          "_source": {
+            "ciks": [
+              "0000082166"
+            ],
+            "period_ending": "2001-01-31",
+            "file_num": [
+              "001-07982"
+            ],
+            "display_names": [
+              "RAVEN INDUSTRIES INC  (CIK 0000082166)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-K"
+            ],
+            "file_date": "2001-04-26",
+            "biz_states": [
+              "SD"
+            ],
+            "sics": [
+              "3672"
+            ],
+            "form": "10-K",
+            "adsh": "0000897101-01-500195",
+            "film_num": [
+              "1612103"
+            ],
+            "biz_locations": [
+              "Sioux Falls, SD"
+            ],
+            "file_type": "10-K",
+            "file_description": "RAVEN INDUSTRIES FORM 10-K",
+            "inc_states": [
+              "SD"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001558370-21-011848:cwco-20210630x10q.htm",
+          "_score": 10.501276,
+          "_source": {
+            "ciks": [
+              "0000928340"
+            ],
+            "period_ending": "2021-06-30",
+            "file_num": [
+              "000-25248"
+            ],
+            "display_names": [
+              "Consolidated Water Co. Ltd.  (CWCO)  (CIK 0000928340)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2021-08-16",
+            "biz_states": [
+              "E9"
+            ],
+            "sics": [
+              "4941"
+            ],
+            "form": "10-Q",
+            "adsh": "0001558370-21-011848",
+            "film_num": [
+              "211179995"
+            ],
+            "biz_locations": [
+              "Grand Cayman, E9"
+            ],
+            "file_type": "10-Q",
+            "file_description": "10-Q",
+            "inc_states": [
+              "E9"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000950136-05-002729:file001.htm",
+          "_score": 10.500402,
+          "_source": {
+            "ciks": [
+              "0001298339"
+            ],
+            "period_ending": "2005-03-31",
+            "file_num": [
+              "333-119231"
+            ],
+            "display_names": [
+              "Nalco Finance Holdings LLC  (CIK 0001298339)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2005-05-12",
+            "biz_states": [
+              "IL"
+            ],
+            "sics": [
+              "2890"
+            ],
+            "form": "10-Q",
+            "adsh": "0000950136-05-002729",
+            "film_num": [
+              "05823964"
+            ],
+            "biz_locations": [
+              "Naperville, IL"
+            ],
+            "file_type": "10-Q",
+            "file_description": "FORM 10-Q",
+            "inc_states": [],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001437749-23-014213:npk20230413_10q.htm",
+          "_score": 10.482866,
+          "_source": {
+            "ciks": [
+              "0000080172"
+            ],
+            "period_ending": "2023-04-02",
+            "file_num": [
+              "001-02451"
+            ],
+            "display_names": [
+              "NATIONAL PRESTO INDUSTRIES INC  (NPK)  (CIK 0000080172)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2023-05-12",
+            "biz_states": [
+              "WI"
+            ],
+            "sics": [
+              "3480"
+            ],
+            "form": "10-Q",
+            "adsh": "0001437749-23-014213",
+            "film_num": [
+              "23915432"
+            ],
+            "biz_locations": [
+              "Eau Claire, WI"
+            ],
+            "file_type": "10-Q",
+            "file_description": "FORM 10-Q",
+            "inc_states": [
+              "WI"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001193125-06-227934:d10q.htm",
+          "_score": 10.457328,
+          "_source": {
+            "ciks": [
+              "0000060977"
+            ],
+            "period_ending": "2006-09-30",
+            "file_num": [
+              "001-07665"
+            ],
+            "display_names": [
+              "LYDALL INC /DE/  (CIK 0000060977)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2006-11-08",
+            "biz_states": [
+              "CT"
+            ],
+            "sics": [
+              "2200"
+            ],
+            "form": "10-Q",
+            "adsh": "0001193125-06-227934",
+            "film_num": [
+              "061196268"
+            ],
+            "biz_locations": [
+              "Manchester, CT"
+            ],
+            "file_type": "10-Q",
+            "file_description": "FORM 10-Q",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001193125-05-216661:d10q.htm",
+          "_score": 10.455908,
+          "_source": {
+            "ciks": [
+              "0000066570"
+            ],
+            "period_ending": "2005-09-30",
+            "file_num": [
+              "001-15579"
+            ],
+            "display_names": [
+              "MINE SAFETY APPLIANCES CO  (MSA, MNESP)  (CIK 0000066570)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2005-11-04",
+            "biz_states": [
+              "PA"
+            ],
+            "sics": [
+              "3842"
+            ],
+            "form": "10-Q",
+            "adsh": "0001193125-05-216661",
+            "film_num": [
+              "051179453"
+            ],
+            "biz_locations": [
+              "Pittsburgh, PA"
+            ],
+            "file_type": "10-Q",
+            "file_description": "FORM 10-Q",
+            "inc_states": [
+              "PA"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001193125-05-156431:d10q.htm",
+          "_score": 10.455351,
+          "_source": {
+            "ciks": [
+              "0000066570"
+            ],
+            "period_ending": "2005-06-30",
+            "file_num": [
+              "001-15579"
+            ],
+            "display_names": [
+              "MINE SAFETY APPLIANCES CO  (MSA, MNESP)  (CIK 0000066570)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2005-08-03",
+            "biz_states": [
+              "PA"
+            ],
+            "sics": [
+              "3842"
+            ],
+            "form": "10-Q",
+            "adsh": "0001193125-05-156431",
+            "film_num": [
+              "05996633"
+            ],
+            "biz_locations": [
+              "Pittsburgh, PA"
+            ],
+            "file_type": "10-Q",
+            "file_description": "FORM 10-Q",
+            "inc_states": [
+              "PA"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000785956-05-000002:text1.txt",
+          "_score": 10.454848,
+          "_source": {
+            "ciks": [
+              "0000785956"
+            ],
+            "period_ending": "2004-12-25",
+            "file_num": [
+              "000-14616"
+            ],
+            "display_names": [
+              "J&J SNACK FOODS CORP  (JJSF)  (CIK 0000785956)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2005-01-20",
+            "biz_states": [
+              "NJ"
+            ],
+            "sics": [
+              "2052"
+            ],
+            "form": "10-Q",
+            "adsh": "0000785956-05-000002",
+            "film_num": [
+              "05539007"
+            ],
+            "biz_locations": [
+              "Pennsauken, NJ"
+            ],
+            "file_type": "10-Q",
+            "file_description": null,
+            "inc_states": [
+              "NJ"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000950134-04-004465:c83497e10vk.htm",
+          "_score": 10.449628,
+          "_source": {
+            "ciks": [
+              "0000082166"
+            ],
+            "period_ending": "2004-01-31",
+            "file_num": [
+              "001-07982"
+            ],
+            "display_names": [
+              "RAVEN INDUSTRIES INC  (CIK 0000082166)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-K"
+            ],
+            "file_date": "2004-03-31",
+            "biz_states": [
+              "SD"
+            ],
+            "sics": [
+              "3672"
+            ],
+            "form": "10-K",
+            "adsh": "0000950134-04-004465",
+            "film_num": [
+              "04704175"
+            ],
+            "biz_locations": [
+              "Sioux Falls, SD"
+            ],
+            "file_type": "10-K",
+            "file_description": "FORM 10-K",
+            "inc_states": [
+              "SD"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000950134-05-006592:c93319e10vk.htm",
+          "_score": 10.447894,
+          "_source": {
+            "ciks": [
+              "0000082166"
+            ],
+            "period_ending": "2005-01-31",
+            "file_num": [
+              "001-07982"
+            ],
+            "display_names": [
+              "RAVEN INDUSTRIES INC  (CIK 0000082166)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-K"
+            ],
+            "file_date": "2005-03-31",
+            "biz_states": [
+              "SD"
+            ],
+            "sics": [
+              "3672"
+            ],
+            "form": "10-K",
+            "adsh": "0000950134-05-006592",
+            "film_num": [
+              "05720953"
+            ],
+            "biz_locations": [
+              "Sioux Falls, SD"
+            ],
+            "file_type": "10-K",
+            "file_description": "FORM 10-K",
+            "inc_states": [
+              "SD"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000950153-01-501229:p65766e10-q.htm",
+          "_score": 10.446749,
+          "_source": {
+            "ciks": [
+              "0000032272"
+            ],
+            "period_ending": "2001-09-30",
+            "file_num": [
+              "001-04373"
+            ],
+            "display_names": [
+              "THREE FIVE SYSTEMS INC  (CIK 0000032272)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2001-11-02",
+            "biz_states": [
+              "AR"
+            ],
+            "sics": [
+              "3674"
+            ],
+            "form": "10-Q",
+            "adsh": "0000950153-01-501229",
+            "film_num": [
+              "1773878"
+            ],
+            "biz_locations": [
+              "Tempe, AR"
+            ],
+            "file_type": "10-Q",
+            "file_description": "10-Q",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001104659-01-501800:j1259_10q.htm",
+          "_score": 10.433309,
+          "_source": {
+            "ciks": [
+              "0000910619"
+            ],
+            "period_ending": "2001-06-30",
+            "file_num": [
+              "001-14725"
+            ],
+            "display_names": [
+              "MONACO COACH CORP /DE/  (CIK 0000910619)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2001-08-14",
+            "biz_states": [
+              "OR"
+            ],
+            "sics": [
+              "3711"
+            ],
+            "form": "10-Q",
+            "adsh": "0001104659-01-501800",
+            "film_num": [
+              "1710137"
+            ],
+            "biz_locations": [
+              "Coburg, OR"
+            ],
+            "file_type": "10-Q",
+            "file_description": "10-Q",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000107294-04-000017:q13104.txt",
+          "_score": 10.424089,
+          "_source": {
+            "ciks": [
+              "0000107294"
+            ],
+            "period_ending": "2004-01-31",
+            "file_num": [
+              "000-08190"
+            ],
+            "display_names": [
+              "WILLIAMS INDUSTRIES INC  (CIK 0000107294)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2004-03-15",
+            "biz_states": [
+              "VA"
+            ],
+            "sics": [
+              "3440"
+            ],
+            "form": "10-Q",
+            "adsh": "0000107294-04-000017",
+            "film_num": [
+              "04667541"
+            ],
+            "biz_locations": [
+              "Manassas, VA"
+            ],
+            "file_type": "10-Q",
+            "file_description": null,
+            "inc_states": [
+              "VA"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000950136-05-002728:file001.htm",
+          "_score": 10.37779,
+          "_source": {
+            "ciks": [
+              "0001290090"
+            ],
+            "period_ending": "2005-03-31",
+            "file_num": [
+              "333-115560-15"
+            ],
+            "display_names": [
+              "Nalco Holdings LLC  (CIK 0001290090)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2005-05-12",
+            "biz_states": [
+              "IL"
+            ],
+            "sics": [
+              "2890"
+            ],
+            "form": "10-Q",
+            "adsh": "0000950136-05-002728",
+            "film_num": [
+              "05823937"
+            ],
+            "biz_locations": [
+              "Naperville, IL"
+            ],
+            "file_type": "10-Q",
+            "file_description": "FORM 10-Q",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000899597-01-500013:march31200110q.txt",
+          "_score": 10.349057,
+          "_source": {
+            "ciks": [
+              "0000899597"
+            ],
+            "period_ending": "2001-03-31",
+            "file_num": [
+              "001-14030"
+            ],
+            "display_names": [
+              "BUCKEYE TECHNOLOGIES INC  (CIK 0000899597)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2001-05-02",
+            "biz_states": [
+              "TN"
+            ],
+            "sics": [
+              "2611"
+            ],
+            "form": "10-Q",
+            "adsh": "0000899597-01-500013",
+            "film_num": [
+              "1620252"
+            ],
+            "biz_locations": [
+              "Memphis, TN"
+            ],
+            "file_type": "10-Q",
+            "file_description": "MARCH 31, 2001 10-Q",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001193125-11-137557:d10q.htm",
+          "_score": 10.347414,
+          "_source": {
+            "ciks": [
+              "0001040161"
+            ],
+            "period_ending": "2011-03-31",
+            "file_num": [
+              "000-30269"
+            ],
+            "display_names": [
+              "PIXELWORKS, INC  (PXLW)  (CIK 0001040161)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2011-05-12",
+            "biz_states": [
+              "CA"
+            ],
+            "sics": [
+              "3674"
+            ],
+            "form": "10-Q",
+            "adsh": "0001193125-11-137557",
+            "film_num": [
+              "11835784"
+            ],
+            "biz_locations": [
+              "San Jose, CA"
+            ],
+            "file_type": "10-Q",
+            "file_description": "FORM 10-Q",
+            "inc_states": [
+              "OR"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000950153-01-500801:p65360e10-q.htm",
+          "_score": 10.297588,
+          "_source": {
+            "ciks": [
+              "0000032272"
+            ],
+            "period_ending": "2001-06-30",
+            "file_num": [
+              "001-04373"
+            ],
+            "display_names": [
+              "THREE FIVE SYSTEMS INC  (CIK 0000032272)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2001-07-27",
+            "biz_states": [
+              "AR"
+            ],
+            "sics": [
+              "3674"
+            ],
+            "form": "10-Q",
+            "adsh": "0000950153-01-500801",
+            "film_num": [
+              "1690541"
+            ],
+            "biz_locations": [
+              "Tempe, AR"
+            ],
+            "file_type": "10-Q",
+            "file_description": "10-Q",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000785956-06-000009:text1.txt",
+          "_score": 10.290264,
+          "_source": {
+            "ciks": [
+              "0000785956"
+            ],
+            "period_ending": "2006-03-25",
+            "file_num": [
+              "000-14616"
+            ],
+            "display_names": [
+              "J&J SNACK FOODS CORP  (JJSF)  (CIK 0000785956)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2006-04-21",
+            "biz_states": [
+              "NJ"
+            ],
+            "sics": [
+              "2052"
+            ],
+            "form": "10-Q",
+            "adsh": "0000785956-06-000009",
+            "film_num": [
+              "06772885"
+            ],
+            "biz_locations": [
+              "Pennsauken, NJ"
+            ],
+            "file_type": "10-Q",
+            "file_description": null,
+            "inc_states": [
+              "NJ"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0000075129-01-500014:ex10b.txt",
+          "_score": 10.280859,
+          "_source": {
+            "ciks": [
+              "0000075129"
+            ],
+            "period_ending": "2001-09-30",
+            "file_num": [
+              "000-00368"
+            ],
+            "display_names": [
+              "OTTER TAIL CORP  (CIK 0000075129)"
+            ],
+            "xsl": null,
+            "sequence": 4,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2001-11-14",
+            "biz_states": [
+              "MN"
+            ],
+            "sics": [
+              "4911"
+            ],
+            "form": "10-Q",
+            "adsh": "0000075129-01-500014",
+            "film_num": [
+              "1790195"
+            ],
+            "biz_locations": [
+              "Fergus Falls, MN"
+            ],
+            "file_type": "EX-10",
+            "file_description": "COAL SUPPLY AGREEMENT",
+            "inc_states": [
+              "MN"
+            ],
+            "items": []
+          }
+        },
+        {
+          "_index": "edgar_file",
+          "_id": "0001681622-22-000051:var-20220401.htm",
+          "_score": 10.276659,
+          "_source": {
+            "ciks": [
+              "0001681622"
+            ],
+            "period_ending": "2022-04-01",
+            "file_num": [
+              "001-37860"
+            ],
+            "display_names": [
+              "Varex Imaging Corp  (VREX)  (CIK 0001681622)"
+            ],
+            "xsl": null,
+            "sequence": 1,
+            "root_forms": [
+              "10-Q"
+            ],
+            "file_date": "2022-05-04",
+            "biz_states": [
+              "UT"
+            ],
+            "sics": [
+              "3679"
+            ],
+            "form": "10-Q",
+            "adsh": "0001681622-22-000051",
+            "film_num": [
+              "22891475"
+            ],
+            "biz_locations": [
+              "Salt Lake City, UT"
+            ],
+            "file_type": "10-Q",
+            "file_description": "10-Q",
+            "inc_states": [
+              "DE"
+            ],
+            "items": []
+          }
+        }
+      ]
+    },
+    "aggregations": {
+      "entity_filter": {
+        "doc_count_error_upper_bound": 50,
+        "sum_other_doc_count": 5710,
+        "buckets": [
+          {
+            "key": "CARDINAL HEALTH INC  (CAH)  (CIK 0000721371)",
+            "doc_count": 61
+          },
+          {
+            "key": "CF Industries Holdings, Inc.  (CF)  (CIK 0001324404)",
+            "doc_count": 57
+          },
+          {
+            "key": "PMC SIERRA INC  (CIK 0000767920)",
+            "doc_count": 44
+          },
+          {
+            "key": "DIGITAL VIDEO SYSTEMS INC  (CIK 0001009395)",
+            "doc_count": 39
+          },
+          {
+            "key": "BALCHEM CORP  (BCPC)  (CIK 0000009326)",
+            "doc_count": 36
+          },
+          {
+            "key": "ENNIS, INC.  (EBF)  (CIK 0000033002)",
+            "doc_count": 35
+          },
+          {
+            "key": "PIXELWORKS, INC  (PXLW)  (CIK 0001040161)",
+            "doc_count": 35
+          },
+          {
+            "key": "GENTEX CORP  (GNTX)  (CIK 0000355811)",
+            "doc_count": 31
+          },
+          {
+            "key": "Ultragenyx Pharmaceutical Inc.  (RARE)  (CIK 0001515673)",
+            "doc_count": 31
+          },
+          {
+            "key": "FEMALE HEALTH CO  (VERU)  (CIK 0000863894)",
+            "doc_count": 28
+          },
+          {
+            "key": "SILICON STORAGE TECHNOLOGY INC  (CIK 0000855906)",
+            "doc_count": 28
+          },
+          {
+            "key": "ALEXION PHARMACEUTICALS INC  (CIK 0000899866)",
+            "doc_count": 26
+          },
+          {
+            "key": "Akero Therapeutics, Inc.  (AKRO)  (CIK 0001744659)",
+            "doc_count": 26
+          },
+          {
+            "key": "BIOCRYST PHARMACEUTICALS INC  (BCRX)  (CIK 0000882796)",
+            "doc_count": 26
+          },
+          {
+            "key": "Bank of Marin Bancorp  (BMRC)  (CIK 0001403475)",
+            "doc_count": 26
+          },
+          {
+            "key": "CARPENTER TECHNOLOGY CORP  (CRS)  (CIK 0000017843)",
+            "doc_count": 26
+          },
+          {
+            "key": "CTS CORP  (CTS)  (CIK 0000026058)",
+            "doc_count": 26
+          },
+          {
+            "key": "Green Plains Partners LP  (CIK 0001635650)",
+            "doc_count": 26
+          },
+          {
+            "key": "ENTEGRIS INC  (ENTG)  (CIK 0001101302)",
+            "doc_count": 25
+          },
+          {
+            "key": "HARLEY DAVIDSON INC  (HOG)  (CIK 0000793952)",
+            "doc_count": 25
+          },
+          {
+            "key": "AVROBIO, Inc.  (TECX)  (CIK 0001681087)",
+            "doc_count": 24
+          },
+          {
+            "key": "VOCERA COMMUNICATIONS, INC.  (CIK 0001129260)",
+            "doc_count": 24
+          },
+          {
+            "key": "FERRO CORP  (CIK 0000035214)",
+            "doc_count": 23
+          },
+          {
+            "key": "FIVE PRIME THERAPEUTICS INC  (CIK 0001175505)",
+            "doc_count": 23
+          },
+          {
+            "key": "GoPro, Inc.  (GPRO)  (CIK 0001500435)",
+            "doc_count": 23
+          },
+          {
+            "key": "ADAPTEC INC  (CIK 0000709804)",
+            "doc_count": 22
+          },
+          {
+            "key": "FLUOR CORP  (FLR)  (CIK 0001124198)",
+            "doc_count": 22
+          },
+          {
+            "key": "Arlo Technologies, Inc.  (ARLO)  (CIK 0001736946)",
+            "doc_count": 21
+          },
+          {
+            "key": "BIOGEN INC.  (BIIB)  (CIK 0000875045)",
+            "doc_count": 21
+          },
+          {
+            "key": "Consolidated Water Co. Ltd.  (CWCO)  (CIK 0000928340)",
+            "doc_count": 21
+          }
+        ]
+      },
+      "sic_filter": {
+        "doc_count_error_upper_bound": 50,
+        "sum_other_doc_count": 2872,
+        "buckets": [
+          {
+            "key": "2834",
+            "doc_count": 696
+          },
+          {
+            "key": "3674",
+            "doc_count": 427
+          },
+          {
+            "key": "2836",
+            "doc_count": 403
+          },
+          {
+            "key": "1531",
+            "doc_count": 295
+          },
+          {
+            "key": "3714",
+            "doc_count": 172
+          },
+          {
+            "key": "2800",
+            "doc_count": 134
+          },
+          {
+            "key": "7372",
+            "doc_count": 101
+          },
+          {
+            "key": "6022",
+            "doc_count": 99
+          },
+          {
+            "key": "2870",
+            "doc_count": 85
+          },
+          {
+            "key": "2860",
+            "doc_count": 81
+          },
+          {
+            "key": "3651",
+            "doc_count": 75
+          },
+          {
+            "key": "3672",
+            "doc_count": 74
+          },
+          {
+            "key": "3312",
+            "doc_count": 66
+          },
+          {
+            "key": "2821",
+            "doc_count": 64
+          },
+          {
+            "key": "3669",
+            "doc_count": 62
+          },
+          {
+            "key": "3841",
+            "doc_count": 62
+          },
+          {
+            "key": "3679",
+            "doc_count": 61
+          },
+          {
+            "key": "3751",
+            "doc_count": 60
+          },
+          {
+            "key": "3990",
+            "doc_count": 58
+          },
+          {
+            "key": "3663",
+            "doc_count": 57
+          },
+          {
+            "key": "3823",
+            "doc_count": 57
+          },
+          {
+            "key": "2911",
+            "doc_count": 56
+          },
+          {
+            "key": "5122",
+            "doc_count": 55
+          },
+          {
+            "key": "6798",
+            "doc_count": 53
+          },
+          {
+            "key": "3060",
+            "doc_count": 49
+          },
+          {
+            "key": "3661",
+            "doc_count": 49
+          },
+          {
+            "key": "3620",
+            "doc_count": 47
+          },
+          {
+            "key": "2851",
+            "doc_count": 46
+          },
+          {
+            "key": "3089",
+            "doc_count": 46
+          },
+          {
+            "key": "2890",
+            "doc_count": 45
+          }
+        ]
+      },
+      "biz_states_filter": {
+        "doc_count_error_upper_bound": 0,
+        "sum_other_doc_count": 474,
+        "buckets": [
+          {
+            "key": "CA",
+            "doc_count": 1344
+          },
+          {
+            "key": "MA",
+            "doc_count": 491
+          },
+          {
+            "key": "TX",
+            "doc_count": 411
+          },
+          {
+            "key": "NY",
+            "doc_count": 336
+          },
+          {
+            "key": "OH",
+            "doc_count": 330
+          },
+          {
+            "key": "NJ",
+            "doc_count": 328
+          },
+          {
+            "key": "FL",
+            "doc_count": 288
+          },
+          {
+            "key": "IL",
+            "doc_count": 237
+          },
+          {
+            "key": "PA",
+            "doc_count": 236
+          },
+          {
+            "key": "MI",
+            "doc_count": 171
+          },
+          {
+            "key": "GA",
+            "doc_count": 166
+          },
+          {
+            "key": "CT",
+            "doc_count": 157
+          },
+          {
+            "key": "WI",
+            "doc_count": 153
+          },
+          {
+            "key": "AZ",
+            "doc_count": 134
+          },
+          {
+            "key": "CO",
+            "doc_count": 129
+          },
+          {
+            "key": "NC",
+            "doc_count": 125
+          },
+          {
+            "key": "WA",
+            "doc_count": 121
+          },
+          {
+            "key": "MN",
+            "doc_count": 118
+          },
+          {
+            "key": "MO",
+            "doc_count": 102
+          },
+          {
+            "key": "IN",
+            "doc_count": 83
+          },
+          {
+            "key": "TN",
+            "doc_count": 70
+          },
+          {
+            "key": "MD",
+            "doc_count": 69
+          },
+          {
+            "key": "UT",
+            "doc_count": 65
+          },
+          {
+            "key": "SC",
+            "doc_count": 60
+          },
+          {
+            "key": "VA",
+            "doc_count": 56
+          },
+          {
+            "key": "OR",
+            "doc_count": 50
+          },
+          {
+            "key": "NV",
+            "doc_count": 42
+          },
+          {
+            "key": "F4",
+            "doc_count": 39
+          },
+          {
+            "key": "NE",
+            "doc_count": 37
+          },
+          {
+            "key": "SD",
+            "doc_count": 37
+          }
+        ]
+      },
+      "form_filter": {
+        "doc_count_error_upper_bound": 0,
+        "sum_other_doc_count": 0,
+        "buckets": [
+          {
+            "key": "10-K",
+            "doc_count": 3834
+          },
+          {
+            "key": "10-Q",
+            "doc_count": 2669
+          }
+        ]
+      }
+    },
+    "query": {
+      "_source": {
+        "exclude": [
+          "doc_text"
+        ]
+      },
+      "query": {
+        "bool": {
+          "must": [
+            {
+              "match_phrase": {
+                "doc_text": "material shortages"
+              }
+            },
+            {
+              "match_phrase": {
+                "doc_text": "production"
+              }
+            }
+          ],
+          "must_not": [],
+          "should": [],
+          "filter": [
+            {
+              "terms": {
+                "root_forms": [
+                  "10-K",
+                  "10-Q"
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "from": 0,
+      "size": 100,
+      "aggregations": {
+        "form_filter": {
+          "terms": {
+            "field": "root_forms",
+            "size": 30
+          }
+        },
+        "entity_filter": {
+          "terms": {
+            "field": "display_names.raw",
+            "size": 30
+          }
+        },
+        "sic_filter": {
+          "terms": {
+            "field": "sics",
+            "size": 30
+          }
+        },
+        "biz_states_filter": {
+          "terms": {
+            "field": "biz_states",
+            "size": 30
+          }
+        }
+      }
+    }
+  }
+}

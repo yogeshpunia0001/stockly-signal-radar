@@ -1,0 +1,16 @@
+{
+  "signals": [
+    {
+      "signal_id": "supplier_delays_require_manual_order_impact_investigation",
+      "evidence_quote": "Manage open PO exceptions daily with suppliers.",
+      "confidence": 0.85,
+      "rationale": "The role requires managing open purchase order exceptions with suppliers daily, indicating handling slipped orders and discrepancies."
+    },
+    {
+      "signal_id": "erp_modernization",
+      "evidence_quote": "Reconcile supplier order acknowledgments where confirmed dates differ from requested need-by dates in SAP.",
+      "confidence": 0.75,
+      "rationale": "Mentions working directly within SAP to reconcile supplier acknowledgments and dates."
+    }
+  ]
+}

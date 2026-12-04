@@ -1,0 +1,10 @@
+{
+  "signals": [
+    {
+      "signal_id": "increasing_product_variety",
+      "evidence_quote": "Design velocity is high and will remain high as programs move from prototype to production; this role builds configuration control that supports that pace without imposing unnecessary process on early-stage development.",
+      "confidence": 0.85,
+      "rationale": "Indicates high-mix and transitioning products moving rapidly from prototype to production variants."
+    }
+  ]
+}

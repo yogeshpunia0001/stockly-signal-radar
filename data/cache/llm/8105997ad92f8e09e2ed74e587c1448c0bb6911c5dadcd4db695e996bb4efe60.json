@@ -1,0 +1,10 @@
+{
+  "signals": [
+    {
+      "signal_id": "erp_modernization",
+      "evidence_quote": "assist with ERP upgrades and inventory audits",
+      "confidence": 0.95,
+      "rationale": "The job posting explicitly mentions assisting with ERP upgrades, directly indicating active ERP modernization."
+    }
+  ]
+}

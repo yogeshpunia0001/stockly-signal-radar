@@ -1,0 +1,10 @@
+{
+  "signals": [
+    {
+      "signal_id": "corporate_ai_initiative",
+      "evidence_quote": "Partner with procurement to pilot predictive analytics models that flag supplier risk before shipments slip.",
+      "confidence": 0.95,
+      "rationale": "The role explicitly focuses on piloting predictive analytics models to identify supplier and supply chain risks."
+    }
+  ]
+}

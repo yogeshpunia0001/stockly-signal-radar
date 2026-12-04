@@ -1,0 +1,10 @@
+{
+  "signals": [
+    {
+      "signal_id": "safety_stock_and_lead_times_reviewed_periodically",
+      "evidence_quote": "Working command of MRP logic, including how bills of material, lead times, order policies, and planning parameters drive the plan and what breaks when they are wrong.",
+      "confidence": 0.8,
+      "rationale": "The role requires managing planning parameters like lead times and order policies in MRP logic."
+    }
+  ]
+}

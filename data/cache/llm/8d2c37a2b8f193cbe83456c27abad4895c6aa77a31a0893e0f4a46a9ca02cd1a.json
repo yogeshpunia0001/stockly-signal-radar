@@ -1,0 +1,10 @@
+{
+  "signals": [
+    {
+      "signal_id": "erp_modernization",
+      "evidence_quote": "This role maintains supply chain planning systems, including SAP, Logility, and Manufacturing Workbench, to ensure accurate material and planning data.",
+      "confidence": 0.85,
+      "rationale": "The role involves managing and maintaining enterprise planning systems such as SAP and Logility to support supply chain operations."
+    }
+  ]
+}

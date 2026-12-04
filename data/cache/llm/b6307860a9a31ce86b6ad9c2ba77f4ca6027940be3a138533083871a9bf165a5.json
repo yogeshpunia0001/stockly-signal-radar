@@ -1,0 +1,10 @@
+{
+  "signals": [
+    {
+      "signal_id": "material_shortages_disrupt_production",
+      "evidence_quote": "supply expectations, including regarding constraints, limitations, pricing, and industry shortages;",
+      "confidence": 0.85,
+      "rationale": "The text references industry component shortages and constraints that impact supply expectations."
+    }
+  ]
+}

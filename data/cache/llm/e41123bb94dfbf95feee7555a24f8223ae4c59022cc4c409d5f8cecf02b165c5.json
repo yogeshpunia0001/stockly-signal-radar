@@ -1,0 +1,10 @@
+{
+  "signals": [
+    {
+      "signal_id": "frequent_production_schedule_revisions",
+      "evidence_quote": "Planners constantly reshuffle cleanroom build priorities mid-week as engineering change orders and sub-tier material constraints alter line readiness.",
+      "confidence": 0.95,
+      "rationale": "The text directly states that planners constantly reshuffle build priorities due to material constraints and engineering changes."
+    }
+  ]
+}

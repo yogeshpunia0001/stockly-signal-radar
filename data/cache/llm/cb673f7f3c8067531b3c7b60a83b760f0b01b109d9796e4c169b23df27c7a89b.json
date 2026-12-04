@@ -1,0 +1,22 @@
+{
+  "signals": [
+    {
+      "signal_id": "safety_stock_and_lead_times_reviewed_periodically",
+      "evidence_quote": "Production Planners interact with Engineering, Quality, Production, Supply Chain, and Finance, to ensure they are planning and managing the production schedule, production lead times, yield management, and engineering build timelines.",
+      "confidence": 0.8,
+      "rationale": "The role involves planners actively managing and tuning production lead times and schedules."
+    },
+    {
+      "signal_id": "supplier_delays_require_manual_order_impact_investigation",
+      "evidence_quote": "Accountable for creating visibility of material position (with line of balance reports, material shortage reports, clear to build reports, etc.)",
+      "confidence": 0.85,
+      "rationale": "Planners are responsible for tracking shortages and generating visibility reports to handle supply constraints."
+    },
+    {
+      "signal_id": "frequent_production_schedule_revisions",
+      "evidence_quote": "Production Planners ensure that the Production team has work in their queue, the correct priority, and are clear to build without blockers.",
+      "confidence": 0.8,
+      "rationale": "Planners must constantly evaluate priorities and manage blockers to keep the production queue moving."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "signals": [
+    {
+      "signal_id": "erp_modernization",
+      "evidence_quote": "Experience with ERP systems such as Oracle, NetSuite, and CRM systems like Salesforce.",
+      "confidence": 0.8,
+      "rationale": "The role requires familiarity with major ERP systems like Oracle and NetSuite, indicating ongoing enterprise software utilization."
+    }
+  ]
+}

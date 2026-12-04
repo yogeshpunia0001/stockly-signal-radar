@@ -1,0 +1,10 @@
+{
+  "signals": [
+    {
+      "signal_id": "material_shortages_disrupt_production",
+      "evidence_quote": "The EMS industry has experienced component shortages, component allocations, and shipping delays, particularly with semiconductors, in recent fiscal years.",
+      "confidence": 0.85,
+      "rationale": "The company acknowledges that industry-wide component shortages and shipping delays have affected operations and customer commitments."
+    }
+  ]
+}

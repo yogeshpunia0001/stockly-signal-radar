@@ -1,0 +1,16 @@
+{
+  "signals": [
+    {
+      "signal_id": "manual_daily_shortage_reports",
+      "evidence_quote": "Must be fluent in both Chinese, English and EXCEL",
+      "confidence": 0.8,
+      "rationale": "The requirement for fluency in Excel indicates reliance on spreadsheets for managing supply chain data and reports."
+    },
+    {
+      "signal_id": "material_shortages_disrupt_production",
+      "evidence_quote": "Work directly with our contract manufacturers in keeping our material pipeline flowing",
+      "confidence": 0.85,
+      "rationale": "The role actively focuses on preventing material pipeline disruptions and maintaining flow with contract manufacturers."
+    }
+  ]
+}

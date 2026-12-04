@@ -1,0 +1,10 @@
+{
+  "signals": [
+    {
+      "signal_id": "manual_daily_shortage_reports",
+      "evidence_quote": "Track component shortages impacting CCA assembly schedules and lead daily clear-to-build reviews across 40 critical suppliers.",
+      "confidence": 0.9,
+      "rationale": "The role involves leading daily clear-to-build reviews and tracking component shortages for assembly schedules."
+    }
+  ]
+}

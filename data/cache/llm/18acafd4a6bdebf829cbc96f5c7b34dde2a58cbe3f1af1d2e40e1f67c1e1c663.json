@@ -1,0 +1,10 @@
+{
+  "signals": [
+    {
+      "signal_id": "supplier_delays_require_manual_order_impact_investigation",
+      "evidence_quote": "Expedite past-due critical materials from domestic and overseas foundries. Authorize spot buys and premium freight shipments to prevent shop-floor downtime.",
+      "confidence": 0.85,
+      "rationale": "The role requires actively expediting past-due materials and authorizing freight to prevent downtime when suppliers slip."
+    }
+  ]
+}

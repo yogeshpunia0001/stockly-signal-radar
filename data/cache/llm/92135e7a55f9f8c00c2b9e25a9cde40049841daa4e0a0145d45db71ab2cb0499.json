@@ -1,0 +1,10 @@
+{
+  "signals": [
+    {
+      "signal_id": "erp_modernization",
+      "evidence_quote": "You want to understand how data flows between Coupa, NetSuite,etc..",
+      "confidence": 0.8,
+      "rationale": "The role mentions working with and understanding integrations across NetSuite and Coupa, indicating ERP and procurement systems usage."
+    }
+  ]
+}

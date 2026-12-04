@@ -1,0 +1,16 @@
+{
+  "signals": [
+    {
+      "signal_id": "material_shortages_disrupt_production",
+      "evidence_quote": "Ensure a reliable live inventory of raw materials, WIP, or completed batches in the areas under his/her responsibility.",
+      "confidence": 0.8,
+      "rationale": "The role requires maintaining reliable live inventory of raw materials and WIP to prevent operational disruptions."
+    },
+    {
+      "signal_id": "frequent_production_schedule_revisions",
+      "evidence_quote": "Address any potential equipment or batching process issues that may affect or delay the batching schedule.",
+      "confidence": 0.85,
+      "rationale": "The position is tasked with handling issues that threaten to delay the ongoing batching schedule."
+    }
+  ]
+}

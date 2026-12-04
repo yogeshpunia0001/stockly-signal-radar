@@ -1,0 +1,10 @@
+{
+  "signals": [
+    {
+      "signal_id": "emergency_purchases_expediting",
+      "evidence_quote": "Gross margin declined 190 bps primarily due to chartered air shipments and broker purchases required to recover late electronics deliveries.",
+      "confidence": 0.95,
+      "rationale": "The text explicitly mentions the use of chartered air shipments and broker purchases to recover from late deliveries, matching emergency purchasing and expediting behavior."
+    }
+  ]
+}

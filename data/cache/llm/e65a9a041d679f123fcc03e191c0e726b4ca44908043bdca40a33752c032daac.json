@@ -1,0 +1,10 @@
+{
+  "signals": [
+    {
+      "signal_id": "excess_inventory_and_shortages_coexist",
+      "evidence_quote": "During the third quarter, we carried excess inventory of slow-moving mechanical housings while simultaneously experiencing component shortages on power control boards that delayed customer shipments.",
+      "confidence": 1.0,
+      "rationale": "The company explicitly reports carrying excess stock of slow-moving items alongside component shortages that delayed shipments."
+    }
+  ]
+}

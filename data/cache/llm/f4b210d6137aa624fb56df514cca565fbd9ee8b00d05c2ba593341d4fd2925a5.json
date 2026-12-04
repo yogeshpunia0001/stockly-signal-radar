@@ -1,0 +1,10 @@
+{
+  "signals": [
+    {
+      "signal_id": "inventory_reduction_mandate_without_service_compromise",
+      "evidence_quote": "In fiscal 2027, our leadership team is committed to freeing $25 million in cash tied up on warehouse shelves without sacrificing our 98% customer delivery commitment.",
+      "confidence": 1.0,
+      "rationale": "The company has an explicit leadership mandate to free cash from warehouse inventory while maintaining high delivery performance."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "signals": [
+    {
+      "signal_id": "safety_stock_and_lead_times_reviewed_periodically",
+      "evidence_quote": "Due to an elongation of the time from order placement to production that occurred several years ago, the Company issued purchase orders to supply chain partners beyond contractual termination periods.",
+      "confidence": 0.8,
+      "rationale": "The text highlights extended lead times and order placement timings that impact ongoing purchase commitments."
+    }
+  ]
+}

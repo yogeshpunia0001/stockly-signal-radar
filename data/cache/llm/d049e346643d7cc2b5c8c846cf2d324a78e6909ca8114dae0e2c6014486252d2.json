@@ -1,0 +1,10 @@
+{
+  "signals": [
+    {
+      "signal_id": "material_shortages_disrupt_production",
+      "evidence_quote": "Extended vendor lead times and spot shortages of nickel alloys forced unscheduled rolling-mill changeovers and expedited air freight charges totaling $3.1M.",
+      "confidence": 1.0,
+      "rationale": "The text explicitly states that material shortages and extended lead times forced unscheduled manufacturing changeovers."
+    }
+  ]
+}

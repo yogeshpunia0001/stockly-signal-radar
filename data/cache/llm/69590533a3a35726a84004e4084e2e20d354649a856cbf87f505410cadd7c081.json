@@ -1,0 +1,10 @@
+{
+  "signals": [
+    {
+      "signal_id": "excess_inventory_and_shortages_coexist",
+      "evidence_quote": "We currently maintain significant inventories to meet forecasted future demand due to the supply chain shortages.",
+      "confidence": 0.85,
+      "rationale": "The company explicitly mentions holding significant inventories while simultaneously dealing with supply chain shortages."
+    }
+  ]
+}

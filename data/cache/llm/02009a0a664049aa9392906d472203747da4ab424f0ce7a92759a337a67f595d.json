@@ -1,0 +1,16 @@
+{
+  "signals": [
+    {
+      "signal_id": "emergency_purchases_expediting",
+      "evidence_quote": "Over the past two quarters, material shortages disrupted production across three CNC machining cells and caused assembly line delays.",
+      "confidence": 0.9,
+      "rationale": "The text describes material shortages causing production disruptions and assembly line delays that require shortage calls."
+    },
+    {
+      "signal_id": "knowledge_concentrated_in_few_employees",
+      "evidence_quote": "You will own daily clear-to-build reports in Excel and lead morning shortage calls with purchasing.",
+      "confidence": 0.85,
+      "rationale": "Reliance on manual clear-to-build reports in Excel indicates planning processes dependent on spreadsheets and individual effort."
+    }
+  ]
+}

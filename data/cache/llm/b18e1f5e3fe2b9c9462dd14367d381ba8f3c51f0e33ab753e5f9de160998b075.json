@@ -1,0 +1,10 @@
+{
+  "signals": [
+    {
+      "signal_id": "excess_inventory_and_shortages_coexist",
+      "evidence_quote": "Our inventory levels, already elevated from strategic inventory purchases to mitigate part shortages in the prior fiscal year, remain high as softening demand has challenged our ability to work them down.",
+      "confidence": 0.95,
+      "rationale": "The company acknowledges carrying elevated inventory resulting from previous part shortages while facing softening demand."
+    }
+  ]
+}

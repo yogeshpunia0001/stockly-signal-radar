@@ -1,0 +1,10 @@
+{
+  "signals": [
+    {
+      "signal_id": "confirmed_dates_differ_from_requested_dates",
+      "evidence_quote": "Follow up by email with contract manufacturers whenever their promised dock arrival slips past the ERP due date, and manually key in revised delivery schedules.",
+      "confidence": 0.95,
+      "rationale": "The text explicitly describes reconciling promised dock arrival dates that slip past ERP due dates and manually updating the schedules."
+    }
+  ]
+}

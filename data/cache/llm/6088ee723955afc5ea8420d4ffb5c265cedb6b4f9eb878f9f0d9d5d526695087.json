@@ -1,0 +1,16 @@
+{
+  "signals": [
+    {
+      "signal_id": "increasing_product_variety",
+      "evidence_quote": "These are New Product Introduction (NPI) roles: the planner joins while designs are still maturing, well before a stable production BOM exists, and carries assigned hardware from first engineering demand through flight-unit delivery.",
+      "confidence": 0.9,
+      "rationale": "The role explicitly focuses on NPI (New Product Introduction) and managing hardware while designs are maturing without a stable BOM yet."
+    },
+    {
+      "signal_id": "frequent_production_schedule_revisions",
+      "evidence_quote": "Update demand forecasts and supply plans in response to engineering change orders (ECOs), test anomalies and configuration changes, with clear communication of revisions to internal and external stakeholders.",
+      "confidence": 0.85,
+      "rationale": "Planners must constantly update forecasts and supply plans due to engineering changes and test anomalies."
+    }
+  ]
+}

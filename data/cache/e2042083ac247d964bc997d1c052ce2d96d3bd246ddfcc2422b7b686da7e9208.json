@@ -1,0 +1,681 @@
+{
+  "source": "greenhouse",
+  "query": {
+    "token": "locusrobotics"
+  },
+  "cached_at": "2026-12-04T05:36:44.060023+00:00",
+  "payload": {
+    "jobs": [
+      {
+        "absolute_url": "https://job-boards.greenhouse.io/locusrobotics/jobs/5259931007",
+        "data_compliance": [
+          {
+            "type": "gdpr",
+            "requires_consent": false,
+            "requires_processing_consent": false,
+            "requires_retention_consent": false,
+            "retention_period": null,
+            "demographic_data_consent_applies": false
+          }
+        ],
+        "education": "education_required",
+        "internal_job_id": 4691049007,
+        "location": {
+          "name": "London, England"
+        },
+        "metadata": [
+          {
+            "id": 5128956007,
+            "name": "Employment Type",
+            "value": "Full-time",
+            "value_type": "single_select"
+          },
+          {
+            "id": 6778318007,
+            "name": "Job Type",
+            "value": "Remote",
+            "value_type": "single_select"
+          },
+          {
+            "id": 6953070007,
+            "name": "Region",
+            "value": [
+              "United Kingdom"
+            ],
+            "value_type": "multi_select"
+          },
+          {
+            "id": 7207218007,
+            "name": "Job Summary (Tile)",
+            "value": "As an Applied AI Scientist, Simulation & Reinforcement Learning, you'll own the simulator behind SDL, our programme building a world-first, reinforcement-learning-driven orchestration framework for people and robots. That framework needs a simulator that is trustworthy enough to develop, tune and validate it before it touches a live warehouse.",
+            "value_type": "short_text"
+          }
+        ],
+        "id": 5259931007,
+        "updated_at": "2026-11-17T08:20:47-05:00",
+        "requisition_id": "R&D-DS-0011",
+        "title": "Applied AI Scientist, Simulation & Reinforcement Learning",
+        "company_name": "Locus Robotics",
+        "first_published": "2026-11-06T13:10:08-05:00",
+        "language": "en",
+        "application_deadline": null,
+        "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;At Locus Robotics, we build AI-powered systems and intelligent robots that keep global supply chains running. Our platform combines advanced AI, real-time decision-making, and autonomous robotics to help leading companies improve efficiency, scale operations, and adapt to constant change.&lt;/p&gt;\n&lt;p&gt;Locus Robotics is a place to do meaningful work with real-world impact, where your ideas move quickly from concept to deployment. We invest in our people, encourage continuous learning, and give you the opportunity to grow your career while building technology that is used every day at global scale.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;As an Applied AI Scientist, Simulation &amp;amp; Reinforcement Learning, you&#39;ll own the simulator behind SDL, our programme building a world-first, reinforcement-learning-driven orchestration framework for people and robots. That framework needs a simulator that is trustworthy enough to develop, tune and validate it before it touches a live warehouse.&lt;br&gt;&lt;br&gt;You will take over day-to-day ownership of our discrete-event simulation (built on SimPy), make it measurably closer to reality, and use it as the training and evaluation ground for learning-based policies. Simulation comes first; reinforcement learning grows to be the larger part of the role as the simulator matures. You&#39;ll compare your simulations against live operational data from some of the world&#39;s largest fulfilment sites, and your work will decide what is validated and shipped to fleets of robots in customer sites worldwide.&lt;br&gt;&lt;br&gt;This is not a notebook role. The simulator you own is the foundation that decides what ships to customer sites worldwide. You will work in a small, collaborative team where research meets production, as part of AI &amp;amp; Data Science (ADS), reporting to Oscar Mendez.&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;div&gt;\n&lt;div&gt;\n&lt;div&gt;\n&lt;div&gt;&lt;strong&gt;Location:&lt;/strong&gt; This is a remote position based in the United Kingdom. Candidates must reside in the UK.&lt;/div&gt;\n&lt;div&gt;&lt;strong&gt;Right to Work:&lt;/strong&gt; Candidates must have the legal right to work in the UK. Locus Robotics is unable to provide visa sponsorship for this position, now or in the future.&lt;/div&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Responsibilities&lt;/strong&gt;&lt;br&gt;&lt;br&gt;Own the simulator&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Own and develop our SimPy-based discrete-event simulator, including its logic, design choices and the fragile areas that need care.&lt;/li&gt;\n&lt;li&gt;Pay down technical debt: improve test coverage, code quality, reproducibility and developer tooling.&lt;/li&gt;\n&lt;li&gt;Build the experiment infrastructure around the simulator: orchestration, study management, reporting and automated runs across benchmark sites.&lt;/li&gt;\n&lt;li&gt;Generate and maintain site data (e.g. distance files, configs) needed to simulate customer warehouses.&lt;/li&gt;\n&lt;li&gt;Support scenario testing and sensitivity analysis for our order-engine and orchestration teams.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Tune and close the sim2real gap&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Define, measure and reduce the sim-to-real gap against real site data.&lt;/li&gt;\n&lt;li&gt;Run parameter optimisation and tuning studies (e.g. Optuna), and diagnose anomalies and non-determinism.&lt;/li&gt;\n&lt;li&gt;Model warehouse processes such as congestion, picker behaviour and queueing at the right level of fidelity.&lt;/li&gt;\n&lt;li&gt;Communicate results and confidence clearly to engineering, product and operations stakeholders.&lt;/li&gt;\n&lt;li&gt;Use Optimization, RL &amp;amp; DL to tune the simulator&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Grow into reinforcement learning&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Turn the simulator into a proper RL environment (Gymnasium/Gym-style interfaces) with fast, repeatable, scalable training runs.&lt;/li&gt;\n&lt;li&gt;Design, train and evaluate RL policies, starting with guidance generation, and benchmark them against current heuristic algorithms.&lt;/li&gt;\n&lt;li&gt;Guard against overfitting to simulator artefacts, and design experiments that show what transfers to the real world.&lt;/li&gt;\n&lt;li&gt;Prototype, evaluate and productionise learning-based components alongside the wider ML, MLOps and OE teams.&lt;/li&gt;\n&lt;li&gt;Stay current with RL, multi-agent systems and simulation research, and assess what is applicable to Locus.&lt;/li&gt;\n&lt;li&gt;Contribute to internal technical papers, patents and, where appropriate, publications.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Qualifications&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;A PhD in Computer Science, AI/ML, Robotics, Mathematics, Physics, Operations Research or a related quantitative field, or MSc and 5+ years of industry experience applying AI/ML or simulation to real-world problems.&lt;/li&gt;\n&lt;li&gt;Hands-on experience building, extending or validating simulators, ideally discrete-event simulation (SimPy or similar).&lt;/li&gt;\n&lt;li&gt;Practical experience with reinforcement learning and training simulation-based agents, including simulation for RL and Gym-style environments.&lt;/li&gt;\n&lt;li&gt;Strong Python and software engineering fundamentals: testing, code review, maintainable and reproducible code.&lt;/li&gt;\n&lt;li&gt;Rigorous experimental and statistical thinking: benchmarking, tuning, ablations, uncertainty.&lt;/li&gt;\n&lt;li&gt;Experience in robotics, logistics, warehouse or other operations-heavy domains.&lt;/li&gt;\n&lt;li&gt;Publications in major AI, ML, robotics or vision venues (e.g. NeurIPS, ICML, ICLR, AAAI, RSS, CoRL, ICRA, IROS, CVPR, ICCV, ECCV).&lt;/li&gt;\n&lt;li&gt;Excellent English communication skills, both written and verbal, with the ability to engage diverse audiences effectively and explain uncertain results clearly to technical and non-technical audiences in a multidisciplinary environment.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;The expected base salary range for this role is GBP 70,000 - 120,000&amp;nbsp;&lt;strong&gt; &lt;/strong&gt;based on external market data, plus bonus and equity. Actual offers will depend on factors such as the candidate&#39;s experience, education, training, key or critical skills, geographic location, and current market and business conditions.&lt;br&gt;&lt;br&gt;&lt;/p&gt;&lt;div class=&quot;content-conclusion&quot;&gt;&lt;p&gt;&lt;strong&gt;Additional Information&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Locus Robotics is an equal opportunity employer.&lt;/p&gt;\n&lt;p&gt;Application Fraud Detection Notice: To help maintain a fair and secure hiring process, Locus Robotics may use AI-assisted and other automated tools to detect suspected fraud, misrepresentation, or misuse of the application process. Hiring decisions are not made solely by automated means unless otherwise disclosed where required by law.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;It is unlawful in Massachusetts to require or administer a lie detector test as a condition of employment or continued employment. An employer who violates this law shall be subject to criminal penalties and civil liability.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;/div&gt;",
+        "departments": [
+          {
+            "id": 4025387007,
+            "name": "Engineering",
+            "child_ids": [],
+            "parent_id": null
+          }
+        ],
+        "offices": [
+          {
+            "id": 4023377007,
+            "name": "EMEA",
+            "location": null,
+            "child_ids": [
+              4025567007,
+              4025568007,
+              4025569007,
+              4025572007,
+              4024409007,
+              4025571007,
+              4025573007,
+              4025570007,
+              4025566007
+            ],
+            "parent_id": null
+          }
+        ],
+        "ai_disclaimer": null,
+        "include_ai_disclaimer": false,
+        "ai_opt_out_request_url": "http://app7.greenhouse.io/ai_opt_out_request/job_post/5259931007/ai_opt_out"
+      },
+      {
+        "absolute_url": "https://job-boards.greenhouse.io/locusrobotics/jobs/5271052007",
+        "data_compliance": [
+          {
+            "type": "gdpr",
+            "requires_consent": false,
+            "requires_processing_consent": false,
+            "requires_retention_consent": false,
+            "retention_period": null,
+            "demographic_data_consent_applies": false
+          }
+        ],
+        "internal_job_id": 4696417007,
+        "location": {
+          "name": "United States"
+        },
+        "metadata": [
+          {
+            "id": 5128956007,
+            "name": "Employment Type",
+            "value": "Full-time",
+            "value_type": "single_select"
+          },
+          {
+            "id": 6778318007,
+            "name": "Job Type",
+            "value": "Remote",
+            "value_type": "single_select"
+          },
+          {
+            "id": 6953070007,
+            "name": "Region",
+            "value": [
+              "United States"
+            ],
+            "value_type": "multi_select"
+          },
+          {
+            "id": 7207218007,
+            "name": "Job Summary (Tile)",
+            "value": "Play a key role in helping our customers succeed with cutting-edge robotics technology. You’ll partner with customers and teams across Locus Robotics to drive adoption, solve challenges, strengthen relationships, and deliver an exceptional customer experience. This high-visibility role is ideal for someone who combines strong project management, training, leadership, and relationship-building skills with a passion for customer success.",
+            "value_type": "short_text"
+          }
+        ],
+        "id": 5271052007,
+        "updated_at": "2026-12-02T11:32:20-05:00",
+        "requisition_id": "CS-CSM-0068",
+        "title": "Customer Success Manager ",
+        "company_name": "Locus Robotics",
+        "first_published": "2026-11-06T12:27:11-05:00",
+        "language": "en",
+        "application_deadline": null,
+        "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;At Locus Robotics, we build AI-powered systems and intelligent robots that keep global supply chains running. Our platform combines advanced AI, real-time decision-making, and autonomous robotics to help leading companies improve efficiency, scale operations, and adapt to constant change.&lt;/p&gt;\n&lt;p&gt;Locus Robotics is a place to do meaningful work with real-world impact, where your ideas move quickly from concept to deployment. We invest in our people, encourage continuous learning, and give you the opportunity to grow your career while building technology that is used every day at global scale.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;Play a key role in helping our customers succeed with cutting-edge robotics technology. You’ll partner with customers and teams across Locus Robotics to drive adoption, solve challenges, strengthen relationships, and deliver an exceptional customer experience. This high-visibility role is ideal for someone who combines strong project management, training, leadership, and relationship-building skills with a passion for customer success.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;This role requires up to 50% US travel to customer sites&lt;/strong&gt;.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Responsibilities&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Oversee daily customer site operations, proactively addressing challenges and ensuring a seamless, high-quality experience.&lt;/li&gt;\n&lt;li&gt;Ensure a successful customer deployment while driving continuous improvement and customer satisfaction&lt;/li&gt;\n&lt;li&gt;Serve as the primary point of contact for escalated technical issues, driving timely resolution and clear customer communication.&lt;/li&gt;\n&lt;li&gt;Coordinate warehouse mapping, preventive maintenance, and system upgrades to maximize system performance and minimize disruption.&lt;/li&gt;\n&lt;li&gt;Own the change request process, aligning customers and internal teams on impacts to scope, schedule, and budget&lt;/li&gt;\n&lt;li&gt;Compile and analyze key performance metrics, including throughput, units per hour (UPH), and lines per hour, to track performance, identify trends, and support customer status reporting.&lt;/li&gt;\n&lt;li&gt;Conduct post-project evaluations to capture lessons learned, celebrate successes, and identify opportunities to improve future customer deployments.&lt;/li&gt;\n&lt;li&gt;Monitor customer site performance to ensure compliance with contractual requirements.&lt;/li&gt;\n&lt;li&gt;Scale system capabilities to support evolving customer needs, operational growth, and long-term success.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Qualifications&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Bachelor&#39;s Degree in Computer Science, Engineering, CIS or a related technical field.&lt;/li&gt;\n&lt;li&gt;5+ years&#39; hands-on experience with 3PL, Warehouse, or logistics operations.&lt;/li&gt;\n&lt;li&gt;Knowledge of networking and network technology, such as routers, WIFI, switches, and firewalls.&lt;/li&gt;\n&lt;li&gt;Ability to communicate technical/complex information both verbally and in writing.&lt;/li&gt;\n&lt;li&gt;Strong ability to manage multiple priorities and respond effectively to urgent or high-pressure situations.&lt;/li&gt;\n&lt;li&gt;Knowledge of and interest in diverse technical topics, including software, hardware, and robotics.&lt;/li&gt;\n&lt;li&gt;Self-motivated and able to solve problems independently and in customer settings.&lt;/li&gt;\n&lt;li&gt;Excellent written and verbal English communication skills, with the ability to effectively engage with internal and external stakeholders at all levels of the organization.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;span data-ccp-props=&quot;{&amp;quot;201341983&amp;quot;:0,&amp;quot;335559738&amp;quot;:210,&amp;quot;335559739&amp;quot;:210,&amp;quot;335559740&amp;quot;:300}&quot;&gt;&lt;em&gt;The expected base salary range for this role is $90,000 - $140,000 annually, based on external market data, plus bonus and equity.&amp;nbsp; Actual offers will depend on factors such as the candidate’s experience, education, training, key or critical skills, geographic location, and current market and business conditions&lt;/em&gt;&lt;/span&gt;&lt;/p&gt;&lt;div class=&quot;content-conclusion&quot;&gt;&lt;p&gt;&lt;strong&gt;Additional Information&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Locus Robotics is an equal opportunity employer.&lt;/p&gt;\n&lt;p&gt;Application Fraud Detection Notice: To help maintain a fair and secure hiring process, Locus Robotics may use AI-assisted and other automated tools to detect suspected fraud, misrepresentation, or misuse of the application process. Hiring decisions are not made solely by automated means unless otherwise disclosed where required by law.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;It is unlawful in Massachusetts to require or administer a lie detector test as a condition of employment or continued employment. An employer who violates this law shall be subject to criminal penalties and civil liability.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;/div&gt;",
+        "departments": [
+          {
+            "id": 4025393007,
+            "name": "Customer Success",
+            "child_ids": [],
+            "parent_id": null
+          }
+        ],
+        "offices": [
+          {
+            "id": 4023376007,
+            "name": "United States",
+            "location": null,
+            "child_ids": [
+              4034350007,
+              4024410007
+            ],
+            "parent_id": null
+          }
+        ],
+        "ai_disclaimer": null,
+        "include_ai_disclaimer": false,
+        "ai_opt_out_request_url": "http://app7.greenhouse.io/ai_opt_out_request/job_post/5271052007/ai_opt_out"
+      },
+      {
+        "absolute_url": "https://job-boards.greenhouse.io/locusrobotics/jobs/5289379007",
+        "data_compliance": [
+          {
+            "type": "gdpr",
+            "requires_consent": false,
+            "requires_processing_consent": false,
+            "requires_retention_consent": false,
+            "retention_period": null,
+            "demographic_data_consent_applies": false
+          }
+        ],
+        "internal_job_id": 4705191007,
+        "location": {
+          "name": "Spain"
+        },
+        "metadata": [
+          {
+            "id": 5128956007,
+            "name": "Employment Type",
+            "value": "Full-time",
+            "value_type": "single_select"
+          },
+          {
+            "id": 6778318007,
+            "name": "Job Type",
+            "value": "Remote",
+            "value_type": "single_select"
+          },
+          {
+            "id": 6953070007,
+            "name": "Region",
+            "value": [
+              "Europe"
+            ],
+            "value_type": "multi_select"
+          },
+          {
+            "id": 7207218007,
+            "name": "Job Summary (Tile)",
+            "value": "As a Field Service Technician, you’ll be on the front line of our robotics operations across Europe, keeping our technology performing at its best where it matters most: in our customers’ warehouses.. Based in Spain, you’ll travel throughout Spain and Europe to troubleshoot, repair, maintain, and optimize our robotic systems while building strong relationships with the customers who rely on them every day.",
+            "value_type": "short_text"
+          }
+        ],
+        "id": 5289379007,
+        "updated_at": "2026-11-30T10:29:46-05:00",
+        "requisition_id": "CS-FS-0023",
+        "title": "Field Service Technician, Europe ",
+        "company_name": "Locus Robotics",
+        "first_published": "2026-11-23T09:32:46-05:00",
+        "language": "en",
+        "application_deadline": null,
+        "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;At Locus Robotics, we build AI-powered systems and intelligent robots that keep global supply chains running. Our platform combines advanced AI, real-time decision-making, and autonomous robotics to help leading companies improve efficiency, scale operations, and adapt to constant change.&lt;/p&gt;\n&lt;p&gt;Locus Robotics is a place to do meaningful work with real-world impact, where your ideas move quickly from concept to deployment. We invest in our people, encourage continuous learning, and give you the opportunity to grow your career while building technology that is used every day at global scale.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;div&gt;\n&lt;p&gt;As a &lt;strong&gt;Field Service Technician&lt;/strong&gt;, you’ll be on the front line of our robotics operations across Europe, keeping our technology performing at its best where it matters most: in our customers’ warehouses.. Based in Spain, you’ll travel throughout Spain and Europe to troubleshoot, repair, maintain, and optimize our robotic systems while building strong relationships with the customers who rely on them every day.&lt;/p&gt;\n&lt;p&gt;This is a highly hands-on, customer-facing role with extensive regional travel throughout Spain and Europe, including overnight stays. Due to the field-based nature of the position, you’ll need a valid driver’s license and access to your own reliable vehicle for travel to customer locations. Depending on the destination, travel may also include trains, air travel, and other appropriate forms of transportation. Approved business travel expenses, including mileage and transportation costs, will be reimbursed in accordance with company policy.&lt;/p&gt;\n&lt;p&gt;If you enjoy solving technical challenges, working directly with cutting-edge robotics, and want a role where no two days are the same, this is an opportunity to make a visible impact across our growing European customer network.&lt;/p&gt;\n&lt;/div&gt;\n&lt;div&gt;&amp;nbsp;&lt;/div&gt;\n&lt;div&gt;&lt;strong&gt;Responsibilities&lt;/strong&gt;&lt;/div&gt;\n&lt;ul&gt;\n&lt;li&gt;Diagnostics and troubleshooting: Diagnose robot issues and proactively identify potential problems using Locus system applications.&lt;/li&gt;\n&lt;li&gt;Perform on-site preventive maintenance for robots and charging stations.&lt;/li&gt;\n&lt;li&gt;Troubleshoot and execute on-site repairs, including preparation and necessary equipment management.&lt;/li&gt;\n&lt;li&gt;Conduct onsite testing and physical inspections of robots to diagnose root causes and perform necessary repairs and validation.&lt;/li&gt;\n&lt;li&gt;Parts inventory management: Carry and maintain an appropriate inventory of robot spare parts, conduct regular inventory audits, and ensure accurate parts tracking.&lt;/li&gt;\n&lt;li&gt;Manage and nurture on-site customer relationships, ensuring smooth and efficient robotic operations.&lt;/li&gt;\n&lt;li&gt;Assist customers with handling non-hardware-related escalations on-site.&lt;/li&gt;\n&lt;li&gt;Analyze robot data to identify early signs of component degradation.&lt;/li&gt;\n&lt;li&gt;Maintain detailed records of work performed and ensure accuracy in documentation.&lt;/li&gt;\n&lt;li&gt;Complete service reports and manage support tickets in Salesforce.&lt;/li&gt;\n&lt;li&gt;Provide additional remote technical support and Return Material Authorization (RMA) activities as required.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;div&gt;&lt;strong&gt;Qualifications&lt;/strong&gt;&lt;/div&gt;\n&lt;ul&gt;\n&lt;li&gt;Minimum of 1+ year of experience in a similar hands-on technical role or demonstrable technical aptitude. Robot-specific training will be provided.&lt;/li&gt;\n&lt;li&gt;A valid driver’s license.&lt;/li&gt;\n&lt;li&gt;Proficient with mechanical hand tools and multimeters.&lt;/li&gt;\n&lt;li&gt;Prior experience in electrical and/or mechanical troubleshooting.&lt;/li&gt;\n&lt;li&gt;Basic understanding of Microsoft Office Suite, including Word, Excel, and Outlook.&lt;/li&gt;\n&lt;li&gt;Ability to lift, pull, and push up to 23 kg.&lt;/li&gt;\n&lt;li&gt;Must have the ability to frequently bend, stoop, lift, walk, and reach as part of the job requirements.&lt;/li&gt;\n&lt;li&gt;Maintains a strong work ethic and a consistent attendance record.&lt;/li&gt;\n&lt;li&gt;Must be adaptable to working in warehouses that may or may not be climate controlled.&lt;/li&gt;\n&lt;li&gt;Self-motivated, with a strong problem-solving ability in both independent and customer-facing scenarios.&lt;/li&gt;\n&lt;li&gt;Excellent written and verbal English communication skills, with the ability to effectively engage with internal and external stakeholders at all levels of the organization.&lt;/li&gt;\n&lt;li&gt;Must be authorized to work in Spain without sponsor today or in the future.&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Must be available to meet the travel requirement of up to 90%.&amp;nbsp;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;span data-ccp-props=&quot;{&amp;quot;201341983&amp;quot;:0,&amp;quot;335559738&amp;quot;:210,&amp;quot;335559739&amp;quot;:210,&amp;quot;335559740&amp;quot;:300}&quot;&gt;The expected annual base salary range for this role is&lt;strong&gt; &lt;/strong&gt;EUR&amp;nbsp; 25,000 - 40,000&amp;nbsp;(based on external market data) plus bonus and equity.&amp;nbsp; Actual offers will depend on factors such as the candidate’s experience, education, training, key or critical skills, geographic location, and current market and business conditions&lt;/span&gt;&lt;/p&gt;&lt;div class=&quot;content-conclusion&quot;&gt;&lt;p&gt;&lt;strong&gt;Additional Information&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Locus Robotics is an equal opportunity employer.&lt;/p&gt;\n&lt;p&gt;Application Fraud Detection Notice: To help maintain a fair and secure hiring process, Locus Robotics may use AI-assisted and other automated tools to detect suspected fraud, misrepresentation, or misuse of the application process. Hiring decisions are not made solely by automated means unless otherwise disclosed where required by law.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;It is unlawful in Massachusetts to require or administer a lie detector test as a condition of employment or continued employment. An employer who violates this law shall be subject to criminal penalties and civil liability.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;/div&gt;",
+        "departments": [
+          {
+            "id": 4025393007,
+            "name": "Customer Success",
+            "child_ids": [],
+            "parent_id": null
+          }
+        ],
+        "offices": [
+          {
+            "id": 4025566007,
+            "name": "Spain",
+            "location": null,
+            "child_ids": [],
+            "parent_id": 4023377007
+          }
+        ],
+        "ai_disclaimer": null,
+        "include_ai_disclaimer": false,
+        "ai_opt_out_request_url": "http://app7.greenhouse.io/ai_opt_out_request/job_post/5289379007/ai_opt_out"
+      },
+      {
+        "absolute_url": "https://job-boards.greenhouse.io/locusrobotics/jobs/5268347007",
+        "data_compliance": [
+          {
+            "type": "gdpr",
+            "requires_consent": false,
+            "requires_processing_consent": false,
+            "requires_retention_consent": false,
+            "retention_period": null,
+            "demographic_data_consent_applies": false
+          }
+        ],
+        "education": "education_required",
+        "internal_job_id": 4695089007,
+        "location": {
+          "name": "Wilmington, MA"
+        },
+        "metadata": [
+          {
+            "id": 5128956007,
+            "name": "Employment Type",
+            "value": "Full-time",
+            "value_type": "single_select"
+          },
+          {
+            "id": 6778318007,
+            "name": "Job Type",
+            "value": "Hybrid",
+            "value_type": "single_select"
+          },
+          {
+            "id": 6953070007,
+            "name": "Region",
+            "value": [
+              "United States"
+            ],
+            "value_type": "multi_select"
+          },
+          {
+            "id": 7207218007,
+            "name": "Job Summary (Tile)",
+            "value": "As a Forward Deployed AI Engineer, you’ll partner directly with teams across Locus Robotics organization to identify where AI can eliminate manual work, simplify complex processes, and make employees more productive. You’ll turn real business challenges into AI agents, intelligent applications, and automated workflows that employees use every day.",
+            "value_type": "short_text"
+          }
+        ],
+        "id": 5268347007,
+        "updated_at": "2026-10-30T09:28:45-04:00",
+        "requisition_id": "G&A-SW-0001",
+        "title": "Forward Deployed AI Engineer",
+        "company_name": "Locus Robotics",
+        "first_published": "2026-10-27T11:44:48-04:00",
+        "language": "en",
+        "application_deadline": null,
+        "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;At Locus Robotics, we build AI-powered systems and intelligent robots that keep global supply chains running. Our platform combines advanced AI, real-time decision-making, and autonomous robotics to help leading companies improve efficiency, scale operations, and adapt to constant change.&lt;/p&gt;\n&lt;p&gt;Locus Robotics is a place to do meaningful work with real-world impact, where your ideas move quickly from concept to deployment. We invest in our people, encourage continuous learning, and give you the opportunity to grow your career while building technology that is used every day at global scale.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;span data-contrast=&quot;none&quot;&gt;What if you could help shape how AI changes the way work gets done across Locus?&lt;/span&gt;&lt;span data-ccp-props=&quot;{&amp;quot;201341983&amp;quot;:0,&amp;quot;335559738&amp;quot;:210,&amp;quot;335559739&amp;quot;:210,&amp;quot;335559740&amp;quot;:300}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span data-contrast=&quot;none&quot;&gt;As a &lt;/span&gt;&lt;strong&gt;&lt;span data-contrast=&quot;none&quot;&gt;Forward Deployed AI Engineer&lt;/span&gt;&lt;/strong&gt;&lt;span data-contrast=&quot;none&quot;&gt;, you’ll partner directly with teams across Locus Robotics organization to identify where AI can eliminate manual work, simplify complex processes, and make employees more productive. You’ll turn real business challenges into AI agents, intelligent applications, and automated workflows that employees use every day.&lt;/span&gt;&lt;span data-ccp-props=&quot;{&amp;quot;134233117&amp;quot;:false,&amp;quot;134233118&amp;quot;:false,&amp;quot;201341983&amp;quot;:0,&amp;quot;335551550&amp;quot;:1,&amp;quot;335551620&amp;quot;:1,&amp;quot;335559685&amp;quot;:0,&amp;quot;335559737&amp;quot;:0,&amp;quot;335559738&amp;quot;:210,&amp;quot;335559739&amp;quot;:210,&amp;quot;335559740&amp;quot;:300}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span data-contrast=&quot;none&quot;&gt;You’ll work side-by-side with internal stakeholders to understand how they work today, uncover opportunities to do things better, and rapidly build and deploy solutions that connect with our enterprise systems. And when something works, you’ll help turn it into a reusable approach that can benefit teams across the company.&lt;/span&gt;&lt;span data-ccp-props=&quot;{&amp;quot;201341983&amp;quot;:0,&amp;quot;335559738&amp;quot;:210,&amp;quot;335559739&amp;quot;:210,&amp;quot;335559740&amp;quot;:300}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span data-contrast=&quot;none&quot;&gt;This is a hands-on enterprise AI development role focused on internal business transformation, not Locus product development or AI model research. We’re looking for a strong software builder who enjoys solving real-world business problems, working directly with users, and taking ideas from concept to production. You’ll also help ensure the AI solutions we build are secure, reliable, measurable, and designed for responsible enterprise use.&lt;/span&gt;&lt;span data-ccp-props=&quot;{&amp;quot;201341983&amp;quot;:0,&amp;quot;335559738&amp;quot;:210,&amp;quot;335559739&amp;quot;:210,&amp;quot;335559740&amp;quot;:300}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;span data-ccp-props=&quot;{&amp;quot;201341983&amp;quot;:0,&amp;quot;335559738&amp;quot;:210,&amp;quot;335559739&amp;quot;:210,&amp;quot;335559740&amp;quot;:300}&quot;&gt;Work Authorization: Open to candidates who are eligible to work in the United States or with active H-1B status requiring a change-of-employer transfer. Locus does not sponsor new initial H-1B lottery filings.&lt;/span&gt;&lt;/li&gt;\n&lt;li&gt;&lt;span data-ccp-props=&quot;{&amp;quot;201341983&amp;quot;:0,&amp;quot;335559738&amp;quot;:210,&amp;quot;335559739&amp;quot;:210,&amp;quot;335559740&amp;quot;:300}&quot;&gt;Location: Role is based at Locus Robotics Headquarters in Wilmington MA USA with a 3 day onsite requirement.&amp;nbsp; Relocation is not available.&amp;nbsp; Only considering local candidates.&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;&lt;span data-contrast=&quot;none&quot;&gt;&lt;span data-ccp-parastyle=&quot;heading 1&quot;&gt;Responsibilities&lt;/span&gt;&lt;/span&gt;&lt;span data-ccp-props=&quot;{&amp;quot;134245418&amp;quot;:true,&amp;quot;134245529&amp;quot;:true,&amp;quot;335559738&amp;quot;:240,&amp;quot;335559739&amp;quot;:100}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Work directly with teams across Locus to understand how work gets done today, identify high-value opportunities for AI, and determine where AI can meaningfully improve the workflow, transforming manual and complex processes into smarter, faster, and more efficient ways of working.&lt;/li&gt;\n&lt;li&gt;&lt;span data-contrast=&quot;none&quot;&gt;&lt;span data-ccp-parastyle=&quot;List Bullet&quot;&gt;Translate loosely defined business challenges into practical AI solutions, moving quickly from concept and prototype to secure, production-ready tools and workflows.&lt;/span&gt;&lt;/span&gt;&lt;span data-ccp-props=&quot;{&amp;quot;335559739&amp;quot;:100}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;li&gt;&lt;span data-contrast=&quot;none&quot;&gt;&lt;span data-ccp-parastyle=&quot;List Bullet&quot;&gt;Design, build, and deploy AI agents, assistants, and automated workflows using large language models, retrieval, tool integrations, structured outputs, and &lt;/span&gt;&lt;span data-ccp-parastyle=&quot;List Bullet&quot;&gt;appropriate human&lt;/span&gt;&lt;span data-ccp-parastyle=&quot;List Bullet&quot;&gt; oversight.&lt;/span&gt;&lt;/span&gt;&lt;span data-ccp-props=&quot;{&amp;quot;335559739&amp;quot;:100}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;li&gt;&lt;span data-contrast=&quot;none&quot;&gt;&lt;span data-ccp-parastyle=&quot;List Bullet&quot;&gt;Build secure, reliable integrations that connect AI solutions with enterprise systems and data using APIs, connectors, MCP, and other &lt;/span&gt;&lt;span data-ccp-parastyle=&quot;List Bullet&quot;&gt;appropriate integration&lt;/span&gt;&lt;span data-ccp-parastyle=&quot;List Bullet&quot;&gt; methods.&lt;/span&gt;&lt;/span&gt;&lt;span data-ccp-props=&quot;{&amp;quot;335559739&amp;quot;:100}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;li&gt;&lt;span data-contrast=&quot;none&quot;&gt;&lt;span data-ccp-parastyle=&quot;List Bullet&quot;&gt;Build retrieval and grounding capabilities that enable AI solutions to securely access and use structured and unstructured enterprise data, &lt;/span&gt;&lt;span data-ccp-parastyle=&quot;List Bullet&quot;&gt;leverag&lt;/span&gt;&lt;span data-ccp-parastyle=&quot;List Bullet&quot;&gt;ing&lt;/span&gt;&lt;span data-ccp-parastyle=&quot;List Bullet&quot;&gt; i&lt;/span&gt;&lt;span data-ccp-parastyle=&quot;List Bullet&quot;&gt;ngestion, metadata, embeddings, search, and reranking techniques as &lt;/span&gt;&lt;span data-ccp-parastyle=&quot;List Bullet&quot;&gt;appropriate&lt;/span&gt;&lt;span data-ccp-parastyle=&quot;List Bullet&quot;&gt;.&lt;/span&gt;&lt;/span&gt;&lt;span data-ccp-props=&quot;{&amp;quot;335559739&amp;quot;:100}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;li&gt;&lt;span data-contrast=&quot;none&quot;&gt;&lt;span data-ccp-parastyle=&quot;List Bullet&quot;&gt;Ensure AI solutions are secure, reliable, and enterprise-ready by incorporating authentication, authorization, audit logging, observability, cost controls, and human-in-the-loop safeguards in partnership with IT, Security, and governance teams.&lt;/span&gt;&lt;/span&gt;&lt;span data-ccp-props=&quot;{&amp;quot;335559739&amp;quot;:100}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;li&gt;&lt;span data-contrast=&quot;none&quot;&gt;&lt;span data-ccp-parastyle=&quot;List Bullet&quot;&gt;Take solutions beyond the prototype by building automated evaluations and regression testing, supporting deployment and monitoring, and continuously improving performance, reliability, cost, and user outcomes.&lt;/span&gt;&lt;/span&gt;&lt;span data-ccp-props=&quot;{&amp;quot;335559739&amp;quot;:100}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;li&gt;&lt;span data-contrast=&quot;none&quot;&gt;&lt;span data-ccp-parastyle=&quot;List Bullet&quot;&gt;Measure the impact of AI solutions through business outcomes such as reduced cycle time, hours saved, improved quality, increased capacity, and better customer outcomes.&lt;/span&gt;&lt;/span&gt;&lt;span data-ccp-props=&quot;{&amp;quot;335559739&amp;quot;:100}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;li&gt;&lt;span data-contrast=&quot;none&quot;&gt;&lt;span data-ccp-parastyle=&quot;List Bullet&quot;&gt;Turn successful implementations into reusable components, templates, reference architectures, and documented patterns that accelerate AI adoption across Locus&lt;/span&gt;&lt;span data-ccp-parastyle=&quot;List Bullet&quot;&gt; Robotics.&amp;nbsp;&lt;/span&gt;&lt;/span&gt;&lt;span data-ccp-props=&quot;{&amp;quot;335559739&amp;quot;:100}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;li&gt;&lt;span data-contrast=&quot;none&quot;&gt;&lt;span data-ccp-parastyle=&quot;List Bullet&quot;&gt;Stay current with emerging AI models, agent frameworks, integration standards, and enterprise AI practices, while sharing knowledge and helping teams successfully adopt approved AI capabilities&lt;/span&gt;&lt;/span&gt;&lt;strong&gt;&lt;span data-contrast=&quot;none&quot;&gt;&lt;span data-ccp-parastyle=&quot;List Bullet&quot;&gt;.&lt;/span&gt;&lt;/span&gt;&lt;/strong&gt;&lt;span data-ccp-props=&quot;{&amp;quot;335559739&amp;quot;:100}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;span data-ccp-props=&quot;{&amp;quot;335559685&amp;quot;:288,&amp;quot;335559739&amp;quot;:100,&amp;quot;335559991&amp;quot;:216}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;strong&gt;&lt;span data-contrast=&quot;none&quot;&gt;&lt;span data-ccp-parastyle=&quot;heading 1&quot;&gt;Qualifications&lt;/span&gt;&lt;/span&gt;&lt;span data-ccp-props=&quot;{&amp;quot;134245418&amp;quot;:true,&amp;quot;134245529&amp;quot;:true,&amp;quot;335559738&amp;quot;:240,&amp;quot;335559739&amp;quot;:100}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;span data-contrast=&quot;none&quot;&gt;Bachelor&#39;s degree in computer science, engineering, or related technical discipline.&amp;nbsp;&lt;/span&gt;&lt;span data-ccp-props=&quot;{&amp;quot;201341983&amp;quot;:0,&amp;quot;335559738&amp;quot;:210,&amp;quot;335559739&amp;quot;:210,&amp;quot;335559740&amp;quot;:300}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;li&gt;&lt;span data-contrast=&quot;none&quot;&gt;4+ years of professional software engineering experience building, deploying, and supporting production applications.&lt;/span&gt;&lt;span data-ccp-props=&quot;{&amp;quot;201341983&amp;quot;:0,&amp;quot;335559738&amp;quot;:210,&amp;quot;335559739&amp;quot;:210,&amp;quot;335559740&amp;quot;:300}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;li&gt;&lt;span data-contrast=&quot;none&quot;&gt;Strong proficiency in Python, with a track record of building APIs, integrations and automation that connect applications with enterprise systems and data.&lt;/span&gt;&lt;span data-ccp-props=&quot;{&amp;quot;201341983&amp;quot;:0,&amp;quot;335559738&amp;quot;:210,&amp;quot;335559739&amp;quot;:210,&amp;quot;335559740&amp;quot;:300}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;li&gt;&lt;span data-contrast=&quot;none&quot;&gt;Hands-on expertise with large language models, commercial or open model APIs, and the development of AI agents and agentic workflows.&lt;/span&gt;&lt;span data-ccp-props=&quot;{&amp;quot;201341983&amp;quot;:0,&amp;quot;335559738&amp;quot;:210,&amp;quot;335559739&amp;quot;:210,&amp;quot;335559740&amp;quot;:300}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;li&gt;&lt;span data-contrast=&quot;none&quot;&gt;Proven ability to build and deploy enterprise AI agents or agentic workflows using platforms such as Glean, Claude, or comparable enterprise AI, agent and orchestration platforms&lt;/span&gt;&lt;/li&gt;\n&lt;li&gt;&lt;span data-ccp-props=&quot;{&amp;quot;201341983&amp;quot;:0,&amp;quot;335559738&amp;quot;:210,&amp;quot;335559739&amp;quot;:210,&amp;quot;335559740&amp;quot;:300}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;span data-contrast=&quot;none&quot;&gt;Ability to partner directly with business stakeholders, translate ambiguous needs into practical technical solutions, and iterate quickly based on user feedback.&lt;/span&gt;&lt;span data-ccp-props=&quot;{&amp;quot;201341983&amp;quot;:0,&amp;quot;335559738&amp;quot;:210,&amp;quot;335559739&amp;quot;:210,&amp;quot;335559740&amp;quot;:300}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;li&gt;&lt;span data-contrast=&quot;none&quot;&gt;Working knowledge of retrieval-augmented generation (RAG), including embeddings, semantic or hybrid search, prompt and context engineering, and structured model outputs.&lt;/span&gt;&lt;span data-ccp-props=&quot;{&amp;quot;201341983&amp;quot;:0,&amp;quot;335559738&amp;quot;:210,&amp;quot;335559739&amp;quot;:210,&amp;quot;335559740&amp;quot;:300}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;li&gt;&lt;span data-contrast=&quot;none&quot;&gt;Demonstrated success integrating enterprise platforms such as Microsoft 365, Salesforce, Slack, Jira, Confluence, ERP systems, and modern data platforms.&lt;/span&gt;&lt;span data-ccp-props=&quot;{&amp;quot;201341983&amp;quot;:0,&amp;quot;335559738&amp;quot;:210,&amp;quot;335559739&amp;quot;:210,&amp;quot;335559740&amp;quot;:300}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;li&gt;&lt;span data-contrast=&quot;none&quot;&gt;Strong understanding of enterprise application security, including authentication, authorization, OAuth/OIDC, role-based access controls, and permission-aware data access.&lt;/span&gt;&lt;span data-ccp-props=&quot;{&amp;quot;201341983&amp;quot;:0,&amp;quot;335559738&amp;quot;:210,&amp;quot;335559739&amp;quot;:210,&amp;quot;335559740&amp;quot;:300}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;li&gt;&lt;span data-contrast=&quot;none&quot;&gt;Familiarity with MCP or similar standards for securely connecting AI models and agents with enterprise tools, systems, and data.&lt;/span&gt;&lt;span data-ccp-props=&quot;{&amp;quot;201341983&amp;quot;:0,&amp;quot;335559738&amp;quot;:210,&amp;quot;335559739&amp;quot;:210,&amp;quot;335559740&amp;quot;:300}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;li&gt;&lt;span data-contrast=&quot;none&quot;&gt;Knowledge of vector databases, enterprise search, and knowledge retrieval systems.&lt;/span&gt;&lt;span data-ccp-props=&quot;{&amp;quot;201341983&amp;quot;:0,&amp;quot;335559738&amp;quot;:210,&amp;quot;335559739&amp;quot;:210,&amp;quot;335559740&amp;quot;:300}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;li&gt;&lt;span data-contrast=&quot;none&quot;&gt;Proficiency with modern software engineering practices, including automated testing, version control, CI/CD, application observability, and production support.&lt;/span&gt;&lt;span data-ccp-props=&quot;{&amp;quot;201341983&amp;quot;:0,&amp;quot;335559738&amp;quot;:210,&amp;quot;335559739&amp;quot;:210,&amp;quot;335559740&amp;quot;:300}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;li&gt;&lt;span data-contrast=&quot;none&quot;&gt;Demonstrated ownership and sound judgment, with the ability to work effectively across teams and organizational boundaries.&lt;/span&gt;&lt;span data-ccp-props=&quot;{&amp;quot;201341983&amp;quot;:0,&amp;quot;335559738&amp;quot;:210,&amp;quot;335559739&amp;quot;:210,&amp;quot;335559740&amp;quot;:300}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;li&gt;&lt;span data-contrast=&quot;none&quot;&gt;Excellent written and verbal English communication skills, with the ability to clearly explain technical concepts and tradeoffs to both technical and non-technical audiences.&lt;/span&gt;&lt;span data-ccp-props=&quot;{&amp;quot;201341983&amp;quot;:0,&amp;quot;335559738&amp;quot;:210,&amp;quot;335559739&amp;quot;:210,&amp;quot;335559740&amp;quot;:300}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;span data-ccp-props=&quot;{&amp;quot;201341983&amp;quot;:0,&amp;quot;335559738&amp;quot;:210,&amp;quot;335559739&amp;quot;:210,&amp;quot;335559740&amp;quot;:300}&quot;&gt;&lt;em&gt;The expected base salary range for this role is $150,000 - $200,000 annually, based on external market data, plus bonus and equity.&amp;nbsp; Actual offers will depend on factors such as the candidate’s experience, education, training, key or critical skills, geographic location, and current market and business conditions&lt;/em&gt;&lt;/span&gt;&lt;/p&gt;&lt;div class=&quot;content-conclusion&quot;&gt;&lt;p&gt;&lt;strong&gt;Additional Information&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Locus Robotics is an equal opportunity employer.&lt;/p&gt;\n&lt;p&gt;Application Fraud Detection Notice: To help maintain a fair and secure hiring process, Locus Robotics may use AI-assisted and other automated tools to detect suspected fraud, misrepresentation, or misuse of the application process. Hiring decisions are not made solely by automated means unless otherwise disclosed where required by law.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;It is unlawful in Massachusetts to require or administer a lie detector test as a condition of employment or continued employment. An employer who violates this law shall be subject to criminal penalties and civil liability.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;/div&gt;",
+        "departments": [
+          {
+            "id": 4025387007,
+            "name": "Engineering",
+            "child_ids": [],
+            "parent_id": null
+          }
+        ],
+        "offices": [
+          {
+            "id": 4023376007,
+            "name": "United States",
+            "location": null,
+            "child_ids": [
+              4034350007,
+              4024410007
+            ],
+            "parent_id": null
+          }
+        ],
+        "ai_disclaimer": null,
+        "include_ai_disclaimer": false,
+        "ai_opt_out_request_url": "http://app7.greenhouse.io/ai_opt_out_request/job_post/5268347007/ai_opt_out"
+      },
+      {
+        "absolute_url": "https://job-boards.greenhouse.io/locusrobotics/jobs/4270403007",
+        "data_compliance": [
+          {
+            "type": "gdpr",
+            "requires_consent": false,
+            "requires_processing_consent": false,
+            "requires_retention_consent": false,
+            "retention_period": null,
+            "demographic_data_consent_applies": false
+          }
+        ],
+        "internal_job_id": null,
+        "location": {
+          "name": "United States, UK&I, European Union "
+        },
+        "metadata": [
+          {
+            "id": 5128956007,
+            "name": "Employment Type",
+            "value": null,
+            "value_type": "single_select"
+          },
+          {
+            "id": 6778318007,
+            "name": "Job Type",
+            "value": null,
+            "value_type": "single_select"
+          },
+          {
+            "id": 6953070007,
+            "name": "Region",
+            "value": null,
+            "value_type": "multi_select"
+          },
+          {
+            "id": 7207218007,
+            "name": "Job Summary (Tile)",
+            "value": null,
+            "value_type": "short_text"
+          }
+        ],
+        "id": 4270403007,
+        "updated_at": "2026-07-31T16:09:55-04:00",
+        "requisition_id": null,
+        "title": "General Resume Submittal",
+        "company_name": "Locus Robotics",
+        "first_published": "2024-02-27T14:38:44-05:00",
+        "language": "en",
+        "application_deadline": null,
+        "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;At Locus Robotics, we build AI-powered systems and intelligent robots that keep global supply chains running. Our platform combines advanced AI, real-time decision-making, and autonomous robotics to help leading companies improve efficiency, scale operations, and adapt to constant change.&lt;/p&gt;\n&lt;p&gt;Locus Robotics is a place to do meaningful work with real-world impact, where your ideas move quickly from concept to deployment. We invest in our people, encourage continuous learning, and give you the opportunity to grow your career while building technology that is used every day at global scale.&lt;/p&gt;&lt;/div&gt;&lt;section id=&quot;st-companyDescription&quot; class=&quot;job-section&quot;&gt;&lt;/section&gt;\n&lt;section id=&quot;st-jobDescription&quot; class=&quot;job-section&quot;&gt;\n&lt;div class=&quot;wysiwyg&quot;&gt;\n&lt;p&gt;Even if &amp;nbsp;you don’t see a perfect fit for you in our current job openings, we would still like to meet you!&lt;/p&gt;\n&lt;p&gt;Please use this form to upload your resume and tell us more about yourself in a note or cover letter so we can keep you in mind for future opportunities.&lt;/p&gt;\n&lt;/div&gt;\n&lt;/section&gt;\n&lt;section id=&quot;st-qualifications&quot; class=&quot;job-section&quot;&gt;\n&lt;div class=&quot;wysiwyg&quot;&gt;\n&lt;ul&gt;\n&lt;li&gt;Must love logistics, robots, and startups.&lt;/li&gt;\n&lt;li&gt;Commitment to delivering top quality product in your chosen discipline.&lt;/li&gt;\n&lt;li&gt;Be a curious, engaged and enthusiastic continuous learner.&lt;/li&gt;\n&lt;li&gt;A well established sense of humor is appreciated!&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/div&gt;\n&lt;/section&gt;\n&lt;section id=&quot;st-additionalInformation&quot; class=&quot;job-section&quot;&gt;\n&lt;div&gt;\n&lt;h2 class=&quot;title&quot;&gt;Additional Information&lt;/h2&gt;\n&lt;/div&gt;\n&lt;div class=&quot;wysiwyg&quot;&gt;\n&lt;p&gt;&lt;em&gt;Locus Robotics is an Equal Opportunity Employer&lt;/em&gt;&lt;/p&gt;\n&lt;/div&gt;\n&lt;/section&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;div class=&quot;content-conclusion&quot;&gt;&lt;p&gt;&lt;strong&gt;Additional Information&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Locus Robotics is an equal opportunity employer.&lt;/p&gt;\n&lt;p&gt;Application Fraud Detection Notice: To help maintain a fair and secure hiring process, Locus Robotics may use AI-assisted and other automated tools to detect suspected fraud, misrepresentation, or misuse of the application process. Hiring decisions are not made solely by automated means unless otherwise disclosed where required by law.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;It is unlawful in Massachusetts to require or administer a lie detector test as a condition of employment or continued employment. An employer who violates this law shall be subject to criminal penalties and civil liability.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;/div&gt;",
+        "departments": [],
+        "offices": [],
+        "ai_disclaimer": null,
+        "include_ai_disclaimer": false,
+        "ai_opt_out_request_url": null
+      },
+      {
+        "absolute_url": "https://job-boards.greenhouse.io/locusrobotics/jobs/5217350007",
+        "data_compliance": [
+          {
+            "type": "gdpr",
+            "requires_consent": false,
+            "requires_processing_consent": false,
+            "requires_retention_consent": false,
+            "retention_period": null,
+            "demographic_data_consent_applies": false
+          }
+        ],
+        "internal_job_id": 4671101007,
+        "location": {
+          "name": "North Vancouver, BC"
+        },
+        "metadata": [
+          {
+            "id": 5128956007,
+            "name": "Employment Type",
+            "value": "Full-time",
+            "value_type": "single_select"
+          },
+          {
+            "id": 6778318007,
+            "name": "Job Type",
+            "value": "On-Site",
+            "value_type": "single_select"
+          },
+          {
+            "id": 6953070007,
+            "name": "Region",
+            "value": [
+              "Canada"
+            ],
+            "value_type": "multi_select"
+          },
+          {
+            "id": 7207218007,
+            "name": "Job Summary (Tile)",
+            "value": "Shape the intelligence behind the next generation of warehouse robots. As a Lead Robotics Software Engineer, you'll combine hands-on engineering with technical leadership to deliver advanced robotic grasping solutions that are transforming how the world's largest brands automate fulfillment.",
+            "value_type": "short_text"
+          }
+        ],
+        "id": 5217350007,
+        "updated_at": "2026-10-01T15:48:41-04:00",
+        "requisition_id": "R&D-APG-0034",
+        "title": "Lead, Robotics Software Engineer",
+        "company_name": "Locus Robotics",
+        "first_published": "2026-08-24T15:42:33-04:00",
+        "language": "en",
+        "application_deadline": null,
+        "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;At Locus Robotics, we build AI-powered systems and intelligent robots that keep global supply chains running. Our platform combines advanced AI, real-time decision-making, and autonomous robotics to help leading companies improve efficiency, scale operations, and adapt to constant change.&lt;/p&gt;\n&lt;p&gt;Locus Robotics is a place to do meaningful work with real-world impact, where your ideas move quickly from concept to deployment. We invest in our people, encourage continuous learning, and give you the opportunity to grow your career while building technology that is used every day at global scale.&lt;/p&gt;&lt;/div&gt;&lt;div&gt;\n&lt;p&gt;As a &lt;strong&gt;Lead, Robotics Software Engineer&lt;/strong&gt;, you&#39;ll have the opportunity to lead the development and deployment of&amp;nbsp;&lt;strong&gt;NeuraGrasp™&lt;/strong&gt;, our advanced robotic grasping technology that is shaping the future of warehouse automation.&lt;/p&gt;\n&lt;p&gt;You will combine hands-on software engineering with technical leadership, working alongside world-class robotics, AI, perception, and hardware teams to transform cutting-edge innovation into production-ready robotic systems operating at scale.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;This role is based onsite at our North Vancouver, BC office and requires in-office presence five days per week (Monday–Friday).&lt;/strong&gt;&lt;/p&gt;\n&lt;/div&gt;\n&lt;div&gt;\n&lt;h3&gt;Responsibilities&lt;/h3&gt;\n&lt;ul&gt;\n&lt;li&gt;Define and drive the software roadmap required to successfully productize &lt;strong&gt;NeuraGrasp™&lt;/strong&gt; technology.&lt;/li&gt;\n&lt;li&gt;Translate product objectives into clear technical plans, milestones, and execution strategies.&lt;/li&gt;\n&lt;li&gt;Identify technical integration risks early and coordinate solutions across robotics, perception, hardware, and product teams.&lt;/li&gt;\n&lt;li&gt;Establish software architecture, engineering standards, and best practices to support scalable product development.&lt;/li&gt;\n&lt;li&gt;\n&lt;div&gt;Lead, coach, and develop a team of employees, providing direction, performance management, career development, and mentorship to drive individual and team success.&lt;/div&gt;\n&lt;/li&gt;\n&lt;li&gt;Provide technical leadership throughout deployment, testing, validation, performance monitoring, and field activities.&lt;/li&gt;\n&lt;li&gt;Lead design reviews, mentor engineers, and foster technical excellence through collaboration, code reviews, and continuous improvement initiatives.&lt;/li&gt;\n&lt;li&gt;Lead the integration of NeuraGrasp technology into robotic products, prototypes, and testing environments, ensuring reliable interaction between software, hardware, and perception systems.&lt;/li&gt;\n&lt;li&gt;Define, track, and develop tooling to measure key performance indicators (KPIs), system performance, reliability, and failure modes across robotic systems.&lt;/li&gt;\n&lt;li&gt;Support field deployments and drive continuous product and hardware improvements through data-driven analysis.&lt;/li&gt;\n&lt;li&gt;Improve operational data collection, processing, quality, monitoring, and supporting infrastructure for ongoing product development and optimization.&lt;/li&gt;\n&lt;li&gt;Develop robotic applications, software tools, internal platforms, automation frameworks, and testing systems that accelerate experimentation, debugging, validation, and operational analysis.&lt;/li&gt;\n&lt;li&gt;Design, develop, test, and maintain production-quality software using Python and/or C++.&lt;/li&gt;\n&lt;li&gt;Work closely with robotic hardware to diagnose, troubleshoot, and resolve integration challenges.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/div&gt;\n&lt;div&gt;\n&lt;h3&gt;Qualifications&lt;/h3&gt;\n&lt;ul&gt;\n&lt;li&gt;5+ years of experience in software engineering, robotics, automation, or a related technical field.&lt;/li&gt;\n&lt;li&gt;Strong software development experience in Python and/or C++, including robotics, automation platforms, distributed systems, or real-time applications.&lt;/li&gt;\n&lt;li&gt;\n&lt;div&gt;Leadership experience overseeing teams and driving employee performance, growth, and career development.&lt;/div&gt;\n&lt;/li&gt;\n&lt;li&gt;Experience working with ROS/ROS2 and robotic software systems.&lt;/li&gt;\n&lt;li&gt;Proven experience leading cross-functional technical initiatives and translating ambiguous requirements into actionable technical plans and measurable outcomes.&lt;/li&gt;\n&lt;li&gt;Strong communication, collaboration, and stakeholder management skills, with the ability to influence without direct authority and engage diverse audiences effectively.&lt;/li&gt;\n&lt;li&gt;Experience with robotic manipulation, grasping technologies, industrial automation, and/or robotic deployments in production or customer-facing environments.&lt;/li&gt;\n&lt;li&gt;Experience developing experimentation frameworks, operational metrics, performance evaluation systems, and data-driven decision-making processes.&lt;/li&gt;\n&lt;li&gt;Familiarity with cloud platforms, databases, data pipelines, and analytics infrastructure.&lt;/li&gt;\n&lt;li&gt;Experience working in fast-paced startups or growth-stage technology companies.&lt;/li&gt;\n&lt;li&gt;Excellent English communication skills, both written and verbal, with the ability to engage diverse audiences effectively&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/div&gt;\n&lt;p&gt;&lt;em&gt;The expected base salary range for this role is CAD $130K – $190K annually, based on external market data, plus bonus and equity. Actual offers will depend on factors such as the candidate’s experience, education, training, key or critical skills, geographic location, and current market and business conditions.&lt;/em&gt;&lt;/p&gt;&lt;div class=&quot;content-conclusion&quot;&gt;&lt;p&gt;&lt;strong&gt;Additional Information&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Locus Robotics is an equal opportunity employer.&lt;/p&gt;\n&lt;p&gt;Application Fraud Detection Notice: To help maintain a fair and secure hiring process, Locus Robotics may use AI-assisted and other automated tools to detect suspected fraud, misrepresentation, or misuse of the application process. Hiring decisions are not made solely by automated means unless otherwise disclosed where required by law.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;It is unlawful in Massachusetts to require or administer a lie detector test as a condition of employment or continued employment. An employer who violates this law shall be subject to criminal penalties and civil liability.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;/div&gt;",
+        "departments": [
+          {
+            "id": 4025387007,
+            "name": "Engineering",
+            "child_ids": [],
+            "parent_id": null
+          }
+        ],
+        "offices": [
+          {
+            "id": 4025562007,
+            "name": "Canada",
+            "location": null,
+            "child_ids": [],
+            "parent_id": null
+          }
+        ],
+        "ai_disclaimer": null,
+        "include_ai_disclaimer": false,
+        "ai_opt_out_request_url": "http://app7.greenhouse.io/ai_opt_out_request/job_post/5217350007/ai_opt_out"
+      },
+      {
+        "absolute_url": "https://job-boards.greenhouse.io/locusrobotics/jobs/5275169007",
+        "data_compliance": [
+          {
+            "type": "gdpr",
+            "requires_consent": false,
+            "requires_processing_consent": false,
+            "requires_retention_consent": false,
+            "retention_period": null,
+            "demographic_data_consent_applies": false
+          }
+        ],
+        "internal_job_id": 4698381007,
+        "location": {
+          "name": "Wilmington, MA"
+        },
+        "metadata": [
+          {
+            "id": 5128956007,
+            "name": "Employment Type",
+            "value": "Full-time",
+            "value_type": "single_select"
+          },
+          {
+            "id": 6778318007,
+            "name": "Job Type",
+            "value": "Hybrid",
+            "value_type": "single_select"
+          },
+          {
+            "id": 6953070007,
+            "name": "Region",
+            "value": [
+              "United States"
+            ],
+            "value_type": "multi_select"
+          },
+          {
+            "id": 7207218007,
+            "name": "Job Summary (Tile)",
+            "value": "Step into a high-impact leadership role at the forefront of robotics. Lead the team delivering exceptional technical support to global Locus Robotics customers and help scale a world-class support organization.",
+            "value_type": "short_text"
+          }
+        ],
+        "id": 5275169007,
+        "updated_at": "2026-11-11T16:19:02-05:00",
+        "requisition_id": "CS-SUP-0076",
+        "title": "Senior Customer Support Manager, Robotics ",
+        "company_name": "Locus Robotics",
+        "first_published": "2026-11-05T14:57:34-05:00",
+        "language": "en",
+        "application_deadline": null,
+        "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;At Locus Robotics, we build AI-powered systems and intelligent robots that keep global supply chains running. Our platform combines advanced AI, real-time decision-making, and autonomous robotics to help leading companies improve efficiency, scale operations, and adapt to constant change.&lt;/p&gt;\n&lt;p&gt;Locus Robotics is a place to do meaningful work with real-world impact, where your ideas move quickly from concept to deployment. We invest in our people, encourage continuous learning, and give you the opportunity to grow your career while building technology that is used every day at global scale.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;Step into a high-impact leadership role at the forefront of robotics. Lead the team delivering exceptional technical support to global Locus Robotics customers and help scale a world-class support organization. As Senior Customer Support Manager, Robotics, you’ll provide strategic and operational leadership for our Robotics Support Specialists (RSS) team, setting the direction, priorities, and standards for how we support our customers. You’ll build and develop a high-performing team, lead complex customer escalations and incident management, drive service quality and operational performance, and strengthen the processes and capabilities needed to scale. Working closely with customers and cross-functional leaders, you’ll play a key role in shaping the customer support strategy and experience as Locus continues to grow.&lt;/p&gt;\n&lt;p&gt;Location&lt;strong&gt;:&lt;/strong&gt; This is a hybrid role based at our Corporate Headquarters in Wilmington, MA, with three days onsite per week. Candidates must be local to the area. Relocation assistance is not available.&lt;/p&gt;\n&lt;p&gt;Work Authorization&lt;strong&gt;: &lt;/strong&gt;Open to candidates who are eligible to work in the United States. Locus does not sponsor new initial H-1B lottery filings.&lt;/p&gt;\n&lt;p&gt;Standard schedule: Monday through Friday, 8:00 a.m. to 5:00 p.m. ET, with flexibility to support critical incidents outside of regular business hours as needed.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Responsibilities&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Lead, coach, and develop the RSS Team, establishing clear expectations, accountability, and development plans.&lt;/li&gt;\n&lt;li&gt;Own daily support operations and SLA performance, aligning team priorities and resources with customer needs.&lt;/li&gt;\n&lt;li&gt;Lead critical incident response and escalation management, driving cross-functional coordination, communication, timely resolution, and follow-through.&lt;/li&gt;\n&lt;li&gt;Set priorities for operational excellence, automation, and continuous improvement to strengthen service quality and scale support delivery.&lt;/li&gt;\n&lt;li&gt;Lead and contribute to cross-functional projects and key initiatives, driving execution against agreed priorities, timelines, and outcomes&lt;/li&gt;\n&lt;li&gt;Partner with Engineering, Customer Success Management, Field Services and other internal stakeholders to address recurring issues and improve the customer support experience.&lt;/li&gt;\n&lt;li&gt;Use support metrics to guide operational decisions, workforce planning, and capacity requirements&lt;/li&gt;\n&lt;li&gt;Establish case ownership and follow-up standards, lead Salesforce dashboard reviews.&amp;nbsp;&lt;br&gt;Maintain and develop troubleshooting and customer communication playbooks.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Qualifications&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;5+ years of experience leading technical support teams for integrated hardware and software solutions.&lt;/li&gt;\n&lt;li&gt;Proven experience leading high-priority customer escalations and major incident (P1) response, including cross-functional coordination, communication, and recovery.&lt;/li&gt;\n&lt;li&gt;Exceptional communication and leadership skills, with the ability to navigate complex technical challenges and drive positive customer outcomes.&lt;/li&gt;\n&lt;li&gt;Proven ability to develop team leads and technical specialists, set clear performance expectations, and drive performance improvement.&lt;/li&gt;\n&lt;li&gt;Flexibility to support a 24/7 operational environment as critical incidents and team handoffs require.&lt;/li&gt;\n&lt;li&gt;Excellent written and verbal English communication skills, with the ability to clearly explain technical concepts, issues, and tradeoffs to both technical and non-technical audiences.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;The expected base salary range for this role is USD $100,000 - $200,000 annually, based on external market data, plus bonus and equity.&amp;nbsp; Actual offers will depend on factors such as the candidate’s experience, education, training, key or critical skills, geographic location, and current market and business conditions&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;div class=&quot;content-conclusion&quot;&gt;&lt;p&gt;&lt;strong&gt;Additional Information&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Locus Robotics is an equal opportunity employer.&lt;/p&gt;\n&lt;p&gt;Application Fraud Detection Notice: To help maintain a fair and secure hiring process, Locus Robotics may use AI-assisted and other automated tools to detect suspected fraud, misrepresentation, or misuse of the application process. Hiring decisions are not made solely by automated means unless otherwise disclosed where required by law.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;It is unlawful in Massachusetts to require or administer a lie detector test as a condition of employment or continued employment. An employer who violates this law shall be subject to criminal penalties and civil liability.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;/div&gt;",
+        "departments": [
+          {
+            "id": 4025393007,
+            "name": "Customer Success",
+            "child_ids": [],
+            "parent_id": null
+          }
+        ],
+        "offices": [
+          {
+            "id": 4024410007,
+            "name": "Wilmington, MA ",
+            "location": "Wilmington, Massachusetts, United States",
+            "child_ids": [],
+            "parent_id": 4023376007
+          }
+        ],
+        "ai_disclaimer": null,
+        "include_ai_disclaimer": false,
+        "ai_opt_out_request_url": "http://app7.greenhouse.io/ai_opt_out_request/job_post/5275169007/ai_opt_out"
+      },
+      {
+        "absolute_url": "https://job-boards.greenhouse.io/locusrobotics/jobs/5285813007",
+        "data_compliance": [
+          {
+            "type": "gdpr",
+            "requires_consent": false,
+            "requires_processing_consent": false,
+            "requires_retention_consent": false,
+            "retention_period": null,
+            "demographic_data_consent_applies": false
+          }
+        ],
+        "internal_job_id": 4703489007,
+        "location": {
+          "name": "Wilmington, MA"
+        },
+        "metadata": [
+          {
+            "id": 5128956007,
+            "name": "Employment Type",
+            "value": "Full-time",
+            "value_type": "single_select"
+          },
+          {
+            "id": 6778318007,
+            "name": "Job Type",
+            "value": "On-Site",
+            "value_type": "single_select"
+          },
+          {
+            "id": 6953070007,
+            "name": "Region",
+            "value": [
+              "United States"
+            ],
+            "value_type": "multi_select"
+          },
+          {
+            "id": 7207218007,
+            "name": "Job Summary (Tile)",
+            "value": "Are you a hands-on problem solver with a passion for cutting-edge technology? We’re seeking a Senior Manufacturing Test Engineer to develop, implement, and optimize system and sub-system tests for our autonomous mobile robot platforms.",
+            "value_type": "short_text"
+          }
+        ],
+        "id": 5285813007,
+        "updated_at": "2026-11-24T09:45:57-05:00",
+        "requisition_id": "OPS-ALL-0071",
+        "title": "Senior Manufacturing Test Engineer - Robotics",
+        "company_name": "Locus Robotics",
+        "first_published": "2026-11-20T10:21:50-05:00",
+        "language": "en",
+        "application_deadline": null,
+        "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;At Locus Robotics, we build AI-powered systems and intelligent robots that keep global supply chains running. Our platform combines advanced AI, real-time decision-making, and autonomous robotics to help leading companies improve efficiency, scale operations, and adapt to constant change.&lt;/p&gt;\n&lt;p&gt;Locus Robotics is a place to do meaningful work with real-world impact, where your ideas move quickly from concept to deployment. We invest in our people, encourage continuous learning, and give you the opportunity to grow your career while building technology that is used every day at global scale.&lt;/p&gt;&lt;/div&gt;&lt;div&gt;\n&lt;p&gt;Want to help shape how next-generation robots are built, tested, and scaled? As a Senior Manufacturing Test Engineer - Robotics, you’ll be at the heart of our manufacturing operation, developing the test systems and strategies that ensure our robots perform reliably in the real world.&lt;/p&gt;\n&lt;p&gt;This is an opportunity to combine electrical engineering, programming, automation, and hands-on problem-solving to make a visible impact. You’ll tackle complex technical challenges, create smarter and more efficient testing solutions, and partner across engineering and operations to continuously improve product quality and production performance. If you enjoy turning tough engineering problems into scalable solutions and seeing your work come to life in real robotic systems, this role puts you right in the middle of the action.&lt;/p&gt;\n&lt;div&gt;\n&lt;p&gt;Want to help shape how next-generation robots are built, tested, and scaled? As a Senior Manufacturing Test Engineer - Robotics, you’ll be at the heart of our manufacturing operation, developing the test systems and strategies that ensure our robots perform reliably in the real world.&lt;/p&gt;\n&lt;p&gt;This is an opportunity to combine electrical engineering, programming, automation, and hands-on problem-solving to make a visible impact. You’ll tackle complex technical challenges, create smarter and more efficient testing solutions, and partner across engineering and operations to continuously improve product quality and production performance. If you enjoy turning tough engineering problems into scalable solutions and seeing your work come to life in real robotic systems, this role puts you right in the middle of the action.&lt;/p&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;p&gt;&lt;strong&gt;Responsibilities&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;div&gt;Own the development and execution of test strategies, plans, and methodologies that ensure the performance, reliability, and quality of robotic subsystems and complete robotic systems.&lt;/div&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;div&gt;Design, develop, and deploy robust test modules, fixtures, and tooling to support the manufacturing, validation, and production of robotic platforms.&lt;/div&gt;\n&lt;/li&gt;\n&lt;li&gt;Collaborate with engineering, manufacturing, and quality teams to establish test requirements and coverage throughout the product lifecycle.&lt;/li&gt;\n&lt;li&gt;Analyze test data and metrics to improve manufacturing speed, yield, and identify opportunities for process improvements.&lt;/li&gt;\n&lt;li&gt;Troubleshoot and perform root cause analysis for production and field failures.&lt;/li&gt;\n&lt;li&gt;Support production through escalations and continuous monitoring of test systems.&lt;/li&gt;\n&lt;li&gt;Document test procedures, specifications, and results to ensure consistency and traceability.&lt;/li&gt;\n&lt;li&gt;Participate in new product introductions and develop test solutions to enable new technologies.&lt;/li&gt;\n&lt;li&gt;Work with contract manufacturing partners to ensure seamless deployment of test solutions.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Qualifications&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Bachelor’s degree in Electrical Engineering, Computer Science, or related technical field.&lt;/li&gt;\n&lt;li&gt;5+ years of experience in test engineering for complex electromechanical systems.&lt;/li&gt;\n&lt;li&gt;Experience designing and testing multiple subsystems (software, electrical systems, mechanical systems, control systems).&lt;/li&gt;\n&lt;li&gt;Proficiency with test/debug methodologies and manufacturing test setup &amp;amp; operations.&lt;/li&gt;\n&lt;li&gt;Experience with programming languages such as Python.&lt;/li&gt;\n&lt;li&gt;Familiarity with Linux/Unix environments.&lt;/li&gt;\n&lt;li&gt;Knowledge of data storage architecture.&lt;/li&gt;\n&lt;li&gt;Experience in volume manufacturing environments.&lt;/li&gt;\n&lt;li&gt;Experience with product lifecycle management (PLM), including product development, change management, configuration control, and sustaining activities.&lt;/li&gt;\n&lt;li&gt;Excellent written and verbal English communication skills, with the ability to effectively engage with internal and external stakeholders at all levels of the organization.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;The expected base salary range for this role is USD $125,000 - $160,000&amp;nbsp; based on external market data, plus bonus and equity. Actual offers will depend on factors such as the candidate&#39;s experience, education, training, key or critical skills, geographic location, and current market and business conditions.&amp;nbsp;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;div class=&quot;content-conclusion&quot;&gt;&lt;p&gt;&lt;strong&gt;Additional Information&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Locus Robotics is an equal opportunity employer.&lt;/p&gt;\n&lt;p&gt;Application Fraud Detection Notice: To help maintain a fair and secure hiring process, Locus Robotics may use AI-assisted and other automated tools to detect suspected fraud, misrepresentation, or misuse of the application process. Hiring decisions are not made solely by automated means unless otherwise disclosed where required by law.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;It is unlawful in Massachusetts to require or administer a lie detector test as a condition of employment or continued employment. An employer who violates this law shall be subject to criminal penalties and civil liability.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;/div&gt;",
+        "departments": [
+          {
+            "id": 4025388007,
+            "name": "Operations",
+            "child_ids": [],
+            "parent_id": null
+          }
+        ],
+        "offices": [
+          {
+            "id": 4024410007,
+            "name": "Wilmington, MA ",
+            "location": "Wilmington, Massachusetts, United States",
+            "child_ids": [],
+            "parent_id": 4023376007
+          }
+        ],
+        "ai_disclaimer": null,
+        "include_ai_disclaimer": false,
+        "ai_opt_out_request_url": "http://app7.greenhouse.io/ai_opt_out_request/job_post/5285813007/ai_opt_out"
+      },
+      {
+        "absolute_url": "https://job-boards.greenhouse.io/locusrobotics/jobs/5268902007",
+        "data_compliance": [
+          {
+            "type": "gdpr",
+            "requires_consent": false,
+            "requires_processing_consent": false,
+            "requires_retention_consent": false,
+            "retention_period": null,
+            "demographic_data_consent_applies": false
+          }
+        ],
+        "internal_job_id": 4695364007,
+        "location": {
+          "name": "Wilmington, MA"
+        },
+        "metadata": [
+          {
+            "id": 5128956007,
+            "name": "Employment Type",
+            "value": "Full-time",
+            "value_type": "single_select"
+          },
+          {
+            "id": 6778318007,
+            "name": "Job Type",
+            "value": "Hybrid",
+            "value_type": "single_select"
+          },
+          {
+            "id": 6953070007,
+            "name": "Region",
+            "value": [
+              "United States"
+            ],
+            "value_type": "multi_select"
+          },
+          {
+            "id": 7207218007,
+            "name": "Job Summary (Tile)",
+            "value": "The Social & Multimedia Content Manager will own, manage, and continually improve Locus Robotics’ global social media presence, turning social into a strategic channel for brand awareness, thought leadership, customer engagement, and business growth.",
+            "value_type": "short_text"
+          }
+        ],
+        "id": 5268902007,
+        "updated_at": "2026-11-02T11:56:08-05:00",
+        "requisition_id": "MKTG-NA-31",
+        "title": "Social and Multimedia Content Manager",
+        "company_name": "Locus Robotics",
+        "first_published": "2026-11-02T08:40:17-05:00",
+        "language": "en",
+        "application_deadline": null,
+        "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;At Locus Robotics, we build AI-powered systems and intelligent robots that keep global supply chains running. Our platform combines advanced AI, real-time decision-making, and autonomous robotics to help leading companies improve efficiency, scale operations, and adapt to constant change.&lt;/p&gt;\n&lt;p&gt;Locus Robotics is a place to do meaningful work with real-world impact, where your ideas move quickly from concept to deployment. We invest in our people, encourage continuous learning, and give you the opportunity to grow your career while building technology that is used every day at global scale.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;span data-contrast=&quot;auto&quot;&gt;The Social &amp;amp; Multimedia Content Manager will own, manage, and continually improve Locus Robotics’ global social media presence, turning social into a strategic channel for brand awareness, thought leadership, customer engagement, and business growth.&lt;/span&gt; &lt;span data-contrast=&quot;auto&quot;&gt;We’re looking for someone who is deeply immersed in social and understands what makes people stop, watch, engage, and share. This person thinks beyond traditional B2B or B2C conventions and focuses on person-to-person connection, translating complex technology, customer stories, and industry conversations into content that resonates with the audiences we want to reach.&lt;/span&gt;&lt;span data-ccp-props=&quot;{&amp;quot;201341983&amp;quot;:0,&amp;quot;335559738&amp;quot;:210,&amp;quot;335559739&amp;quot;:210,&amp;quot;335559740&amp;quot;:240}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span data-contrast=&quot;auto&quot;&gt;This is a highly autonomous role for a proactive communicator and natural owner. The right person brings ideas forward, keeps stakeholders aligned, and drives the social program forward.&lt;/span&gt;&lt;span data-ccp-props=&quot;{&amp;quot;201341983&amp;quot;:0,&amp;quot;335559738&amp;quot;:210,&amp;quot;335559739&amp;quot;:210,&amp;quot;335559740&amp;quot;:240}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li data-pm-slice=&quot;1 1 []&quot;&gt;This is a hybrid role based at our Corporate Headquarters in Wilmington, MA, with three days onsite per week. Candidates must be local to the area. Relocation assistance is not available.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;&lt;span data-contrast=&quot;none&quot;&gt;&lt;span data-ccp-parastyle=&quot;heading 2&quot;&gt;Responsibilities&lt;/span&gt;&lt;/span&gt;&lt;/strong&gt;&lt;span data-ccp-props=&quot;{&amp;quot;134245418&amp;quot;:true,&amp;quot;134245529&amp;quot;:true,&amp;quot;201341983&amp;quot;:0,&amp;quot;335559738&amp;quot;:261,&amp;quot;335559739&amp;quot;:261,&amp;quot;335559740&amp;quot;:240}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;&lt;span data-contrast=&quot;none&quot;&gt;&lt;span data-ccp-parastyle=&quot;heading 3&quot;&gt;Social Strategy &amp;amp; Channel Management&lt;/span&gt;&lt;/span&gt;&lt;/strong&gt;&lt;span data-ccp-props=&quot;{&amp;quot;134245418&amp;quot;:true,&amp;quot;134245529&amp;quot;:true,&amp;quot;201341983&amp;quot;:0,&amp;quot;335559738&amp;quot;:246,&amp;quot;335559739&amp;quot;:246,&amp;quot;335559740&amp;quot;:240}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot; data-listid=&quot;2&quot; data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;335559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;469769226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;quot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;quot;:&amp;quot;hybridMultilevel&amp;quot;}&quot; data-aria-posinset=&quot;1&quot; data-aria-level=&quot;1&quot;&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Own, manage, optimize, and continuously improve our global presence across LinkedIn, YouTube, Instagram, and other priority social channels.&lt;/span&gt;&lt;span data-ccp-props=&quot;{&amp;quot;201341983&amp;quot;:0,&amp;quot;335559739&amp;quot;:0,&amp;quot;335559740&amp;quot;:240}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;ul&gt;\n&lt;li data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot; data-listid=&quot;2&quot; data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;335559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;469769226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;quot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;quot;:&amp;quot;hybridMultilevel&amp;quot;}&quot; data-aria-posinset=&quot;2&quot; data-aria-level=&quot;1&quot;&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Develop and manage forward-looking social calendars aligned with business priorities, campaigns, customer stories, events, product initiatives, thought leadership, and content programs.&lt;/span&gt;&lt;span data-ccp-props=&quot;{&amp;quot;201341983&amp;quot;:0,&amp;quot;335559739&amp;quot;:0,&amp;quot;335559740&amp;quot;:240}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;ul&gt;\n&lt;li data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot; data-listid=&quot;2&quot; data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;335559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;469769226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;quot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;quot;:&amp;quot;hybridMultilevel&amp;quot;}&quot; data-aria-posinset=&quot;3&quot; data-aria-level=&quot;1&quot;&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Define channel strategies, content mix, creative approaches, publishing cadence, and audience engagement based on business objectives and performance.&lt;/span&gt;&lt;span data-ccp-props=&quot;{&amp;quot;201341983&amp;quot;:0,&amp;quot;335559739&amp;quot;:0,&amp;quot;335559740&amp;quot;:240}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;ul&gt;\n&lt;li data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot; data-listid=&quot;2&quot; data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;335559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;469769226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;quot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;quot;:&amp;quot;hybridMultilevel&amp;quot;}&quot; data-aria-posinset=&quot;4&quot; data-aria-level=&quot;1&quot;&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Define, launch, and manage our Instagram strategy, establishing the channel as a compelling platform for visual storytelling around robotics, innovation, customers, events, and company culture.&lt;/span&gt;&lt;span data-ccp-props=&quot;{&amp;quot;201341983&amp;quot;:0,&amp;quot;335559739&amp;quot;:0,&amp;quot;335559740&amp;quot;:240}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;ul&gt;\n&lt;li data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot; data-listid=&quot;2&quot; data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;335559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;469769226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;quot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;quot;:&amp;quot;hybridMultilevel&amp;quot;}&quot; data-aria-posinset=&quot;5&quot; data-aria-level=&quot;1&quot;&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Identify opportunities proactively based on industry conversations, emerging trends, company activity, and what is resonating with our audiences.&lt;/span&gt;&lt;span data-ccp-props=&quot;{&amp;quot;201341983&amp;quot;:0,&amp;quot;335559739&amp;quot;:0,&amp;quot;335559740&amp;quot;:240}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;&lt;span data-contrast=&quot;none&quot;&gt;&lt;span data-ccp-parastyle=&quot;heading 3&quot;&gt;Content &amp;amp; Multimedia Storytelling&lt;/span&gt;&lt;/span&gt;&lt;/strong&gt;&lt;span data-ccp-props=&quot;{&amp;quot;134245418&amp;quot;:true,&amp;quot;134245529&amp;quot;:true,&amp;quot;201341983&amp;quot;:0,&amp;quot;335559738&amp;quot;:246,&amp;quot;335559739&amp;quot;:246,&amp;quot;335559740&amp;quot;:240}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot; data-listid=&quot;5&quot; data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;335559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;469769226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;quot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;quot;:&amp;quot;hybridMultilevel&amp;quot;}&quot; data-aria-posinset=&quot;1&quot; data-aria-level=&quot;1&quot;&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Create platform-native content that earns attention.&lt;/span&gt;&lt;span data-ccp-props=&quot;{&amp;quot;201341983&amp;quot;:0,&amp;quot;335559739&amp;quot;:0,&amp;quot;335559740&amp;quot;:240}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;ul&gt;\n&lt;li data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot; data-listid=&quot;5&quot; data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;335559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;469769226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;quot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;quot;:&amp;quot;hybridMultilevel&amp;quot;}&quot; data-aria-posinset=&quot;2&quot; data-aria-level=&quot;1&quot;&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Develop short-form video, photography, graphics, carousels, and other multimedia content for social channels and website.&lt;/span&gt;&lt;span data-ccp-props=&quot;{&amp;quot;201341983&amp;quot;:0,&amp;quot;335559739&amp;quot;:0,&amp;quot;335559740&amp;quot;:240}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;ul&gt;\n&lt;li data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot; data-listid=&quot;5&quot; data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;335559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;469769226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;quot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;quot;:&amp;quot;hybridMultilevel&amp;quot;}&quot; data-aria-posinset=&quot;3&quot; data-aria-level=&quot;1&quot;&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Capture and produce content at events and around customer, product, employee, and company moments.&lt;/span&gt;&lt;span data-ccp-props=&quot;{&amp;quot;201341983&amp;quot;:0,&amp;quot;335559739&amp;quot;:0,&amp;quot;335559740&amp;quot;:240}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;ul&gt;\n&lt;li data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot; data-listid=&quot;5&quot; data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;335559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;469769226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;quot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;quot;:&amp;quot;hybridMultilevel&amp;quot;}&quot; data-aria-posinset=&quot;4&quot; data-aria-level=&quot;1&quot;&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Reoptimize reports, customer stories, webinars, PR coverage, thought leadership, and other long-form content into engaging social-first formats.&lt;/span&gt;&lt;span data-ccp-props=&quot;{&amp;quot;201341983&amp;quot;:0,&amp;quot;335559739&amp;quot;:0,&amp;quot;335559740&amp;quot;:240}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;ul&gt;\n&lt;li data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot; data-listid=&quot;5&quot; data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;335559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;469769226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;quot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;quot;:&amp;quot;hybridMultilevel&amp;quot;}&quot; data-aria-posinset=&quot;5&quot; data-aria-level=&quot;1&quot;&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Maintain a consistent brand voice and visual identity while adapting content to the expectations of each platform.&lt;/span&gt;&lt;span data-ccp-props=&quot;{&amp;quot;201341983&amp;quot;:0,&amp;quot;335559739&amp;quot;:0,&amp;quot;335559740&amp;quot;:240}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;&lt;span data-contrast=&quot;none&quot;&gt;&lt;span data-ccp-parastyle=&quot;heading 3&quot;&gt;Global Collaboration &amp;amp; Ownership&lt;/span&gt;&lt;/span&gt;&lt;/strong&gt;&lt;span data-ccp-props=&quot;{&amp;quot;134245418&amp;quot;:true,&amp;quot;134245529&amp;quot;:true,&amp;quot;201341983&amp;quot;:0,&amp;quot;335559738&amp;quot;:246,&amp;quot;335559739&amp;quot;:246,&amp;quot;335559740&amp;quot;:240}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot; data-listid=&quot;3&quot; data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;335559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;469769226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;quot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;quot;:&amp;quot;hybridMultilevel&amp;quot;}&quot; data-aria-posinset=&quot;1&quot; data-aria-level=&quot;1&quot;&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Partner proactively with global and regional stakeholders across Marketing, PR, Product Marketing, Customer Marketing, Events, Sales, and leadership.&lt;/span&gt;&lt;span data-ccp-props=&quot;{&amp;quot;201341983&amp;quot;:0,&amp;quot;335559739&amp;quot;:0,&amp;quot;335559740&amp;quot;:240}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;ul&gt;\n&lt;li data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot; data-listid=&quot;3&quot; data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;335559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;469769226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;quot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;quot;:&amp;quot;hybridMultilevel&amp;quot;}&quot; data-aria-posinset=&quot;2&quot; data-aria-level=&quot;1&quot;&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Build strong relationships with international teams to surface local stories and opportunities while maintaining a coordinated global social presence.&lt;/span&gt;&lt;span data-ccp-props=&quot;{&amp;quot;201341983&amp;quot;:0,&amp;quot;335559739&amp;quot;:0,&amp;quot;335559740&amp;quot;:240}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;ul&gt;\n&lt;li data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot; data-listid=&quot;3&quot; data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;335559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;469769226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;quot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;quot;:&amp;quot;hybridMultilevel&amp;quot;}&quot; data-aria-posinset=&quot;3&quot; data-aria-level=&quot;1&quot;&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Drive initiatives forward by identifying what is needed, bringing recommendations to the table, establishing next steps, and keeping stakeholders informed and aligned.&lt;/span&gt;&lt;span data-ccp-props=&quot;{&amp;quot;201341983&amp;quot;:0,&amp;quot;335559739&amp;quot;:0,&amp;quot;335559740&amp;quot;:240}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;ul&gt;\n&lt;li data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot; data-listid=&quot;3&quot; data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;335559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;469769226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;quot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;quot;:&amp;quot;hybridMultilevel&amp;quot;}&quot; data-aria-posinset=&quot;4&quot; data-aria-level=&quot;1&quot;&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Manage priorities, approvals, assets, and dependencies without requiring extensive day-to-day direction.&lt;/span&gt;&lt;span data-ccp-props=&quot;{&amp;quot;201341983&amp;quot;:0,&amp;quot;335559739&amp;quot;:0,&amp;quot;335559740&amp;quot;:240}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;&lt;span data-contrast=&quot;none&quot;&gt;&lt;span data-ccp-parastyle=&quot;heading 3&quot;&gt;Measurement &amp;amp; Optimization&lt;/span&gt;&lt;/span&gt;&lt;/strong&gt;&lt;span data-ccp-props=&quot;{&amp;quot;134245418&amp;quot;:true,&amp;quot;134245529&amp;quot;:true,&amp;quot;201341983&amp;quot;:0,&amp;quot;335559738&amp;quot;:246,&amp;quot;335559739&amp;quot;:246,&amp;quot;335559740&amp;quot;:240}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot; data-listid=&quot;1&quot; data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;335559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;469769226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;quot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;quot;:&amp;quot;hybridMultilevel&amp;quot;}&quot; data-aria-posinset=&quot;1&quot; data-aria-level=&quot;1&quot;&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Track channel and content performance against defined objectives, including audience growth, reach, engagement, video performance, and traffic.&lt;/span&gt;&lt;span data-ccp-props=&quot;{&amp;quot;201341983&amp;quot;:0,&amp;quot;335559739&amp;quot;:0,&amp;quot;335559740&amp;quot;:240}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;ul&gt;\n&lt;li data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot; data-listid=&quot;1&quot; data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;335559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;469769226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;quot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;quot;:&amp;quot;hybridMultilevel&amp;quot;}&quot; data-aria-posinset=&quot;2&quot; data-aria-level=&quot;1&quot;&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Use performance data to identify what is working, what isn&#39;t, and where we should adjust our strategy.&lt;/span&gt;&lt;span data-ccp-props=&quot;{&amp;quot;201341983&amp;quot;:0,&amp;quot;335559739&amp;quot;:0,&amp;quot;335559740&amp;quot;:240}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;ul&gt;\n&lt;li data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot; data-listid=&quot;1&quot; data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;335559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;469769226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;quot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;quot;:&amp;quot;hybridMultilevel&amp;quot;}&quot; data-aria-posinset=&quot;3&quot; data-aria-level=&quot;1&quot;&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Continually test new formats, creative approaches, and content ideas to improve channel performance and audience engagement.&lt;/span&gt;&lt;span data-ccp-props=&quot;{&amp;quot;201341983&amp;quot;:0,&amp;quot;335559739&amp;quot;:0,&amp;quot;335559740&amp;quot;:240}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;&lt;span data-contrast=&quot;none&quot;&gt;&lt;span data-ccp-parastyle=&quot;heading 2&quot;&gt;Qualifications&lt;/span&gt;&lt;/span&gt;&lt;/strong&gt;&lt;span data-ccp-props=&quot;{&amp;quot;134245418&amp;quot;:true,&amp;quot;134245529&amp;quot;:true,&amp;quot;201341983&amp;quot;:0,&amp;quot;335559738&amp;quot;:261,&amp;quot;335559739&amp;quot;:261,&amp;quot;335559740&amp;quot;:240}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot; data-listid=&quot;4&quot; data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;335559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;469769226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;quot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;quot;:&amp;quot;hybridMultilevel&amp;quot;}&quot; data-aria-posinset=&quot;1&quot; data-aria-level=&quot;1&quot;&gt;Bachelor’s degree in Marketing, Business, or a related field.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;ul&gt;\n&lt;li data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot; data-listid=&quot;4&quot; data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;335559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;469769226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;quot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;quot;:&amp;quot;hybridMultilevel&amp;quot;}&quot; data-aria-posinset=&quot;2&quot; data-aria-level=&quot;1&quot;&gt;&lt;strong&gt;&lt;span data-contrast=&quot;auto&quot;&gt;3+ year&lt;/span&gt;&lt;/strong&gt;&lt;span data-contrast=&quot;auto&quot;&gt;&lt;strong&gt;&amp;nbsp;experience&lt;/strong&gt; managing social media for a B2B, technology, robotics, automation, SaaS, or similarly complex brand.&lt;/span&gt;&lt;span data-ccp-props=&quot;{&amp;quot;201341983&amp;quot;:0,&amp;quot;335559739&amp;quot;:0,&amp;quot;335559740&amp;quot;:240}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;ul&gt;\n&lt;li data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot; data-listid=&quot;4&quot; data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;335559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;469769226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;quot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;quot;:&amp;quot;hybridMultilevel&amp;quot;}&quot; data-aria-posinset=&quot;3&quot; data-aria-level=&quot;1&quot;&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Demonstrated experience developing social strategy, not simply executing a publishing calendar.&lt;/span&gt;&lt;span data-ccp-props=&quot;{&amp;quot;201341983&amp;quot;:0,&amp;quot;335559739&amp;quot;:0,&amp;quot;335559740&amp;quot;:240}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;ul&gt;\n&lt;li data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot; data-listid=&quot;4&quot; data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;335559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;469769226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;quot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;quot;:&amp;quot;hybridMultilevel&amp;quot;}&quot; data-aria-posinset=&quot;4&quot; data-aria-level=&quot;1&quot;&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Excellent writing, editing, and storytelling skills, with the ability to make complex topics accessible and engaging.&lt;/span&gt;&lt;span data-ccp-props=&quot;{&amp;quot;201341983&amp;quot;:0,&amp;quot;335559739&amp;quot;:0,&amp;quot;335559740&amp;quot;:240}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;ul&gt;\n&lt;li data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot; data-listid=&quot;4&quot; data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;335559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;469769226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;quot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;quot;:&amp;quot;hybridMultilevel&amp;quot;}&quot; data-aria-posinset=&quot;5&quot; data-aria-level=&quot;1&quot;&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Strong understanding of the evolving role social media plays in search, AI, and LLM-driven brand discovery, with the ability to shape content and channel strategies that strengthen visibility beyond the platforms themselves.&lt;/span&gt;&lt;span data-ccp-props=&quot;{&amp;quot;201341983&amp;quot;:0,&amp;quot;335559740&amp;quot;:240}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;ul&gt;\n&lt;li data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot; data-listid=&quot;4&quot; data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;335559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;469769226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;quot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;quot;:&amp;quot;hybridMultilevel&amp;quot;}&quot; data-aria-posinset=&quot;6&quot; data-aria-level=&quot;1&quot;&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Strong hands-on multimedia skills, particularly short-form video and visual content creation.&lt;/span&gt;&lt;span data-ccp-props=&quot;{&amp;quot;201341983&amp;quot;:0,&amp;quot;335559739&amp;quot;:0,&amp;quot;335559740&amp;quot;:240}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;ul&gt;\n&lt;li data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot; data-listid=&quot;4&quot; data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;335559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;469769226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;quot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;quot;:&amp;quot;hybridMultilevel&amp;quot;}&quot; data-aria-posinset=&quot;7&quot; data-aria-level=&quot;1&quot;&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Deep understanding of LinkedIn, YouTube, Instagram, and evolving social behaviors and formats.&lt;/span&gt;&lt;span data-ccp-props=&quot;{&amp;quot;201341983&amp;quot;:0,&amp;quot;335559739&amp;quot;:0,&amp;quot;335559740&amp;quot;:240}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;ul&gt;\n&lt;li data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot; data-listid=&quot;4&quot; data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;335559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;469769226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;quot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;quot;:&amp;quot;hybridMultilevel&amp;quot;}&quot; data-aria-posinset=&quot;8&quot; data-aria-level=&quot;1&quot;&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Highly proactive, self-directed, and accountable, with demonstrated experience taking ownership and moving work forward independently.&lt;/span&gt;&lt;span data-ccp-props=&quot;{&amp;quot;201341983&amp;quot;:0,&amp;quot;335559739&amp;quot;:0,&amp;quot;335559740&amp;quot;:240}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;ul&gt;\n&lt;li data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot; data-listid=&quot;4&quot; data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;335559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;469769226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;quot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;quot;:&amp;quot;hybridMultilevel&amp;quot;}&quot; data-aria-posinset=&quot;9&quot; data-aria-level=&quot;1&quot;&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Strong communication and stakeholder-management skills, including experience working across global teams.&lt;/span&gt;&lt;span data-ccp-props=&quot;{&amp;quot;201341983&amp;quot;:0,&amp;quot;335559739&amp;quot;:0,&amp;quot;335559740&amp;quot;:240}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;ul&gt;\n&lt;li data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot; data-listid=&quot;4&quot; data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;335559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;469769226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;quot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;quot;:&amp;quot;hybridMultilevel&amp;quot;}&quot; data-aria-posinset=&quot;10&quot; data-aria-level=&quot;1&quot;&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Strong editorial judgment and the confidence to bring forward recommendations and points of view, not simply execute requests.&lt;/span&gt;&lt;span data-ccp-props=&quot;{&amp;quot;201341983&amp;quot;:0,&amp;quot;335559739&amp;quot;:0,&amp;quot;335559740&amp;quot;:240}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;ul&gt;\n&lt;li data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot; data-listid=&quot;4&quot; data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;335559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;469769226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;quot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;quot;:&amp;quot;hybridMultilevel&amp;quot;}&quot; data-aria-posinset=&quot;11&quot; data-aria-level=&quot;1&quot;&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Analytical mindset with the ability to turn performance data into improvements in content and strategy.&lt;/span&gt;&lt;span data-ccp-props=&quot;{&amp;quot;201341983&amp;quot;:0,&amp;quot;335559739&amp;quot;:0,&amp;quot;335559740&amp;quot;:240}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;ul&gt;\n&lt;li data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot; data-listid=&quot;4&quot; data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;335559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;469769226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;quot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;quot;:&amp;quot;hybridMultilevel&amp;quot;}&quot; data-aria-posinset=&quot;12&quot; data-aria-level=&quot;1&quot;&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Excellent English communication skills, both written and verbal, with the ability to engage diverse audiences effectively&lt;/span&gt;&lt;span data-ccp-props=&quot;{&amp;quot;201341983&amp;quot;:0,&amp;quot;335559739&amp;quot;:0,&amp;quot;335559740&amp;quot;:240}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;span data-ccp-props=&quot;{&amp;quot;201341983&amp;quot;:0,&amp;quot;335559738&amp;quot;:210,&amp;quot;335559739&amp;quot;:210,&amp;quot;335559740&amp;quot;:300}&quot;&gt;&lt;em&gt;The expected base salary range for this role is $85.000 - $120,000 annually, based on external market data, plus bonus and equity.&amp;nbsp; Actual offers will depend on factors such as the candidate’s experience, education, training, key or critical skills, geographic location, and current market and business conditions&lt;/em&gt;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;em&gt;Locus Robotics is an Equal Opportunity Employer.&lt;/em&gt;&lt;/p&gt;&lt;div class=&quot;content-conclusion&quot;&gt;&lt;p&gt;&lt;strong&gt;Additional Information&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Locus Robotics is an equal opportunity employer.&lt;/p&gt;\n&lt;p&gt;Application Fraud Detection Notice: To help maintain a fair and secure hiring process, Locus Robotics may use AI-assisted and other automated tools to detect suspected fraud, misrepresentation, or misuse of the application process. Hiring decisions are not made solely by automated means unless otherwise disclosed where required by law.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;It is unlawful in Massachusetts to require or administer a lie detector test as a condition of employment or continued employment. An employer who violates this law shall be subject to criminal penalties and civil liability.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;/div&gt;",
+        "departments": [
+          {
+            "id": 4025390007,
+            "name": "Marketing",
+            "child_ids": [],
+            "parent_id": null
+          }
+        ],
+        "offices": [
+          {
+            "id": 4024410007,
+            "name": "Wilmington, MA ",
+            "location": "Wilmington, Massachusetts, United States",
+            "child_ids": [],
+            "parent_id": 4023376007
+          }
+        ],
+        "ai_disclaimer": null,
+        "include_ai_disclaimer": false,
+        "ai_opt_out_request_url": "http://app7.greenhouse.io/ai_opt_out_request/job_post/5268902007/ai_opt_out"
+      }
+    ],
+    "meta": {
+      "total": 9
+    }
+  }
+}

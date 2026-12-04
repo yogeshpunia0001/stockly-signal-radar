@@ -1,0 +1,10 @@
+{
+  "signals": [
+    {
+      "signal_id": "erp_modernization",
+      "evidence_quote": "We are retiring our 18-year-old green-screen AS/400 order system and rolling out a cloud planning platform across four boat-engine plants.",
+      "confidence": 1.0,
+      "rationale": "The company is actively migrating from a legacy AS/400 system to a modern cloud planning platform."
+    }
+  ]
+}

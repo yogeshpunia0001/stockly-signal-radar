@@ -1,0 +1,10 @@
+{
+  "signals": [
+    {
+      "signal_id": "material_shortages_disrupt_production",
+      "evidence_quote": "Although supplies for raw materials used by us are currently adequate, shortages could occur in various essential materials due to interruption of supply or increased demand in the industry.",
+      "confidence": 0.8,
+      "rationale": "The company acknowledges potential risks of essential raw material shortages arising from supply interruptions or industry demand spikes."
+    }
+  ]
+}

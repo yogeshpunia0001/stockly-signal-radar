@@ -1,0 +1,10 @@
+{
+  "signals": [
+    {
+      "signal_id": "material_shortages_disrupt_production",
+      "evidence_quote": "Our cleanroom assembly bays experienced repeated idle hours during the quarter because specialized optical sensors failed to arrive in time to complete customer systems, deferring $12.4M of revenue into next quarter.",
+      "confidence": 1.0,
+      "rationale": "The text explicitly states that assembly bays experienced idle time and delayed revenue because specialized optical sensors failed to arrive on time."
+    }
+  ]
+}

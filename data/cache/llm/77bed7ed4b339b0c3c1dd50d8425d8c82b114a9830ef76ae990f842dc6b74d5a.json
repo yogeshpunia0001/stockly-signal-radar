@@ -1,0 +1,10 @@
+{
+  "signals": [
+    {
+      "signal_id": "material_shortages_disrupt_production",
+      "evidence_quote": "material changes in the costs and availability of raw materials; economic, social, political and geopolitical instability, military conflict, currency fluctuation, and other risks of doing business outside of the United States; inflationary pressures and changes in the cost or availability of materials, supply chain shortages and disruptions, the availability of labor and labor disruptions along the supply chain",
+      "confidence": 0.8,
+      "rationale": "The document explicitly discusses supply chain shortages and disruptions as well as changes in raw material availability that impact business operations."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "signals": [
+    {
+      "signal_id": "supplier_delays_require_manual_order_impact_investigation",
+      "evidence_quote": "Organize and prioritize assigned procurement activities, monitor supplier commitments, proactively communicate risks and changing priorities, and work collaboratively with teammates and stakeholders to drive timely resolution of supply issues.",
+      "confidence": 0.8,
+      "rationale": "The role requires active monitoring of supplier commitments and cross-functional coordination to resolve supply and priority issues when delivery risks arise."
+    },
+    {
+      "signal_id": "erp_modernization",
+      "evidence_quote": "Experience using ERP or procurement systems such as Coupa, SAP, Oracle, Ariba, or equivalent.",
+      "confidence": 0.7,
+      "rationale": "The posting specifies hands-on usage of enterprise resource planning or procurement systems to manage purchasing workflows."
+    }
+  ]
+}

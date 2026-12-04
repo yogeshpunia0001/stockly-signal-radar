@@ -1,0 +1,16 @@
+{
+  "signals": [
+    {
+      "signal_id": "frequent_production_schedule_revisions",
+      "evidence_quote": "Master production schedule (MPS) or shop floor schedules are constantly reshuffled due to material availability or demand volatility.",
+      "confidence": 0.8,
+      "rationale": "The role involves managing schedules that frequently change and require ongoing adjustments across factory workcenters."
+    },
+    {
+      "signal_id": "erp_modernization",
+      "evidence_quote": "Work with software and procurement teams to implement and maintain a Material Requirements Planning (MRP) system, ensuring data accuracy.",
+      "confidence": 0.85,
+      "rationale": "The job description specifically mentions working on the implementation and maintenance of an MRP system."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "source": "adzuna",
+  "query": {
+    "what": "inventory optimization kanban PFEP",
+    "results_per_page": 20,
+    "country": "us"
+  },
+  "cached_at": "2026-12-04T05:40:50.702119+00:00",
+  "payload": {
+    "count": 0,
+    "__CLASS__": "Adzuna::API::Response::JobSearchResults",
+    "results": []
+  }
+}

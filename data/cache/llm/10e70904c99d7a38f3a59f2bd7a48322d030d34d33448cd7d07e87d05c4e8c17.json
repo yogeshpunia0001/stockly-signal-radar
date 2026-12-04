@@ -1,0 +1,10 @@
+{
+  "signals": [
+    {
+      "signal_id": "inventory_reduction_mandate_without_service_compromise",
+      "evidence_quote": "Reduce excess inventory and lower working capital while protecting 99% fill rates across custom kitchen cabinet lines.",
+      "confidence": 0.95,
+      "rationale": "The document explicitly states a leadership mandate to reduce excess inventory and working capital while maintaining a high 99% fill rate."
+    }
+  ]
+}

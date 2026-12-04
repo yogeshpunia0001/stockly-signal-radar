@@ -1,0 +1,10 @@
+{
+  "signals": [
+    {
+      "signal_id": "material_shortages_disrupt_production",
+      "evidence_quote": "Manage frequent production schedule revisions and re-sequence work orders on the assembly floor as component availability shifts.",
+      "confidence": 0.95,
+      "rationale": "The role requires managing assembly schedule changes caused by shifting component availability."
+    }
+  ]
+}

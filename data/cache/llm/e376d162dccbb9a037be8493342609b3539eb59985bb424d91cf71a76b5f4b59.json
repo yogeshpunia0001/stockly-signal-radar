@@ -1,0 +1,10 @@
+{
+  "signals": [
+    {
+      "signal_id": "knowledge_concentrated_in_few_employees",
+      "evidence_quote": "Lead our Plan For Every Part (PFEP) rollout across final assembly. Design two-bin kanban replenishment supermarkets and standardize line-side material presentation.",
+      "confidence": 0.8,
+      "rationale": "The focus on standardizing material presentation and rolling out PFEP indicates a transition from informal, unstandardized processes to structured operational playbooks."
+    }
+  ]
+}

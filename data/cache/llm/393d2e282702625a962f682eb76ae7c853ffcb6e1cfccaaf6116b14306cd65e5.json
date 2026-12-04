@@ -1,0 +1,10 @@
+{
+  "signals": [
+    {
+      "signal_id": "material_shortages_disrupt_production",
+      "evidence_quote": "We have been, and may in the future be, susceptible to supply chain constraints, supply shortages and disruptions, long or less predictable lead times for components and finished goods",
+      "confidence": 0.9,
+      "rationale": "The company highlights ongoing susceptibility to supply chain constraints and component shortages."
+    }
+  ]
+}

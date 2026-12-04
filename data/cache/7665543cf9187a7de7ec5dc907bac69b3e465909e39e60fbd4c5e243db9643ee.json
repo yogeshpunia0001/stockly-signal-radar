@@ -1,0 +1,676 @@
+{
+  "source": "adzuna",
+  "query": {
+    "what": "supply chain planner manufacturing",
+    "results_per_page": 20,
+    "country": "us"
+  },
+  "cached_at": "2026-12-04T05:40:49.475144+00:00",
+  "payload": {
+    "mean": 113487.5,
+    "count": 65,
+    "__CLASS__": "Adzuna::API::Response::JobSearchResults",
+    "results": [
+      {
+        "longitude": -75.535897,
+        "created": "2026-11-26T08:31:50Z",
+        "location": {
+          "__CLASS__": "Adzuna::API::Response::Location",
+          "display_name": "Frazer, Chester County",
+          "area": [
+            "US",
+            "Pennsylvania",
+            "Chester County",
+            "Frazer"
+          ]
+        },
+        "title": "Supply Chain Planner; Manufacturing, Production, PowerBI; Hybrid, Malvern, PA",
+        "salary_is_predicted": "1",
+        "company": {
+          "display_name": "Saint-Gobain",
+          "__CLASS__": "Adzuna::API::Response::Company"
+        },
+        "category": {
+          "label": "Manufacturing Jobs",
+          "__CLASS__": "Adzuna::API::Response::Category",
+          "tag": "manufacturing-jobs"
+        },
+        "__CLASS__": "Adzuna::API::Response::Job",
+        "salary_max": 73783.54,
+        "redirect_url": "https://www.adzuna.com/details/5979713009?utm_medium=api&utm_source=1c4aa713",
+        "latitude": 40.042203,
+        "description": "The Supply Chain Planner is responsible for ensuring efficient material flow across the network and supporting continuous improvement initiatives by managing supply plans for approximately 115M LB of production, including master production scheduling and inbound interplant transfers. This role maintains supply chain planning systems, including SAP, Logility, and Manufacturing Workbench, to ensure accurate material and planning data. The planner develops and releases weekly production schedules …",
+        "salary_min": 73783.54,
+        "id": "5979713009",
+        "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk3OTcxMzAwOSIsInMiOiJUTEUzUXFYdjhSR1dOdXc2ek55YmN3In0.iohtw8BaK0JmulzJE0ToubNTl3CFey7ygIcq2G1b-BE"
+      },
+      {
+        "id": "5903504067",
+        "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiVExFM1FxWHY4UkdXTnV3NnpOeWJjdyIsImkiOiI1OTAzNTA0MDY3In0.LSb_8YTJRgeMrHjBBIJrZrVTDUroazAQDJVcD19b5dI",
+        "salary_min": 106623.66,
+        "description": "Job Description We're seeking a Supply Demand Platform Planner to connect Oracle's hardware demand plan at the platform level to external manufacturer execution. This role turns the consensus demand plan into accurate supplier signals and system loads, then works across Capacity Management, Materials Execution, Procurement, Product Management, and suppliers to resolve the near-term decisions that determine whether customer demand can be fulfilled. The ideal candidate has a strong command of bot…",
+        "latitude": 44.26173,
+        "redirect_url": "https://www.adzuna.com/land/ad/5903504067?se=TLE3QqXv8RGWNuw6zNybcw&utm_medium=api&utm_source=1c4aa713&v=7509BF0AF2CA132D376D094AAEBF4ED2AEE279AE",
+        "__CLASS__": "Adzuna::API::Response::Job",
+        "salary_max": 106623.66,
+        "company": {
+          "__CLASS__": "Adzuna::API::Response::Company",
+          "display_name": "Oracle"
+        },
+        "category": {
+          "tag": "engineering-jobs",
+          "label": "Engineering Jobs",
+          "__CLASS__": "Adzuna::API::Response::Category"
+        },
+        "title": "Senior Supply Demand Planner, Supply Chain Operations - Manufacturer Platform Planning",
+        "salary_is_predicted": "1",
+        "location": {
+          "__CLASS__": "Adzuna::API::Response::Location",
+          "area": [
+            "US",
+            "Vermont",
+            "Washington County",
+            "Montpelier"
+          ],
+          "display_name": "Montpelier, Washington County"
+        },
+        "created": "2026-09-30T01:16:11Z",
+        "longitude": -72.58082
+      },
+      {
+        "salary_min": 114623.2,
+        "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiVExFM1FxWHY4UkdXTnV3NnpOeWJjdyIsImkiOiI1OTAzODI0MTg1In0.OXxZLXNi7buCJUbvnEXYmLm4P3oiJ8FB4La96NdPQes",
+        "id": "5903824185",
+        "description": "Job Description We're seeking a Supply Demand Platform Planner to connect Oracle's hardware demand plan at the platform level to external manufacturer execution. This role turns the consensus demand plan into accurate supplier signals and system loads, then works across Capacity Management, Materials Execution, Procurement, Product Management, and suppliers to resolve the near-term decisions that determine whether customer demand can be fulfilled. The ideal candidate has a strong command of bot…",
+        "latitude": 39.16387,
+        "redirect_url": "https://www.adzuna.com/land/ad/5903824185?se=TLE3QqXv8RGWNuw6zNybcw&utm_medium=api&utm_source=1c4aa713&v=FA83EE4163F5FFC023DE8409050E877971603C38",
+        "company": {
+          "display_name": "Oracle",
+          "__CLASS__": "Adzuna::API::Response::Company"
+        },
+        "category": {
+          "__CLASS__": "Adzuna::API::Response::Category",
+          "label": "Engineering Jobs",
+          "tag": "engineering-jobs"
+        },
+        "salary_max": 114623.2,
+        "__CLASS__": "Adzuna::API::Response::Job",
+        "created": "2026-09-30T06:57:10Z",
+        "longitude": -119.76618,
+        "title": "Senior Supply Demand Planner, Supply Chain Operations - Manufacturer Platform Planning",
+        "salary_is_predicted": "1",
+        "location": {
+          "display_name": "Carson Mall, Carson City",
+          "area": [
+            "US",
+            "Nevada",
+            "Carson City",
+            "Carson Mall"
+          ],
+          "__CLASS__": "Adzuna::API::Response::Location"
+        }
+      },
+      {
+        "description": "Job Description We're seeking a Supply Demand Platform Planner to connect Oracle's hardware demand plan at the platform level to external manufacturer execution. This role turns the consensus demand plan into accurate supplier signals and system loads, then works across Capacity Management, Materials Execution, Procurement, Product Management, and suppliers to resolve the near-term decisions that determine whether customer demand can be fulfilled. The ideal candidate has a strong command of bot…",
+        "redirect_url": "https://www.adzuna.com/land/ad/5903824271?se=TLE3QqXv8RGWNuw6zNybcw&utm_medium=api&utm_source=1c4aa713&v=38761CBAACCB1FD1E1CEC665BAECD789FC6DEDF3",
+        "latitude": 40.822932,
+        "salary_min": 134830.7,
+        "id": "5903824271",
+        "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTkwMzgyNDI3MSIsInMiOiJUTEUzUXFYdjhSR1dOdXc2ek55YmN3In0.ij_9fArfhpLE9kZFWRqzg4GtG37Fy9g-Voy2SXueNJ0",
+        "created": "2026-09-30T06:57:12Z",
+        "longitude": -96.676821,
+        "title": "Senior Supply Demand Planner, Supply Chain Operations - Manufacturer Platform Planning",
+        "salary_is_predicted": "1",
+        "location": {
+          "area": [
+            "US",
+            "Nebraska",
+            "Lancaster County",
+            "State House"
+          ],
+          "display_name": "State House, Lancaster County",
+          "__CLASS__": "Adzuna::API::Response::Location"
+        },
+        "category": {
+          "label": "Engineering Jobs",
+          "__CLASS__": "Adzuna::API::Response::Category",
+          "tag": "engineering-jobs"
+        },
+        "company": {
+          "display_name": "Oracle",
+          "__CLASS__": "Adzuna::API::Response::Company"
+        },
+        "__CLASS__": "Adzuna::API::Response::Job",
+        "salary_max": 134830.7
+      },
+      {
+        "__CLASS__": "Adzuna::API::Response::Job",
+        "salary_max": 112223.45,
+        "company": {
+          "display_name": "Oracle",
+          "__CLASS__": "Adzuna::API::Response::Company"
+        },
+        "category": {
+          "label": "Engineering Jobs",
+          "__CLASS__": "Adzuna::API::Response::Category",
+          "tag": "engineering-jobs"
+        },
+        "title": "Senior Supply Demand Planner, Supply Chain Operations - Manufacturer Platform Planning",
+        "salary_is_predicted": "1",
+        "location": {
+          "__CLASS__": "Adzuna::API::Response::Location",
+          "area": [
+            "US",
+            "West Virginia",
+            "Kanawha County",
+            "Charleston"
+          ],
+          "display_name": "Charleston, Kanawha County"
+        },
+        "created": "2026-09-30T06:58:09Z",
+        "longitude": -81.63006,
+        "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiVExFM1FxWHY4UkdXTnV3NnpOeWJjdyIsImkiOiI1OTAzODI5MjUyIn0.uYEp5bdBQJVBi5lsYsKG4ZwHLtvZG274MV-tCMNTXRE",
+        "id": "5903829252",
+        "salary_min": 112223.45,
+        "description": "Job Description We're seeking a Supply Demand Platform Planner to connect Oracle's hardware demand plan at the platform level to external manufacturer execution. This role turns the consensus demand plan into accurate supplier signals and system loads, then works across Capacity Management, Materials Execution, Procurement, Product Management, and suppliers to resolve the near-term decisions that determine whether customer demand can be fulfilled. The ideal candidate has a strong command of bot…",
+        "redirect_url": "https://www.adzuna.com/land/ad/5903829252?se=TLE3QqXv8RGWNuw6zNybcw&utm_medium=api&utm_source=1c4aa713&v=EEC0A7B50290666CD05A7EAF7E87D2560663B1AC",
+        "latitude": 38.35162
+      },
+      {
+        "location": {
+          "area": [
+            "US",
+            "Ohio",
+            "Franklin County",
+            "Grandview Heights"
+          ],
+          "display_name": "Grandview Heights, Franklin County",
+          "__CLASS__": "Adzuna::API::Response::Location"
+        },
+        "salary_is_predicted": "1",
+        "title": "Senior Supply Demand Planner, Supply Chain Operations - Manufacturer Platform Planning",
+        "longitude": -83.000202,
+        "created": "2026-09-30T07:06:11Z",
+        "__CLASS__": "Adzuna::API::Response::Job",
+        "salary_max": 134590.47,
+        "company": {
+          "display_name": "Oracle",
+          "__CLASS__": "Adzuna::API::Response::Company"
+        },
+        "category": {
+          "label": "Engineering Jobs",
+          "__CLASS__": "Adzuna::API::Response::Category",
+          "tag": "engineering-jobs"
+        },
+        "redirect_url": "https://www.adzuna.com/land/ad/5903850241?se=TLE3QqXv8RGWNuw6zNybcw&utm_medium=api&utm_source=1c4aa713&v=D33B7A75F16FED0E0E3AA35CAF438EA8898B1AEB",
+        "latitude": 39.991073,
+        "description": "Job Description We're seeking a Supply Demand Platform Planner to connect Oracle's hardware demand plan at the platform level to external manufacturer execution. This role turns the consensus demand plan into accurate supplier signals and system loads, then works across Capacity Management, Materials Execution, Procurement, Product Management, and suppliers to resolve the near-term decisions that determine whether customer demand can be fulfilled. The ideal candidate has a strong command of bot…",
+        "id": "5903850241",
+        "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTkwMzg1MDI0MSIsInMiOiJUTEUzUXFYdjhSR1dOdXc2ek55YmN3In0.uoD61pQhI1MccvejBnE8koN3AQu_ruJ3868SGSoAUyo",
+        "salary_min": 134590.47
+      },
+      {
+        "salary_min": 121709.64,
+        "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiVExFM1FxWHY4UkdXTnV3NnpOeWJjdyIsImkiOiI1OTAzODQ5NjA5In0.ftvcPhwYUV8vMV2-ZCwKnly8G1zAOTgEn59boV-TG7I",
+        "id": "5903849609",
+        "latitude": 35.807915,
+        "redirect_url": "https://www.adzuna.com/land/ad/5903849609?se=TLE3QqXv8RGWNuw6zNybcw&utm_medium=api&utm_source=1c4aa713&v=4A144E08E68209CBB26C57FF0A3A236368612474",
+        "description": "Job Description We're seeking a Supply Demand Platform Planner to connect Oracle's hardware demand plan at the platform level to external manufacturer execution. This role turns the consensus demand plan into accurate supplier signals and system loads, then works across Capacity Management, Materials Execution, Procurement, Product Management, and suppliers to resolve the near-term decisions that determine whether customer demand can be fulfilled. The ideal candidate has a strong command of bot…",
+        "company": {
+          "__CLASS__": "Adzuna::API::Response::Company",
+          "display_name": "Oracle"
+        },
+        "category": {
+          "label": "Engineering Jobs",
+          "__CLASS__": "Adzuna::API::Response::Category",
+          "tag": "engineering-jobs"
+        },
+        "salary_max": 121709.64,
+        "__CLASS__": "Adzuna::API::Response::Job",
+        "longitude": -78.646597,
+        "created": "2026-09-30T07:05:49Z",
+        "location": {
+          "__CLASS__": "Adzuna::API::Response::Location",
+          "display_name": "Five Points, Wake County",
+          "area": [
+            "US",
+            "North Carolina",
+            "Wake County",
+            "Five Points"
+          ]
+        },
+        "title": "Senior Supply Demand Planner, Supply Chain Operations - Manufacturer Platform Planning",
+        "salary_is_predicted": "1"
+      },
+      {
+        "salary_is_predicted": "1",
+        "title": "Senior Supply Demand Planner, Supply Chain Operations - Manufacturer Platform Planning",
+        "location": {
+          "__CLASS__": "Adzuna::API::Response::Location",
+          "display_name": "Boston, Suffolk County",
+          "area": [
+            "US",
+            "Massachusetts",
+            "Suffolk County",
+            "Boston"
+          ]
+        },
+        "created": "2026-09-30T07:02:16Z",
+        "longitude": -71.065917,
+        "__CLASS__": "Adzuna::API::Response::Job",
+        "salary_max": 102650.02,
+        "company": {
+          "display_name": "Oracle",
+          "__CLASS__": "Adzuna::API::Response::Company"
+        },
+        "category": {
+          "tag": "engineering-jobs",
+          "__CLASS__": "Adzuna::API::Response::Category",
+          "label": "Engineering Jobs"
+        },
+        "description": "Job Description We're seeking a Supply Demand Platform Planner to connect Oracle's hardware demand plan at the platform level to external manufacturer execution. This role turns the consensus demand plan into accurate supplier signals and system loads, then works across Capacity Management, Materials Execution, Procurement, Product Management, and suppliers to resolve the near-term decisions that determine whether customer demand can be fulfilled. The ideal candidate has a strong command of bot…",
+        "redirect_url": "https://www.adzuna.com/land/ad/5903841856?se=TLE3QqXv8RGWNuw6zNybcw&utm_medium=api&utm_source=1c4aa713&v=33E5BAEA31EF4BB6EE808D286DE62E6F13F34565",
+        "latitude": 42.356644,
+        "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTkwMzg0MTg1NiIsInMiOiJUTEUzUXFYdjhSR1dOdXc2ek55YmN3In0.2dmpvlWvEiD0q48XNidEHu8xfFZUCCp51Su3Ymn_NiA",
+        "id": "5903841856",
+        "salary_min": 102650.02
+      },
+      {
+        "description": "Job Description We're seeking a Supply Demand Platform Planner to connect Oracle's hardware demand plan at the platform level to external manufacturer execution. This role turns the consensus demand plan into accurate supplier signals and system loads, then works across Capacity Management, Materials Execution, Procurement, Product Management, and suppliers to resolve the near-term decisions that determine whether customer demand can be fulfilled. The ideal candidate has a strong command of bot…",
+        "redirect_url": "https://www.adzuna.com/land/ad/5903834749?se=TLE3QqXv8RGWNuw6zNybcw&utm_medium=api&utm_source=1c4aa713&v=361F8D36A75D3624CE73851BB6E632FCC0AE5452",
+        "latitude": 42.738827,
+        "salary_min": 114439.59,
+        "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiVExFM1FxWHY4UkdXTnV3NnpOeWJjdyIsImkiOiI1OTAzODM0NzQ5In0.sLPSTRAMoDz7EBCs8qYBakLuzTEoCMjwTE73rtG_Hn4",
+        "id": "5903834749",
+        "created": "2026-09-30T06:59:33Z",
+        "longitude": -84.570821,
+        "title": "Senior Supply Demand Planner, Supply Chain Operations - Manufacturer Platform Planning",
+        "salary_is_predicted": "1",
+        "location": {
+          "__CLASS__": "Adzuna::API::Response::Location",
+          "display_name": "Lansing, Ingham County",
+          "area": [
+            "US",
+            "Michigan",
+            "Ingham County",
+            "Lansing"
+          ]
+        },
+        "company": {
+          "display_name": "Oracle",
+          "__CLASS__": "Adzuna::API::Response::Company"
+        },
+        "category": {
+          "__CLASS__": "Adzuna::API::Response::Category",
+          "label": "Engineering Jobs",
+          "tag": "engineering-jobs"
+        },
+        "__CLASS__": "Adzuna::API::Response::Job",
+        "salary_max": 114439.59
+      },
+      {
+        "description": "Job Description We're seeking a Supply Demand Platform Planner to connect Oracle's hardware demand plan at the platform level to external manufacturer execution. This role turns the consensus demand plan into accurate supplier signals and system loads, then works across Capacity Management, Materials Execution, Procurement, Product Management, and suppliers to resolve the near-term decisions that determine whether customer demand can be fulfilled. The ideal candidate has a strong command of bot…",
+        "redirect_url": "https://www.adzuna.com/land/ad/5903848280?se=TLE3QqXv8RGWNuw6zNybcw&utm_medium=api&utm_source=1c4aa713&v=23E4FB30A93EC4AE61B51531A4833E7F1373287C",
+        "latitude": 47.031096,
+        "id": "5903848280",
+        "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTkwMzg0ODI4MCIsInMiOiJUTEUzUXFYdjhSR1dOdXc2ek55YmN3In0.gOJAuJAc_zSEfRGRE2wMUc6-IoXiGqqrbxphXdmzcrY",
+        "salary_min": 110544.61,
+        "salary_is_predicted": "1",
+        "title": "Senior Supply Demand Planner, Supply Chain Operations - Manufacturer Platform Planning",
+        "location": {
+          "__CLASS__": "Adzuna::API::Response::Location",
+          "display_name": "Tumwater, Thurston County",
+          "area": [
+            "US",
+            "Washington",
+            "Thurston County",
+            "Tumwater"
+          ]
+        },
+        "created": "2026-09-30T07:05:10Z",
+        "longitude": -122.870669,
+        "salary_max": 110544.61,
+        "__CLASS__": "Adzuna::API::Response::Job",
+        "company": {
+          "display_name": "Oracle",
+          "__CLASS__": "Adzuna::API::Response::Company"
+        },
+        "category": {
+          "__CLASS__": "Adzuna::API::Response::Category",
+          "label": "Engineering Jobs",
+          "tag": "engineering-jobs"
+        }
+      },
+      {
+        "redirect_url": "https://www.adzuna.com/land/ad/5903843506?se=TLE3QqXv8RGWNuw6zNybcw&utm_medium=api&utm_source=1c4aa713&v=0578672056978D4C868CF3BC3D35322A0123DB78",
+        "latitude": 33.795821,
+        "description": "Job Description We're seeking a Supply Demand Platform Planner to connect Oracle's hardware demand plan at the platform level to external manufacturer execution. This role turns the consensus demand plan into accurate supplier signals and system loads, then works across Capacity Management, Materials Execution, Procurement, Product Management, and suppliers to resolve the near-term decisions that determine whether customer demand can be fulfilled. The ideal candidate has a strong command of bot…",
+        "salary_min": 153149.5,
+        "id": "5903843506",
+        "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTkwMzg0MzUwNiIsInMiOiJUTEUzUXFYdjhSR1dOdXc2ek55YmN3In0.vl0q3FpWR7ixoQ335JkYUDTRTUeK_ea3NpeVLnD3d5I",
+        "longitude": -84.38763,
+        "created": "2026-09-30T07:02:57Z",
+        "location": {
+          "__CLASS__": "Adzuna::API::Response::Location",
+          "display_name": "Atlanta, Fulton County",
+          "area": [
+            "US",
+            "Georgia",
+            "Fulton County",
+            "Atlanta"
+          ]
+        },
+        "salary_is_predicted": "1",
+        "title": "Senior Supply Demand Planner, Supply Chain Operations - Manufacturer Platform Planning",
+        "company": {
+          "display_name": "Oracle",
+          "__CLASS__": "Adzuna::API::Response::Company"
+        },
+        "category": {
+          "tag": "engineering-jobs",
+          "__CLASS__": "Adzuna::API::Response::Category",
+          "label": "Engineering Jobs"
+        },
+        "salary_max": 153149.5,
+        "__CLASS__": "Adzuna::API::Response::Job"
+      },
+      {
+        "created": "2026-09-30T06:57:59Z",
+        "longitude": -76.533695,
+        "title": "Senior Supply Demand Planner, Supply Chain Operations - Manufacturer Platform Planning",
+        "salary_is_predicted": "1",
+        "location": {
+          "__CLASS__": "Adzuna::API::Response::Location",
+          "display_name": "Annapolis, Anne Arundel County",
+          "area": [
+            "US",
+            "Maryland",
+            "Anne Arundel County",
+            "Annapolis"
+          ]
+        },
+        "category": {
+          "label": "Engineering Jobs",
+          "__CLASS__": "Adzuna::API::Response::Category",
+          "tag": "engineering-jobs"
+        },
+        "company": {
+          "display_name": "Oracle",
+          "__CLASS__": "Adzuna::API::Response::Company"
+        },
+        "salary_max": 133843.97,
+        "__CLASS__": "Adzuna::API::Response::Job",
+        "description": "Job Description We're seeking a Supply Demand Platform Planner to connect Oracle's hardware demand plan at the platform level to external manufacturer execution. This role turns the consensus demand plan into accurate supplier signals and system loads, then works across Capacity Management, Materials Execution, Procurement, Product Management, and suppliers to resolve the near-term decisions that determine whether customer demand can be fulfilled. The ideal candidate has a strong command of bot…",
+        "redirect_url": "https://www.adzuna.com/land/ad/5903828403?se=TLE3QqXv8RGWNuw6zNybcw&utm_medium=api&utm_source=1c4aa713&v=B3B853136BED83603D45BD5D52507112F3E52A79",
+        "latitude": 38.982355,
+        "salary_min": 133843.97,
+        "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiVExFM1FxWHY4UkdXTnV3NnpOeWJjdyIsImkiOiI1OTAzODI4NDAzIn0.cZJ2chv8XHGUiiz7WKrVO4GK257JP_vwkY2GV89PrGs",
+        "id": "5903828403"
+      },
+      {
+        "created": "2026-09-30T06:56:50Z",
+        "longitude": -93.09298,
+        "title": "Senior Supply Demand Planner, Supply Chain Operations - Manufacturer Platform Planning",
+        "salary_is_predicted": "1",
+        "location": {
+          "__CLASS__": "Adzuna::API::Response::Location",
+          "area": [
+            "US",
+            "Minnesota",
+            "Ramsey County",
+            "Saint Paul"
+          ],
+          "display_name": "Saint Paul, Ramsey County"
+        },
+        "category": {
+          "tag": "engineering-jobs",
+          "__CLASS__": "Adzuna::API::Response::Category",
+          "label": "Engineering Jobs"
+        },
+        "company": {
+          "display_name": "Oracle",
+          "__CLASS__": "Adzuna::API::Response::Company"
+        },
+        "__CLASS__": "Adzuna::API::Response::Job",
+        "salary_max": 106695.88,
+        "description": "Job Description We're seeking a Supply Demand Platform Planner to connect Oracle's hardware demand plan at the platform level to external manufacturer execution. This role turns the consensus demand plan into accurate supplier signals and system loads, then works across Capacity Management, Materials Execution, Procurement, Product Management, and suppliers to resolve the near-term decisions that determine whether customer demand can be fulfilled. The ideal candidate has a strong command of bot…",
+        "latitude": 44.94452,
+        "redirect_url": "https://www.adzuna.com/land/ad/5903823045?se=TLE3QqXv8RGWNuw6zNybcw&utm_medium=api&utm_source=1c4aa713&v=7EAE6BD035E294D543F26C760964D17F7A59FDD7",
+        "salary_min": 106695.88,
+        "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiVExFM1FxWHY4UkdXTnV3NnpOeWJjdyIsImkiOiI1OTAzODIzMDQ1In0.LtrtmQhsZKq8PwcceaSy5V3AxbhJQcfO4OhOILTGR34",
+        "id": "5903823045"
+      },
+      {
+        "salary_min": 114754.88,
+        "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTkwMzg0NTE3OSIsInMiOiJUTEUzUXFYdjhSR1dOdXc2ek55YmN3In0.q-kZ3-Ylpo__CnpApzfGbvNZe81sUYDDF6US1ytDSkc",
+        "id": "5903845179",
+        "description": "Job Description We're seeking a Supply Demand Platform Planner to connect Oracle's hardware demand plan at the platform level to external manufacturer execution. This role turns the consensus demand plan into accurate supplier signals and system loads, then works across Capacity Management, Materials Execution, Procurement, Product Management, and suppliers to resolve the near-term decisions that determine whether customer demand can be fulfilled. The ideal candidate has a strong command of bot…",
+        "latitude": 40.21938,
+        "redirect_url": "https://www.adzuna.com/land/ad/5903845179?se=TLE3QqXv8RGWNuw6zNybcw&utm_medium=api&utm_source=1c4aa713&v=D39FF3D3FC6866984F491051B49D3FC5A251DAE9",
+        "company": {
+          "__CLASS__": "Adzuna::API::Response::Company",
+          "display_name": "Oracle"
+        },
+        "category": {
+          "tag": "engineering-jobs",
+          "label": "Engineering Jobs",
+          "__CLASS__": "Adzuna::API::Response::Category"
+        },
+        "salary_max": 114754.88,
+        "__CLASS__": "Adzuna::API::Response::Job",
+        "created": "2026-09-30T07:03:37Z",
+        "longitude": -74.73156,
+        "title": "Senior Supply Demand Planner, Supply Chain Operations - Manufacturer Platform Planning",
+        "salary_is_predicted": "1",
+        "location": {
+          "__CLASS__": "Adzuna::API::Response::Location",
+          "area": [
+            "US",
+            "New Jersey",
+            "Mercer County",
+            "Trenton"
+          ],
+          "display_name": "Trenton, Mercer County"
+        }
+      },
+      {
+        "description": "Job Description We're seeking a Supply Demand Platform Planner to connect Oracle's hardware demand plan at the platform level to external manufacturer execution. This role turns the consensus demand plan into accurate supplier signals and system loads, then works across Capacity Management, Materials Execution, Procurement, Product Management, and suppliers to resolve the near-term decisions that determine whether customer demand can be fulfilled. The ideal candidate has a strong command of bot…",
+        "redirect_url": "https://www.adzuna.com/land/ad/5903844727?se=TLE3QqXv8RGWNuw6zNybcw&utm_medium=api&utm_source=1c4aa713&v=D3C366C02DB3261365363D43F361A10AE8450312",
+        "latitude": 36.14946,
+        "id": "5903844727",
+        "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiVExFM1FxWHY4UkdXTnV3NnpOeWJjdyIsImkiOiI1OTAzODQ0NzI3In0.Iy9ypcPfhjWpE2375Hq1SywPVTgzzZqIonxk3b74yzo",
+        "salary_min": 112740.71,
+        "salary_is_predicted": "1",
+        "title": "Senior Supply Demand Planner, Supply Chain Operations - Manufacturer Platform Planning",
+        "location": {
+          "__CLASS__": "Adzuna::API::Response::Location",
+          "area": [
+            "US",
+            "Tennessee",
+            "Davidson County",
+            "Nashville"
+          ],
+          "display_name": "Nashville, Davidson County"
+        },
+        "created": "2026-09-30T07:03:26Z",
+        "longitude": -86.78903,
+        "__CLASS__": "Adzuna::API::Response::Job",
+        "salary_max": 112740.71,
+        "category": {
+          "tag": "engineering-jobs",
+          "label": "Engineering Jobs",
+          "__CLASS__": "Adzuna::API::Response::Category"
+        },
+        "company": {
+          "__CLASS__": "Adzuna::API::Response::Company",
+          "display_name": "Oracle"
+        }
+      },
+      {
+        "salary_min": 105656.38,
+        "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTkwMzgwNDA4NSIsInMiOiJUTEUzUXFYdjhSR1dOdXc2ek55YmN3In0.-5AkW1T9bdHksR6C3nG4U-2uVE_s9jZctui4WoW1HPE",
+        "id": "5903804085",
+        "description": "Job Description We're seeking a Supply Demand Platform Planner to connect Oracle's hardware demand plan at the platform level to external manufacturer execution. This role turns the consensus demand plan into accurate supplier signals and system loads, then works across Capacity Management, Materials Execution, Procurement, Product Management, and suppliers to resolve the near-term decisions that determine whether customer demand can be fulfilled. The ideal candidate has a strong command of bot…",
+        "redirect_url": "https://www.adzuna.com/land/ad/5903804085?se=TLE3QqXv8RGWNuw6zNybcw&utm_medium=api&utm_source=1c4aa713&v=CA43B708D7E08D6DE87756C8BD1DC414237B2051",
+        "latitude": 41.58345,
+        "company": {
+          "display_name": "Oracle",
+          "__CLASS__": "Adzuna::API::Response::Company"
+        },
+        "category": {
+          "label": "Engineering Jobs",
+          "__CLASS__": "Adzuna::API::Response::Category",
+          "tag": "engineering-jobs"
+        },
+        "__CLASS__": "Adzuna::API::Response::Job",
+        "salary_max": 105656.38,
+        "created": "2026-09-30T06:53:48Z",
+        "longitude": -93.63911,
+        "salary_is_predicted": "1",
+        "title": "Senior Supply Demand Planner, Supply Chain Operations - Manufacturer Platform Planning",
+        "location": {
+          "__CLASS__": "Adzuna::API::Response::Location",
+          "area": [
+            "US",
+            "Iowa",
+            "Polk County",
+            "Des Moines"
+          ],
+          "display_name": "Des Moines, Polk County"
+        }
+      },
+      {
+        "title": "Senior Supply Demand Planner, Supply Chain Operations - Manufacturer Platform Planning",
+        "salary_is_predicted": "1",
+        "location": {
+          "display_name": "La Cienga, Santa Fe County",
+          "area": [
+            "US",
+            "New Mexico",
+            "Santa Fe County",
+            "La Cienga"
+          ],
+          "__CLASS__": "Adzuna::API::Response::Location"
+        },
+        "created": "2026-09-30T06:57:36Z",
+        "longitude": -105.942534,
+        "__CLASS__": "Adzuna::API::Response::Job",
+        "salary_max": 149684.44,
+        "category": {
+          "tag": "engineering-jobs",
+          "label": "Engineering Jobs",
+          "__CLASS__": "Adzuna::API::Response::Category"
+        },
+        "company": {
+          "__CLASS__": "Adzuna::API::Response::Company",
+          "display_name": "Oracle"
+        },
+        "description": "Job Description We're seeking a Supply Demand Platform Planner to connect Oracle's hardware demand plan at the platform level to external manufacturer execution. This role turns the consensus demand plan into accurate supplier signals and system loads, then works across Capacity Management, Materials Execution, Procurement, Product Management, and suppliers to resolve the near-term decisions that determine whether customer demand can be fulfilled. The ideal candidate has a strong command of bot…",
+        "redirect_url": "https://www.adzuna.com/land/ad/5903825487?se=TLE3QqXv8RGWNuw6zNybcw&utm_medium=api&utm_source=1c4aa713&v=213BA961ABFAE242426A7F8F9BCFAC4759B07371",
+        "latitude": 35.691854,
+        "id": "5903825487",
+        "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTkwMzgyNTQ4NyIsInMiOiJUTEUzUXFYdjhSR1dOdXc2ek55YmN3In0.WXNcGXK9GONrmk8Q-dPRy99ayKUHfApemBAtXaw5SA8",
+        "salary_min": 149684.44
+      },
+      {
+        "company": {
+          "__CLASS__": "Adzuna::API::Response::Company",
+          "display_name": "Oracle"
+        },
+        "category": {
+          "label": "Engineering Jobs",
+          "__CLASS__": "Adzuna::API::Response::Category",
+          "tag": "engineering-jobs"
+        },
+        "__CLASS__": "Adzuna::API::Response::Job",
+        "salary_max": 163539.42,
+        "created": "2026-09-30T06:53:44Z",
+        "longitude": -92.344809,
+        "title": "Senior Supply Demand Planner, Supply Chain Operations - Manufacturer Platform Planning",
+        "salary_is_predicted": "1",
+        "location": {
+          "__CLASS__": "Adzuna::API::Response::Location",
+          "area": [
+            "US",
+            "Arkansas",
+            "Pulaski County",
+            "Cammack Village"
+          ],
+          "display_name": "Cammack Village, Pulaski County"
+        },
+        "salary_min": 163539.42,
+        "id": "5903803756",
+        "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiVExFM1FxWHY4UkdXTnV3NnpOeWJjdyIsImkiOiI1OTAzODAzNzU2In0.DVS-jGlPww_YetlGrG2GRJdF2S0KhFIxlakb-jCsY9I",
+        "description": "Job Description We're seeking a Supply Demand Platform Planner to connect Oracle's hardware demand plan at the platform level to external manufacturer execution. This role turns the consensus demand plan into accurate supplier signals and system loads, then works across Capacity Management, Materials Execution, Procurement, Product Management, and suppliers to resolve the near-term decisions that determine whether customer demand can be fulfilled. The ideal candidate has a strong command of bot…",
+        "redirect_url": "https://www.adzuna.com/land/ad/5903803756?se=TLE3QqXv8RGWNuw6zNybcw&utm_medium=api&utm_source=1c4aa713&v=DBD1775D9BCAB1A757F647732C910F80204CE677",
+        "latitude": 34.752418
+      },
+      {
+        "id": "5903820589",
+        "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiVExFM1FxWHY4UkdXTnV3NnpOeWJjdyIsImkiOiI1OTAzODIwNTg5In0.BNExZbtD5wihqG94YJqk2BoM8e6ruUwznp1-7qqh4pY",
+        "salary_min": 96896.95,
+        "latitude": 32.378649,
+        "redirect_url": "https://www.adzuna.com/land/ad/5903820589?se=TLE3QqXv8RGWNuw6zNybcw&utm_medium=api&utm_source=1c4aa713&v=93D46C8C7AF1388C798EDBF1712342E345D2B717",
+        "description": "Job Description We're seeking a Supply Demand Platform Planner to connect Oracle's hardware demand plan at the platform level to external manufacturer execution. This role turns the consensus demand plan into accurate supplier signals and system loads, then works across Capacity Management, Materials Execution, Procurement, Product Management, and suppliers to resolve the near-term decisions that determine whether customer demand can be fulfilled. The ideal candidate has a strong command of bot…",
+        "__CLASS__": "Adzuna::API::Response::Job",
+        "salary_max": 96896.95,
+        "category": {
+          "label": "Engineering Jobs",
+          "__CLASS__": "Adzuna::API::Response::Category",
+          "tag": "engineering-jobs"
+        },
+        "company": {
+          "display_name": "Oracle",
+          "__CLASS__": "Adzuna::API::Response::Company"
+        },
+        "location": {
+          "area": [
+            "US",
+            "Alabama",
+            "Montgomery County",
+            "Chisolm"
+          ],
+          "display_name": "Chisolm, Montgomery County",
+          "__CLASS__": "Adzuna::API::Response::Location"
+        },
+        "salary_is_predicted": "1",
+        "title": "Senior Supply Demand Planner, Supply Chain Operations - Manufacturer Platform Planning",
+        "longitude": -86.278545,
+        "created": "2026-09-30T06:56:17Z"
+      },
+      {
+        "salary_min": 103578.62,
+        "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTkwMzgzNDc4OSIsInMiOiJUTEUzUXFYdjhSR1dOdXc2ek55YmN3In0.3wdDph5HyJcgeu3D3NjoPz8ObbMNYQMUVibR4sjGE-g",
+        "id": "5903834789",
+        "latitude": 33.50977,
+        "redirect_url": "https://www.adzuna.com/land/ad/5903834789?se=TLE3QqXv8RGWNuw6zNybcw&utm_medium=api&utm_source=1c4aa713&v=D3CB4F3561BAEA6ABE725F2F341A31E69242DAED",
+        "description": "Job Description We're seeking a Supply Demand Platform Planner to connect Oracle's hardware demand plan at the platform level to external manufacturer execution. This role turns the consensus demand plan into accurate supplier signals and system loads, then works across Capacity Management, Materials Execution, Procurement, Product Management, and suppliers to resolve the near-term decisions that determine whether customer demand can be fulfilled. The ideal candidate has a strong command of bot…",
+        "company": {
+          "__CLASS__": "Adzuna::API::Response::Company",
+          "display_name": "Oracle"
+        },
+        "category": {
+          "tag": "engineering-jobs",
+          "label": "Engineering Jobs",
+          "__CLASS__": "Adzuna::API::Response::Category"
+        },
+        "salary_max": 103578.62,
+        "__CLASS__": "Adzuna::API::Response::Job",
+        "longitude": -112.08293,
+        "created": "2026-09-30T06:59:34Z",
+        "location": {
+          "__CLASS__": "Adzuna::API::Response::Location",
+          "display_name": "Phoenix, Maricopa County",
+          "area": [
+            "US",
+            "Arizona",
+            "Maricopa County",
+            "Phoenix"
+          ]
+        },
+        "title": "Senior Supply Demand Planner, Supply Chain Operations - Manufacturer Platform Planning",
+        "salary_is_predicted": "1"
+      }
+    ]
+  }
+}

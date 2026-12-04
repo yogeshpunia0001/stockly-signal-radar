@@ -1,0 +1,16 @@
+{
+  "signals": [
+    {
+      "signal_id": "safety_stock_and_lead_times_reviewed_periodically",
+      "evidence_quote": "Material Planners interact with engineering, quality, production, supply chain, and finance, to ensure they are planning and managing the production schedule, supplier lead times, inventory levels, and engineering build timelines.",
+      "confidence": 0.85,
+      "rationale": "The role involves managing supplier lead times and inventory levels within manufacturing operations."
+    },
+    {
+      "signal_id": "supplier_delays_require_manual_order_impact_investigation",
+      "evidence_quote": "Accountable for creating visibility of material position (with line of balance reports, material shortage reports, clear to build reports, etc.)",
+      "confidence": 0.8,
+      "rationale": "Material planners must actively generate reports like line of balance and clear-to-build to assess material status and shortages."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "signals": [
+    {
+      "signal_id": "material_shortages_disrupt_production",
+      "evidence_quote": "Resolve shortages, supplier delays, or quality issues promptly to protect production schedules.",
+      "confidence": 0.9,
+      "rationale": "The material planner is explicitly tasked with resolving shortages and supplier delays to protect production schedules."
+    },
+    {
+      "signal_id": "excess_inventory_and_shortages_coexist",
+      "evidence_quote": "Work with Engineering. Production and Procurement to implement changes smoothly, minimizing disruptions, avoiding unnecessary costs and obsolete inventory.",
+      "confidence": 0.8,
+      "rationale": "The role involves managing ECO transitions to avoid both production disruptions and obsolete inventory."
+    },
+    {
+      "signal_id": "confirmed_dates_differ_from_requested_dates",
+      "evidence_quote": "Confirming and tracking delivery dates.",
+      "confidence": 0.7,
+      "rationale": "Operational execution includes tracking and confirming whether supplier delivery dates align with expectations."
+    }
+  ]
+}

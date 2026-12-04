@@ -1,0 +1,10 @@
+{
+  "signals": [
+    {
+      "signal_id": "confirmed_dates_differ_from_requested_dates",
+      "evidence_quote": "Our global planners are stretched thin chasing late supplier confirmations; automate purchase order date reconciliation",
+      "confidence": 0.95,
+      "rationale": "The job posting explicitly mentions planners spending time chasing late supplier confirmations and needing to automate purchase order date reconciliation."
+    }
+  ]
+}

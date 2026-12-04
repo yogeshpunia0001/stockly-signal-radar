@@ -1,0 +1,259 @@
+strength_weights:
+  Very high: 5.0
+  High: 4.0
+  Medium-high: 3.0
+  Conditional: 1.0
+  Low: 0.5
+
+signals:
+  - id: material_shortages_disrupt_production
+    name: Material Shortages Disrupt Production
+    strength: Very high
+    weight: 5.0
+    stockly_modules:
+      - Shortage Management
+      - Replenishment
+    description: Component, raw material, or part shortages are actively disrupting manufacturing lines, halting assembly, or delaying customer shipments.
+    direct_patterns:
+      - "\\b(material|component|part|raw material|supply) shortages?\\b.{0,50}\\b(disrupt|halt|stop|delay|impact|line down|production)\\b"
+      - "\\b(production|manufacturing|assembly)\\s+(halts?|stoppages?|delays?|disruptions?)\\s+(due to|from|caused by)\\s+(shortages?|missing parts?|stockouts?)\\b"
+      - "\\b(line[- ]down|line stop|work stoppage)\\b.{0,40}\\b(shortage|material|component|part|stockout)\\b"
+      - "\\bshortages? of (key |critical )?(components?|materials?|parts?|semiconductors?)\\b"
+      - "\\b(clear[- ]to[- ]build|ctb|kit shortage|shortage clear)\\b"
+    indirect_cues:
+      - References to assembly lines waiting on parts, missed build plans due to missing components, or supply constraints limiting manufacturing output or revenue.
+      - Mentions of resolving material bottlenecks or mitigating line-down risks on the shop floor.
+
+  - id: excess_inventory_and_shortages_coexist
+    name: Excess Inventory and Shortages Coexist
+    strength: Very high
+    weight: 5.0
+    stockly_modules:
+      - Inventory Optimization
+      - Dashboard
+    description: The company simultaneously carries bloated/excess stock of slow-moving items while suffering stockouts on critical parts.
+    direct_patterns:
+      - "\\b(excess|surplus|obsolete|overstock|slow[- ]moving)\\s+inventory\\b.{0,80}\\b(shortage|stockout|missing|backorder|scarce)\\b"
+      - "\\b(shortage|stockout)s?\\b.{0,80}\\b(excess|overstock|surplus|bloated)\\s+inventory\\b"
+      - "\\b(too much|excess) of the wrong (parts?|inventory|stock)\\b"
+      - "\\b(inventory imbalance|stockout.{0,25}overstock|overstock.{0,25}stockout)\\b"
+    indirect_cues:
+      - Carrying high working capital or write-downs on excess/obsolete inventory in the same operational period as supply constraints or part shortages.
+      - Need to balance working capital reduction with preventing critical line shortages.
+
+  - id: safety_stock_and_lead_times_reviewed_periodically
+    name: Safety Stock & Lead Times Reviewed Periodically
+    strength: Very high
+    weight: 5.0
+    stockly_modules:
+      - Inventory Optimization
+      - Replenishment
+    description: Safety stocks, reorder points, and supplier lead times are adjusted manually or only on static periodic cycles (quarterly/annual) rather than dynamically.
+    direct_patterns:
+      - "\\b(safety stock|reorder point|rop|min[- ]max|lead time)s?\\b.{0,40}\\b(review|recalculate|adjust|update|maintain|audit)\\b"
+      - "\\b(quarterly|monthly|annual|periodic)\\s+(review|update|adjustment)\\s+of\\s+(safety stock|lead times?|planning parameters?|reorder points?)\\b"
+      - "\\b(static|manual|spreadsheet)\\s+(safety stock|reorder point|lead time|mrp parameters?)\\b"
+      - "\\bmanage\\s+(mrp|erp)\\s+(parameters?|safety stocks?|lead times?)\\b"
+    indirect_cues:
+      - Planners tasked with manually tuning ERP/MRP planning parameters, MOQs, safety stock levels, or vendor lead times in spreadsheets or periodic reviews.
+      - References to outdated ERP lead times causing inaccurate replenishment suggestions.
+
+  - id: supplier_delays_require_manual_order_impact_investigation
+    name: Supplier Delays Require Manual Order Impact Investigation
+    strength: Very high
+    weight: 5.0
+    stockly_modules:
+      - Supplier Collaboration
+      - Shortage Management
+    description: When suppliers slip delivery dates, planners must manually trace which work orders, assemblies, and customer shipments are affected.
+    direct_patterns:
+      - "\\b(supplier|vendor)\\s+(delays?|slips?|late deliver(y|ies))\\b.{0,60}\\b(impact|work order|production|customer|assess|trace|investigate)\\b"
+      - "\\b(assess|determine|investigate|track)\\s+(the )?(impact|downstream impact)\\s+of\\s+(supplier|vendor|material)\\s+(delays?|shortages?)\\b"
+      - "\\b(peg|pegging|trace)\\s+(late|delayed)?\\s*(purchase orders?|po|deliveries)\\s+to\\s+(work orders?|builds?|customer orders?)\\b"
+      - "\\bmanually\\s+(track|reconcile|check)\\s+(supplier|vendor|po)\\s+(delays?|delivery dates?)\\b"
+    indirect_cues:
+      - Mentions of cross-referencing late POs against MRP schedules, work orders, or customer commitments to understand downstream impact.
+      - Heavy manual coordination across purchasing, planning, and production control when inbound shipments slip.
+
+  - id: pfep_or_kanban_implementation
+    name: PFEP or Kanban Implementation
+    strength: Very high
+    weight: 5.0
+    stockly_modules:
+      - Replenishment
+      - Inventory Optimization
+    description: Implementing or maintaining Plan For Every Part (PFEP), Kanban, pull systems, or two-bin replenishment across manufacturing cells.
+    direct_patterns:
+      - "\\b(pfep|plan for every part)\\b"
+      - "\\b(implement|build|manage|maintain|design|roll ?out)\\b.{0,30}\\b(kanban|two[- ]bin|2[- ]bin|pull[- ]system|supermarket)\\b"
+      - "\\b(kanban|e-kanban|electronic kanban|pull replenishment)\\b"
+      - "\\bline[- ]side\\s+(inventory|replenishment|kanban|material presentation)\\b"
+    indirect_cues:
+      - Initiatives to standardize part-level replenishment policies, supermarket sizing, or pull-based material flow to the shop floor.
+      - Transitioning from push-based MRP to pull/Kanban material replenishment.
+
+  - id: inventory_reduction_mandate_without_service_compromise
+    name: Inventory Reduction Mandate Without Service Compromise
+    strength: Very high
+    weight: 5.0
+    stockly_modules:
+      - Inventory Optimization
+      - S&OP
+    description: Leadership mandate to reduce working capital / Days Inventory On Hand (DIOH) while protecting or improving On-Time In-Full (OTIF) / fill rates.
+    direct_patterns:
+      - "\\b(reduce|lower|optimize|right[- ]size)\\s+(inventory|working capital|dioh|days of inventory)\\b.{0,60}\\b(service level|otif|on[- ]time|fill rate|availability|without impacting)\\b"
+      - "\\b(inventory reduction|working capital)\\s+(target|mandate|initiative|goal)\\b"
+      - "\\b(improve|increase)\\s+(inventory turns?|dio)\\b.{0,50}\\b(service|otif|customer|delivery)\\b"
+      - "\\b(balance|optimize)\\s+(inventory levels?|working capital)\\s+(and|with|against)\\s+(service levels?|otif|lead times?)\\b"
+    indirect_cues:
+      - Financial or operational goals to free cash from inventory, increase inventory turns, or cut DIO while maintaining high customer service levels.
+      - Executive focus on working capital efficiency alongside on-time delivery performance.
+
+  - id: manual_daily_shortage_reports
+    name: Manual Daily Shortage Reports
+    strength: High
+    weight: 4.0
+    stockly_modules:
+      - Shortage Management
+      - Dashboard
+    description: Teams compile daily shortage trackers, hot lists, or clear-to-build sheets manually in Excel/spreadsheets for morning standups.
+    direct_patterns:
+      - "\\b(daily|weekly)?\\s*(shortage|hot[- ]?list|clear[- ]to[- ]build|ctb|missing parts?)\\s+(report|tracker|sheet|meeting|standup|call)s?\\b"
+      - "\\b(excel|spreadsheet|google sheets?)\\b.{0,50}\\b(shortage|mrp|inventory|allocation|clear[- ]to[- ]build)\\b"
+      - "\\b(shortage|material)\\s+(tier|daily)\\s+(meeting|review|report)\\b"
+      - "\\bgenerate\\s+(daily )?(shortage|open order|expedite)\\s+reports?\\b"
+    indirect_cues:
+      - Running daily shortage calls or morning production meetings built around manual Excel exports from ERP.
+      - Heavy reliance on spreadsheets to track open POs, shortages, or part allocations.
+
+  - id: emergency_purchases_expediting
+    name: Emergency Purchases & Expediting
+    strength: High
+    weight: 4.0
+    stockly_modules:
+      - Shortage Management
+      - Supplier Collaboration
+    description: Frequent expediting, spot buys, air freight, broker purchases, or rush fees to prevent line stops.
+    direct_patterns:
+      - "\\b(expedit(e|ing)|rush order|spot buy|broker buy|air[- ]freight|premium freight)\\b"
+      - "\\b(emergency|urgent)\\s+(purchas(e|ing)|buy|procurement|shipment|freight)\\b"
+      - "\\b(pull[- ]in|push[- ]out|de-?expedite)\\s+(purchase orders?|pos|deliveries|suppliers?)\\b"
+      - "\\bexpedite\\s+(past[- ]due|late|critical)\\s+(materials?|parts?|components?|orders?)\\b"
+    indirect_cues:
+      - Elevated logistics costs due to expedited shipping or air freight to recover from late suppliers.
+      - Buyers spending significant time chasing overdue POs and negotiating rush deliveries.
+
+  - id: confirmed_dates_differ_from_requested_dates
+    name: Confirmed Dates Differ From Requested Dates
+    strength: High
+    weight: 4.0
+    stockly_modules:
+      - Supplier Collaboration
+      - Replenishment
+    description: Supplier order acknowledgments, promised dates, or dock dates frequently mismatch ERP requested dates and require manual reconciliation.
+    direct_patterns:
+      - "\\b(confirm(ed)?|promised|acknowledg(ed|ment))\\s+dates?\\b.{0,50}\\b(differ|mismatch|align|reconcile|update|need[- ]by|requested)\\b"
+      - "\\b(po|order)\\s+(acknowledgments?|confirmations?)\\b.{0,50}\\b(erp|mrp|system|update|track|exception)\\b"
+      - "\\b(supplier|vendor)\\s+(commit|promise|acknowledge)\\s+dates?\\b"
+      - "\\b(past[- ]due|open)\\s+po\\s+(reconciliation|rescheduling|exception)\\b"
+    indirect_cues:
+      - Manual chasing of supplier PO confirmations or updating ERP dock dates when supplier promises drift from need-by dates.
+      - Exception messages in MRP caused by misaligned PO promise dates vs. demand dates.
+
+  - id: frequent_production_schedule_revisions
+    name: Frequent Production Schedule Revisions
+    strength: High
+    weight: 4.0
+    stockly_modules:
+      - S&OP
+      - Shortage Management
+    description: Master production schedule (MPS) or shop floor schedules are constantly reshuffled due to material availability or demand volatility.
+    direct_patterns:
+      - "\\b(frequent|constant|daily|weekly)\\s+(production )?schedule\\s+(changes?|revisions?|re-?sequencing|adjustments?|updates?)\\b"
+      - "\\b(re-?sequence|re-?schedule|re-?plan)\\s+(production|shop floor|manufacturing|work orders?|mps)\\b"
+      - "\\b(schedule stability|schedule adherence|mps changes?)\\b"
+      - "\\b(dynamic|rapidly changing)\\s+(production schedules?|build plans?)\\b"
+    indirect_cues:
+      - Planners constantly juggling work order priorities, rescheduling assembly lines, or coping with volatile build schedules.
+      - Low schedule adherence caused by material constraints or last-minute engineering/demand changes.
+
+  - id: increasing_product_variety
+    name: Increasing Product Variety / SKU Complexity
+    strength: High
+    weight: 4.0
+    stockly_modules:
+      - Inventory Optimization
+      - S&OP
+    description: Rapid SKU proliferation, high-mix low-volume production, NPI launches, or custom configurations straining planning.
+    direct_patterns:
+      - "\\b(high[- ]mix|sku proliferation|product variety|increasing complexity|bom complexity)\\b"
+      - "\\b(new product introduction|npi)\\b.{0,50}\\b(supply chain|planning|inventory|material|ramp)\\b"
+      - "\\b(thousands of skus?|multi[- ]level bom|complex bom|variant|configure[- ]to[- ]order)\\b"
+      - "\\b(scaling|ramping)\\s+(production|manufacturing)\\b.{0,40}\\b(sku|product line|configuration|bom)\\b"
+    indirect_cues:
+      - Managing complex multi-level bills of materials across frequent engineering changes (ECOs) and expanding product portfolios.
+      - Transitioning from prototype/NPI to volume manufacturing across diverse product configurations.
+
+  - id: difficulty_hiring_experienced_planners
+    name: Difficulty Hiring Experienced Planners
+    strength: Medium-high
+    weight: 3.0
+    stockly_modules:
+      - Inventory Optimization
+      - Dashboard
+    description: Chronic difficulty hiring or retaining experienced supply/demand/production planners (detected via text or multi-role / aged postings).
+    direct_patterns:
+      - "\\b(experienced|senior)\\s+(production|supply|material|mrp)\\s+planner\\b"
+      - "\\b(urgent|immediate)\\s+need.{0,40}\\b(planner|buyer|scheduler)\\b"
+      - "\\b(backfill|coverage)\\s+for\\s+(planning|planner|materials)\\b"
+    indirect_cues:
+      - Multiple concurrent open planner/buyer requisitions or aged planner roles indicating planning capacity bottlenecks.
+      - Need to scale planning throughput without proportionally adding headcount.
+
+  - id: knowledge_concentrated_in_few_employees
+    name: Knowledge Concentrated in Few Employees
+    strength: Medium-high
+    weight: 3.0
+    stockly_modules:
+      - Dashboard
+      - Inventory Optimization
+    description: Tribal knowledge, undocumented planning rules, or key-person dependency in material planning and ERP workflows.
+    direct_patterns:
+      - "\\b(tribal knowledge|institutional knowledge|key[- ]person|single point of failure)\\b"
+      - "\\b(document|standardize|codify|automate)\\s+(planning|procurement|mrp|existing)\\s+(processes?|workflows?|tribal)\\b"
+      - "\\b(undocumented|ad[- ]hoc|heroic)\\s+(processes?|spreadsheets?|planning)\\b"
+    indirect_cues:
+      - Efforts to replace informal, person-dependent spreadsheets and institutional memory with standardized planning playbooks.
+      - Building repeatable planning processes where decisions currently live in individuals' heads.
+
+  - id: erp_modernization
+    name: ERP Modernization / Migration
+    strength: Conditional
+    weight: 1.0
+    stockly_modules:
+      - Inventory Optimization
+      - Replenishment
+      - Dashboard
+    description: Active ERP/MRP migration, rollout, or modernization (NetSuite, SAP, Dynamics 365, Infor, Epicor, Oracle) creating planning visibility gaps.
+    direct_patterns:
+      - "\\b(erp|mrp)\\s+(implementation|migration|rollout|upgrade|modernization|transition|deployment)\\b"
+      - "\\b(netsuite|sap s/4hana|sap|dynamics 365|d365|epicor|infor|oracle fusion|odoo)\\s+(implementation|migration|rollout|upgrade)\\b"
+      - "\\b(implement|configure|optimize)\\s+(our )?(new )?(erp|mrp)\\b"
+    indirect_cues:
+      - Transitioning off legacy systems or spreadsheets onto a modern ERP/MRP platform.
+      - Post-go-live ERP stabilization or enhancing MRP functionality with planning add-ons.
+
+  - id: corporate_ai_initiative
+    name: Corporate AI / Automation Initiative
+    strength: Low
+    weight: 0.5
+    stockly_modules:
+      - Dashboard
+      - S&OP
+    description: Broad corporate mandate to adopt AI, ML, predictive analytics, or digital twin automation in supply chain operations.
+    direct_patterns:
+      - "\\b(ai|artificial intelligence|machine learning|ml|predictive analytics)\\b.{0,50}\\b(supply chain|inventory|demand|planning|procurement|manufacturing)\\b"
+      - "\\b(digital twin|industry 4\\.0|smart manufacturing|autonomous supply chain)\\b"
+      - "\\b(automate|automation)\\s+(supply chain|planning|procurement|inventory)\\b"
+    indirect_cues:
+      - Seeking data-driven or AI-assisted forecasting, anomaly detection, or workflow automation across operations.

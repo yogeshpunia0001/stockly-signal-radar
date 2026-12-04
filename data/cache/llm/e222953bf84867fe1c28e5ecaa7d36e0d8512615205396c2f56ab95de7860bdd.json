@@ -1,0 +1,10 @@
+{
+  "signals": [
+    {
+      "signal_id": "erp_modernization",
+      "evidence_quote": "Manage revenue arrangements in NetSuite, configuring and validating start/end dates, revenue schedules, billing data, and subsidiary ledger entries.",
+      "confidence": 0.8,
+      "rationale": "The role involves direct configuration and management of financial and transactional data within NetSuite."
+    }
+  ]
+}

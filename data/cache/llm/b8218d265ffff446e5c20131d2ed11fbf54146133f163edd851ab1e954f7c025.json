@@ -1,0 +1,10 @@
+{
+  "signals": [
+    {
+      "signal_id": "material_shortages_disrupt_production",
+      "evidence_quote": "inflationary pressures and changes in the cost or availability of materials, supply chain shortages and disruptions, the availability of labor and labor disruptions along the supply chain",
+      "confidence": 0.8,
+      "rationale": "The company explicitly cites supply chain shortages and disruptions as a risk factor impacting operations."
+    }
+  ]
+}

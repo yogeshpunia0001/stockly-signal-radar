@@ -1,0 +1,16 @@
+{
+  "signals": [
+    {
+      "signal_id": "material_shortages_disrupt_production",
+      "evidence_quote": "difficulties or delays in manufacturing or delivery of inventory or other supply chain disruptions;",
+      "confidence": 0.9,
+      "rationale": "The company explicitly cites manufacturing difficulties and supply chain disruptions affecting inventory delivery."
+    },
+    {
+      "signal_id": "excess_inventory_and_shortages_coexist",
+      "evidence_quote": "inadequate manufacturing capacity or a shortfall or excess of inventory as a result of difficulty in predicting manufacturing requirements due to volatile economic conditions;",
+      "confidence": 0.95,
+      "rationale": "The text highlights the simultaneous risk of inventory shortfalls and excess inventory caused by volatile manufacturing requirements."
+    }
+  ]
+}

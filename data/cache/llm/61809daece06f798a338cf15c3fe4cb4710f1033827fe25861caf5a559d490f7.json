@@ -1,0 +1,10 @@
+{
+  "signals": [
+    {
+      "signal_id": "safety_stock_and_lead_times_reviewed_periodically",
+      "evidence_quote": "Maintain planning parameters and master data (lead times, lot sizes, safety stock, bills of material) to reflect supplier capability and meet inventory, service level, and cost targets",
+      "confidence": 0.9,
+      "rationale": "The role requires manual maintenance and updating of planning parameters such as lead times, lot sizes, and safety stock in the system."
+    }
+  ]
+}

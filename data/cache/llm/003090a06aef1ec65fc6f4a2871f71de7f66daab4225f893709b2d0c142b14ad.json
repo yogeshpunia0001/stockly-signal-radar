@@ -1,0 +1,10 @@
+{
+  "signals": [
+    {
+      "signal_id": "corporate_ai_initiative",
+      "evidence_quote": "The engineer will work alongside Build Engineers, Operations Engineers, technicians, and leaders to create higher-complexity AI-enabled workflows and bespoke tools using secure capabilities provided by Kairos\u2019s internal Development Team.",
+      "confidence": 1.0,
+      "rationale": "The document describes a broad corporate initiative to embed AI-enabled workflows and applications across operations."
+    }
+  ]
+}

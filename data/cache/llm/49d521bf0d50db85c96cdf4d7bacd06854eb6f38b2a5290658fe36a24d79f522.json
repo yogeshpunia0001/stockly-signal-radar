@@ -1,0 +1,10 @@
+{
+  "signals": [
+    {
+      "signal_id": "increasing_product_variety",
+      "evidence_quote": "Managing complex multi-level bills of materials across frequent engineering changes (ECOs) and expanding product portfolios.",
+      "confidence": 0.8,
+      "rationale": "The role involves managing complex multi-level BOMs and rapid product iteration in a robotics manufacturing environment."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "signals": [
+    {
+      "signal_id": "erp_modernization",
+      "evidence_quote": "ERP experience required\u2014preferably NetSuite.",
+      "confidence": 0.9,
+      "rationale": "The role requires experience with ERP systems such as NetSuite, indicating active usage or maintenance of an ERP environment."
+    }
+  ]
+}

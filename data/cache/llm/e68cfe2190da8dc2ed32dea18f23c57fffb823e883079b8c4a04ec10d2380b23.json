@@ -1,0 +1,10 @@
+{
+  "signals": [
+    {
+      "signal_id": "material_shortages_disrupt_production",
+      "evidence_quote": "You will manage shortage reports and expedite critical materials.",
+      "confidence": 0.95,
+      "rationale": "The role specifically requires managing shortage reports and expediting critical materials to address material bottlenecks."
+    }
+  ]
+}

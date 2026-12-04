@@ -1,0 +1,10 @@
+{
+  "signals": [
+    {
+      "signal_id": "inventory_reduction_mandate_without_service_compromise",
+      "evidence_quote": "The Company has taken action to diversify sales to consume existing inventory, increase higher margin aftermarket parts revenue, to fund operations.",
+      "confidence": 0.8,
+      "rationale": "The company describes taking actions to consume existing inventory and fund operations."
+    }
+  ]
+}

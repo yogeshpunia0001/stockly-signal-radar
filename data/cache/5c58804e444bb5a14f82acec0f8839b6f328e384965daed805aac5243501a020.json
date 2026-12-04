@@ -1,0 +1,14 @@
+{
+  "source": "adzuna",
+  "query": {
+    "what": "production planner safety stock",
+    "results_per_page": 25,
+    "country": "us"
+  },
+  "cached_at": "2026-12-04T05:37:09.574764+00:00",
+  "payload": {
+    "results": [],
+    "count": 0,
+    "__CLASS__": "Adzuna::API::Response::JobSearchResults"
+  }
+}

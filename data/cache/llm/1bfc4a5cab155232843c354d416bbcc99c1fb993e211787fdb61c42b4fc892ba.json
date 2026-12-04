@@ -1,0 +1,10 @@
+{
+  "signals": [
+    {
+      "signal_id": "safety_stock_and_lead_times_reviewed_periodically",
+      "evidence_quote": "Once per year, partner with commodity buyers to re-evaluate buffer quantities and vendor transit assumptions stored in our ERP item master.",
+      "confidence": 1.0,
+      "rationale": "The company evaluates safety stocks and vendor lead times on a static annual cycle rather than dynamically."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "signals": [
+    {
+      "signal_id": "supplier_delays_require_manual_order_impact_investigation",
+      "evidence_quote": "Manage material shortages disrupting production lines in Munich, Germany.",
+      "confidence": 0.8,
+      "rationale": "The role requires managing material shortages that disrupt production lines, indicating downstream impact investigation when supplies fail."
+    }
+  ]
+}

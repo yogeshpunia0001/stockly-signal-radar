@@ -1,0 +1,203 @@
+{
+  "source": "lever",
+  "query": {
+    "token": "ambirobotics"
+  },
+  "cached_at": "2026-12-04T05:40:46.402732+00:00",
+  "payload": [
+    {
+      "additionalPlain": "Ambi Robotics is an equal opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all employees. We encourage and embrace applicants of all backgrounds to apply! \n \nDisclaimers\nAmbi Robotics provides equal employment opportunities to all employees and applicants for employment and prohibits discrimination and harassment of any type without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws. This policy applies to all terms and conditions of employment, including recruiting, hiring, placement, promotion, termination, layoff, recall, transfer, leaves of absence, compensation and training.\n \nPlease note this job description is not designed to cover or contain a comprehensive listing of activities, duties or responsibilities that are required of the employee for this job. Duties, responsibilities and activities may change at any time with or without notice.\n",
+      "additional": "<div><span style=\"font-size: 10.5pt;\">Ambi Robotics is an equal opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all employees. We encourage and embrace applicants of all backgrounds to apply! </span></div>\n<div>&nbsp;</div>\n<div><strong style=\"font-size: 10.5pt;\">Disclaimers</strong></div>\n<div><em style=\"font-size: 10.5pt;\">Ambi Robotics provides equal employment opportunities to all employees and applicants for employment and prohibits discrimination and harassment of any type without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws. This policy applies to all terms and conditions of employment, including recruiting, hiring, placement, promotion, termination, layoff, recall, transfer, leaves of absence, compensation and training.</em></div>\n<div>&nbsp;</div>\n<div><em style=\"font-size: 10.5pt;\">Please note this job description is not designed to cover or contain a comprehensive listing of activities, duties or responsibilities that are required of the employee for this job. Duties, responsibilities and activities may change at any time with or without notice.</em></div>",
+      "categories": {
+        "commitment": "Full Time",
+        "location": "Berkeley, California",
+        "team": "Hardware Development",
+        "allLocations": [
+          "Berkeley, California"
+        ]
+      },
+      "createdAt": 1793380032973,
+      "descriptionPlain": "We are a well-funded Series A startup on a mission to make e-commerce logistics more human-friendly and efficient with AI-powered robotics.\n \nFounded by leading robotics researchers, we are growing our team of dynamic and compassionate tech enthusiasts to deploy human-centered robots at scale. Join us in helping people handle more throughout the supply chain!\n \nWe are seeking a Mechanical Engineer - Customer Projects to help us design, build, and support scalable robotic systems that empower people to handle more. In this role you will work closely with the VP of Hardware.\n",
+      "description": "<div><span style=\"font-size: 16px;\">We are a well-funded Series A startup on a mission to make e-commerce logistics more human-friendly and efficient with AI-powered robotics.</span></div>\n<div>&nbsp;</div>\n<div><span style=\"font-size: 16px;\">Founded by leading robotics researchers, we are growing our team of dynamic and compassionate tech enthusiasts to deploy human-centered robots at scale. Join us in helping people handle more throughout the supply chain!</span></div>\n<div>&nbsp;</div>\n<div><span style=\"font-size: 16px;\">We are seeking a Mechanical Engineer - Customer Projects to help us design, build, and support scalable robotic systems that empower people to handle more. In this role you will work closely with the VP of Hardware.</span></div>",
+      "id": "3b1d169e-5302-488e-b187-095aa364e60f",
+      "lists": [
+        {
+          "text": "In this role you will:",
+          "content": "\n<li>Own customer-specific robotic system deployments end to end, from initial requirements and concept through shipment and installation support</li>\n<li>Turn loose or incomplete customer requirements into a concrete engineering plan, identifying missing information, interface risks, and blockers early</li>\n<li>Develop complete, accurate, installation-ready system layouts and detailed designs in Onshape</li>\n<li>Create and maintain assemblies, drawings, BOMs, and manufacturing and installation documentation</li>\n<li>Drive procurement, vendor coordination, kitting, and production so every project is complete and ready to ship on schedule</li>\n<li>Coordinate mechanical, electrical, controls, facility, and deployment interfaces in partnership with Engineering, Product, Sales, Operations, and customers</li>\n<li>Use sound judgment to choose simple, proven solutions over unnecessary custom engineering, and know when to pull in additional engineering expertise</li>\n<li>Improve the scalability of customer engineering by turning recurring project needs into reusable components, templates, standards, and processes</li>\n"
+        },
+        {
+          "text": "You are a good fit if you have:",
+          "content": "\n<li>Eagerness to learn, solve challenging problems, and lead with curiosity</li>\n<li>A desire for career growth and ownership of your work, with a track record of driving projects through physical completion rather than stopping at design release</li>\n<li><strong>A mechanical engineering background or equivalent with 2-5 years of experience</strong>, with strong mechanical intuition and a solid understanding of physical equipment and interfaces</li>\n<li>Proficiency in CAD-based mechanical design and system layout (Onshape preferred), including creating assemblies, drawings, BOMs, and manufacturing or installation documentation</li>\n<li>Owned a meaningful piece of a physical project through build or delivery&nbsp;</li>\n<li>Strong communication skills that make technical information clear to engineers and non-engineers alike, plus comfort working directly with vendors and supporting procurement</li>\n<li>Strong spreadsheet and data-organization skills, and a pragmatic, process-driven approach to following and improving repeatable engineering processes</li>\n<li>Comfort with ambiguity and the ability to work well under pressure while maintaining high standards</li>\n<li>(BONUS) Experience as a Project, Applications, Systems, or Integration Engineer or similar role</li>\n<li>(BONUS) Experience with industrial automation, robotics, material handling, conveyor systems, packaging equipment, or other engineered-to-order machinery</li>\n"
+        },
+        {
+          "text": "In addition to competitive compensation, we offer benefits such as:",
+          "content": "\n<li>Health, dental, and vision insurance</li>\n<li>401k with 5% matching by Ambi</li>\n<li>Equity ownership</li>\n<li>Unlimited PTO</li>\n<li>Partial WFH</li>\n<li>Free parking on site at HQ</li>\n<li>Access to a full gym at HQ</li>\n<li>Free lunches 2x per week</li>\n"
+        },
+        {
+          "text": "PLEASE NOTE:",
+          "content": "<div>\n\n<li>All applications must be submitted online for equitable review. We do not accept or review submissions sent via email, including to individual team members or engineers. This policy ensures a fair and streamlined process for everyone.&nbsp;</li>\n\n</div>"
+        },
+        {
+          "text": "FOR RECRUITERS:",
+          "content": "<div>\n\n<li>This position is direct-hire only; unsolicited resumes from recruiters will not be considered and may result in a fee waiver.</li>\n\n</div>"
+        }
+      ],
+      "salaryRange": {
+        "min": 105000,
+        "max": 135000,
+        "currency": "USD",
+        "interval": "per-year-salary"
+      },
+      "salaryDescription": "<div><span style=\"font-size: 16px;\">Position title and compensation will be matched to applicant's experience.</span></div>",
+      "salaryDescriptionPlain": "Position title and compensation will be matched to applicant's experience.\n",
+      "text": "Mechanical Engineer - Customer Projects",
+      "country": "US",
+      "workplaceType": "onsite",
+      "opening": "",
+      "openingPlain": "",
+      "descriptionBody": "<div><span style=\"font-size: 16px;\">We are a well-funded Series A startup on a mission to make e-commerce logistics more human-friendly and efficient with AI-powered robotics.</span></div>\n<div>&nbsp;</div>\n<div><span style=\"font-size: 16px;\">Founded by leading robotics researchers, we are growing our team of dynamic and compassionate tech enthusiasts to deploy human-centered robots at scale. Join us in helping people handle more throughout the supply chain!</span></div>\n<div>&nbsp;</div>\n<div><span style=\"font-size: 16px;\">We are seeking a Mechanical Engineer - Customer Projects to help us design, build, and support scalable robotic systems that empower people to handle more. In this role you will work closely with the VP of Hardware.</span></div>",
+      "descriptionBodyPlain": "We are a well-funded Series A startup on a mission to make e-commerce logistics more human-friendly and efficient with AI-powered robotics.\n \nFounded by leading robotics researchers, we are growing our team of dynamic and compassionate tech enthusiasts to deploy human-centered robots at scale. Join us in helping people handle more throughout the supply chain!\n \nWe are seeking a Mechanical Engineer - Customer Projects to help us design, build, and support scalable robotic systems that empower people to handle more. In this role you will work closely with the VP of Hardware.\n",
+      "hostedUrl": "https://jobs.lever.co/ambirobotics/3b1d169e-5302-488e-b187-095aa364e60f",
+      "applyUrl": "https://jobs.lever.co/ambirobotics/3b1d169e-5302-488e-b187-095aa364e60f/apply"
+    },
+    {
+      "additionalPlain": "Ambi Robotics is an equal opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all employees. We encourage and embrace applicants of all backgrounds to apply! \n \nDisclaimers\nAmbi Robotics provides equal employment opportunities to all employees and applicants for employment and prohibits discrimination and harassment of any type without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws. This policy applies to all terms and conditions of employment, including recruiting, hiring, placement, promotion, termination, layoff, recall, transfer, leaves of absence, compensation and training.\n \nPlease note this job description is not designed to cover or contain a comprehensive listing of activities, duties or responsibilities that are required of the employee for this job. Duties, responsibilities and activities may change at any time with or without notice.\n",
+      "additional": "<div><span style=\"font-size: 10.5pt;\">Ambi Robotics is an equal opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all employees. We encourage and embrace applicants of all backgrounds to apply! </span></div>\n<div>&nbsp;</div>\n<div><strong style=\"font-size: 10.5pt;\">Disclaimers</strong></div>\n<div><em style=\"font-size: 10.5pt;\">Ambi Robotics provides equal employment opportunities to all employees and applicants for employment and prohibits discrimination and harassment of any type without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws. This policy applies to all terms and conditions of employment, including recruiting, hiring, placement, promotion, termination, layoff, recall, transfer, leaves of absence, compensation and training.</em></div>\n<div>&nbsp;</div>\n<div><em style=\"font-size: 10.5pt;\">Please note this job description is not designed to cover or contain a comprehensive listing of activities, duties or responsibilities that are required of the employee for this job. Duties, responsibilities and activities may change at any time with or without notice.</em></div>",
+      "categories": {
+        "commitment": "Full Time",
+        "location": "Berkeley, California",
+        "team": "Product Development",
+        "allLocations": [
+          "Berkeley, California"
+        ]
+      },
+      "createdAt": 1789499694418,
+      "descriptionPlain": "We are a well-funded Series A startup on a mission to make e-commerce logistics more human-friendly and efficient with AI-powered robotics.\n \nFounded by leading robotics researchers, we are growing our team of dynamic and compassionate tech enthusiasts to deploy human-centered robots at scale. Join us in helping people handle more throughout the supply chain!\n \nWe are seeking a Product Manager to join our team as we develop and deploy robots that empower people to handle more. The product manager will focus on system configuration and feature sets required to automate customer use cases. In this role you will work closely with the Director of Product as well as the Sales and Engineering teams.\n",
+      "description": "<div><span style=\"font-size: 16px;\">We are a well-funded Series A startup on a mission to make e-commerce logistics more human-friendly and efficient with AI-powered robotics.</span></div>\n<div>&nbsp;</div>\n<div><span style=\"font-size: 16px;\">Founded by leading robotics researchers, we are growing our team of dynamic and compassionate tech enthusiasts to deploy human-centered robots at scale. Join us in helping people handle more throughout the supply chain!</span></div>\n<div>&nbsp;</div>\n<div><span style=\"font-size: 16px;\">We are seeking a Product Manager to join our team as we develop and deploy robots that empower people to handle more. The product manager will focus on system configuration and feature sets required to automate customer use cases. In this role you will work closely with the Director of Product as well as the Sales and Engineering teams.</span></div>",
+      "id": "b9c943c3-212a-4d5a-9680-d04b1f9097e7",
+      "lists": [
+        {
+          "text": "In this role you will:",
+          "content": "\n<li>Own product management for our robotic automation systems, from scoping deployment-specific statements of work with Sales and customers to defining system layouts, pricing, and requirements across software, scanning, and sortation</li>\n<li>Partner with Engineering to assess the feasibility of new features and mechanical modifications, translating customer requirements into simple, effective solutions</li>\n<li>Act as the product expert for customers and Sales by communicating product and software updates, building customer-facing presentations, and preparing documentation such as spec sheets, integration guides, and operator manuals</li>\n<li>Build customer-specific dashboards and data reports (e.g., Grafana, Python) to track system performance and support customer and internal data requests</li>\n<li>Own sustaining product management by prioritizing support-ticket issues, managing customer feature requests, defining integration plans with customer warehouse management systems, and monitoring system performance for improvement opportunities</li>\n"
+        },
+        {
+          "text": "You are a good fit if you have:",
+          "content": "\n<li>Eagerness to learn, solve challenging problems, and lead with curiosity</li>\n<li>A desire for career growth and ownership of your work</li>\n<li>Excitement about amplifying human potential with state-of-the-art robotics</li>\n<li>A BS in mechanical engineering, software engineering, robotics, or a related field, plus 2+ years of experience as a product manager (hardware product experience strongly preferred)</li>\n<li>Direct experience with warehouse robotics (2 years direct experience, minimum)</li>\n<li>Excellent written, verbal, and presentation skills, with a track record of distilling complex technical information into clear, concise communications and building trust and consensus across sales, engineering, and customer teams</li>\n<li>Strong attention to detail: you don't miss small things that can make or break a project</li>\n<li>(BONUS) Prior experience as a product manager in warehouse robotics, familiarity with WMS integrations, or a portfolio of high-quality technical documentation</li>\n"
+        },
+        {
+          "text": "In addition to competitive compensation, we offer benefits such as:",
+          "content": "\n<li>Health, dental, and vision insurance</li>\n<li>401k with 5% matching by Ambi</li>\n<li>Equity ownership</li>\n<li>Unlimited PTO</li>\n<li>Partial WFH</li>\n<li>Free parking on site at HQ</li>\n<li>Access to a full gym at HQ</li>\n<li>Free lunches 2x per week</li>\n"
+        }
+      ],
+      "salaryRange": {
+        "min": 130000,
+        "max": 150000,
+        "currency": "USD",
+        "interval": "per-year-salary"
+      },
+      "salaryDescription": "<div><span style=\"font-size: 16px;\">Position title and compensation will be matched to applicant's experience.</span></div>",
+      "salaryDescriptionPlain": "Position title and compensation will be matched to applicant's experience.\n",
+      "text": "Product Manager",
+      "country": "US",
+      "workplaceType": "onsite",
+      "opening": "",
+      "openingPlain": "",
+      "descriptionBody": "<div><span style=\"font-size: 16px;\">We are a well-funded Series A startup on a mission to make e-commerce logistics more human-friendly and efficient with AI-powered robotics.</span></div>\n<div>&nbsp;</div>\n<div><span style=\"font-size: 16px;\">Founded by leading robotics researchers, we are growing our team of dynamic and compassionate tech enthusiasts to deploy human-centered robots at scale. Join us in helping people handle more throughout the supply chain!</span></div>\n<div>&nbsp;</div>\n<div><span style=\"font-size: 16px;\">We are seeking a Product Manager to join our team as we develop and deploy robots that empower people to handle more. The product manager will focus on system configuration and feature sets required to automate customer use cases. In this role you will work closely with the Director of Product as well as the Sales and Engineering teams.</span></div>",
+      "descriptionBodyPlain": "We are a well-funded Series A startup on a mission to make e-commerce logistics more human-friendly and efficient with AI-powered robotics.\n \nFounded by leading robotics researchers, we are growing our team of dynamic and compassionate tech enthusiasts to deploy human-centered robots at scale. Join us in helping people handle more throughout the supply chain!\n \nWe are seeking a Product Manager to join our team as we develop and deploy robots that empower people to handle more. The product manager will focus on system configuration and feature sets required to automate customer use cases. In this role you will work closely with the Director of Product as well as the Sales and Engineering teams.\n",
+      "hostedUrl": "https://jobs.lever.co/ambirobotics/b9c943c3-212a-4d5a-9680-d04b1f9097e7",
+      "applyUrl": "https://jobs.lever.co/ambirobotics/b9c943c3-212a-4d5a-9680-d04b1f9097e7/apply"
+    },
+    {
+      "additional": "",
+      "additionalPlain": "",
+      "categories": {
+        "commitment": "Full Time",
+        "location": "Berkeley, California",
+        "team": "Software Development",
+        "allLocations": [
+          "Berkeley, California"
+        ]
+      },
+      "createdAt": 1771874839394,
+      "descriptionPlain": "We are a well-funded startup on a mission to build the nervous system for AI-powered robots in industrial applications.\nFounded by leading robotics researchers, we are growing our dynamic, world-class team to deploy robots at scale. Join us in helping people handle more throughout the supply chain!\nWe are seeking a Senior Robotics Research Engineer to design and develop fundamental new contributions to core robotics libraries and runtime application software for Ambi products, focused on new technology for the future. You will work closely with the Software team and the CTO.\n",
+      "description": "<div>\n<p>We are a well-funded startup on a mission to build the nervous system for<a href=\"https://youtu.be/UOHDlSm-_wo\"> AI-powered robots</a>&nbsp;in industrial applications.</p>\n<p>Founded by leading robotics researchers, we are growing our dynamic, world-class team to deploy robots at scale. Join us in helping people handle more throughout the supply chain!</p>\n<p>We are seeking a Senior Robotics Research Engineer to design and develop fundamental new contributions to core robotics libraries and runtime application software for Ambi products, focused on new technology for the future. You will work closely with the Software team and the CTO.</p>\n</div>",
+      "id": "c0e8416b-9b1a-4cc1-a3d8-bc63a83c538a",
+      "lists": [
+        {
+          "text": "In this role you will:",
+          "content": "\n<li>Independently develop robot applications and capabilities (controls, planning, perception)</li>\n<li>Lead R&amp;D projects for new AI-driven robot skills, powered by foundation models</li>\n<li>Contribute to AmbiOS core libraries in areas such as: (a) scalable AI training, algorithms, models, and evaluation, (b) perception modules, (c) image and point cloud processing, (d) motion planning policies, (e) collision checkers</li>\n<li>Support software deployments to AI-powered robotic systems in production with global brands</li>\n<li>Modify existing software and configurations for new customers</li>\n"
+        },
+        {
+          "text": "You are a good fit if you have:",
+          "content": "\n<li>Eagerness to learn, solve challenging problems, and lead with curiosity</li>\n<li>A desire for career growth, ownership of your work, and making an impact</li>\n<li>Excitement about amplifying human potential with state-of-the-art robotics</li>\n<li>Proficiency in C++, Python, Linux, Git, and, Docker</li>\n<li>Expertise in motion planning, contact physics, machine learning, and computer vision</li>\n<li>Experience in the following areas: robotics (3D rigid geometry, kinematics, motion planning), software architecture, state machines, multi-processing, operating systems (must know UNIX), drivers (cameras, sensors, other equipment), and software update systems</li>\n<li>An MS with four years of experience in commercial robotics software development or equivalent or PhD in a very related subject</li>\n<li>(BONUS) Experience in Rust&nbsp;</li>\n"
+        },
+        {
+          "text": "In addition to competitive compensation, we offer benefits such as:",
+          "content": "\n<li>Health, dental, and vision insurance</li>\n<li>401k with 5% matching by Ambi</li>\n<li>Equity ownership</li>\n<li>Unlimited PTO</li>\n<li>Partial WFH</li>\n<li>Free parking on site at HQ</li>\n<li>Access to a full gym at HQ</li>\n<li>Free lunches 2x per week</li>\n"
+        },
+        {
+          "text": "PLEASE NOTE:",
+          "content": "\n<li>All applications must be submitted online for equitable review. We do not accept or review submissions sent via email, including to individual team members or engineers. This policy ensures a fair and streamlined process for everyone.&nbsp;</li>\n"
+        },
+        {
+          "text": "FOR RECRUITERS:",
+          "content": "\n<li>This position is direct-hire only; unsolicited resumes from recruiters will not be considered and may result in a fee waiver.</li>\n"
+        }
+      ],
+      "salaryRange": {
+        "max": 240000,
+        "currency": "USD",
+        "interval": "per-year-salary",
+        "min": 190000
+      },
+      "text": "Senior Robotics Research Engineer",
+      "country": "US",
+      "workplaceType": "onsite",
+      "opening": "",
+      "openingPlain": "",
+      "descriptionBody": "<div>\n<p>We are a well-funded startup on a mission to build the nervous system for<a href=\"https://youtu.be/UOHDlSm-_wo\"> AI-powered robots</a>&nbsp;in industrial applications.</p>\n<p>Founded by leading robotics researchers, we are growing our dynamic, world-class team to deploy robots at scale. Join us in helping people handle more throughout the supply chain!</p>\n<p>We are seeking a Senior Robotics Research Engineer to design and develop fundamental new contributions to core robotics libraries and runtime application software for Ambi products, focused on new technology for the future. You will work closely with the Software team and the CTO.</p>\n</div>",
+      "descriptionBodyPlain": "We are a well-funded startup on a mission to build the nervous system for AI-powered robots in industrial applications.\nFounded by leading robotics researchers, we are growing our dynamic, world-class team to deploy robots at scale. Join us in helping people handle more throughout the supply chain!\nWe are seeking a Senior Robotics Research Engineer to design and develop fundamental new contributions to core robotics libraries and runtime application software for Ambi products, focused on new technology for the future. You will work closely with the Software team and the CTO.\n",
+      "hostedUrl": "https://jobs.lever.co/ambirobotics/c0e8416b-9b1a-4cc1-a3d8-bc63a83c538a",
+      "applyUrl": "https://jobs.lever.co/ambirobotics/c0e8416b-9b1a-4cc1-a3d8-bc63a83c538a/apply"
+    },
+    {
+      "additionalPlain": "Ambi Robotics is an equal opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all employees. We encourage and embrace applicants of all backgrounds to apply!\n \nPosition title and base compensation will be matched to applicant's experience.\n \nDisclaimers\nAmbi Robotics provides equal employment opportunities to all employees and applicants for employment and prohibits discrimination and harassment of any type without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws. This policy applies to all terms and conditions of employment, including recruiting, hiring, placement, promotion, termination, layoff, recall, transfer, leaves of absence, compensation and training.\n \nPlease note this job description is not designed to cover or contain a comprehensive listing of activities, duties or responsibilities that are required of the employee for this job. Duties, responsibilities and activities may change at any time with or without notice.\n",
+      "additional": "<div><span style=\"font-size: 10.5pt;\">Ambi Robotics is an equal opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all employees. We encourage and embrace applicants of all backgrounds to apply!</span></div>\n<div>&nbsp;</div>\n<div><span style=\"font-size: 10.5pt;\">Position title and base compensation will be matched to applicant's experience.</span></div>\n<div>&nbsp;</div>\n<div><strong style=\"font-size: 10.5pt;\">Disclaimers</strong></div>\n<div><em style=\"font-size: 10.5pt;\">Ambi Robotics provides equal employment opportunities to all employees and applicants for employment and prohibits discrimination and harassment of any type without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws. This policy applies to all terms and conditions of employment, including recruiting, hiring, placement, promotion, termination, layoff, recall, transfer, leaves of absence, compensation and training.</em></div>\n<div>&nbsp;</div>\n<div><em style=\"font-size: 10.5pt;\">Please note this job description is not designed to cover or contain a comprehensive listing of activities, duties or responsibilities that are required of the employee for this job. Duties, responsibilities and activities may change at any time with or without notice.</em></div>",
+      "categories": {
+        "commitment": "Full Time",
+        "location": "Remote",
+        "team": "Business Development",
+        "allLocations": [
+          "Remote"
+        ]
+      },
+      "createdAt": 1789509946289,
+      "descriptionPlain": "We are a fast-paced Series A startup growing our team of dynamic builders, tech-enthusiasts, and compassionate professionals on a mission to deploy AI-powered robotic solutions that make supply chain operations more human-friendly and efficient. \n \nWe're seeking a Solutions Engineer to join our Sales team as we develop and deploy robots that empower people to handle more. The Solutions Engineer will bridge the gap between prospects and engineering, leading technical discovery, designing tailored solutions, and proving out ROI before a robot ever hits the floor. In this role, you will partner closely with the VP of Sales and Director of Sales to drive the technical backbone of our largest, most complex deals.\n",
+      "description": "<div><span style=\"font-size: 16px;\">We are a fast-paced Series A startup growing our team of dynamic builders, tech-enthusiasts, and compassionate professionals on a mission to deploy AI-powered robotic solutions that make supply chain operations more human-friendly and efficient. </span></div>\n<div>&nbsp;</div>\n<div><span style=\"font-size: 16px;\">We're seeking a Solutions Engineer to join our Sales team as we develop and deploy robots that empower people to handle more. The Solutions Engineer will bridge the gap between prospects and engineering, leading technical discovery, designing tailored solutions, and proving out ROI before a robot ever hits the floor. In this role, you will partner closely with the VP of Sales and Director of Sales to drive the technical backbone of our largest, most complex deals.</span></div>",
+      "id": "0b3bbc91-6cfa-4718-b3c1-1da6055ff57e",
+      "lists": [
+        {
+          "text": "In this role you will:",
+          "content": "\n<li>Uncover, understand, and clarify customer requirements pertaining to implementation of warehouse robotics</li>\n<li>Prepare customer-specific proposals and business cases, including system design, key requirements, ROI analysis, and timelines that speak the language of both operations and finance leadership</li>\n<li>Perform site visits at prospective and existing customer facilities to gather requirements and validate application data</li>\n<li>Work with vendors and engineering to scope customer-specific pieces of the solution, such as scan tunnels, input conveyance, grippers, and software integrations</li>\n<li>Specify and carry out customer and application specific test plans</li>\n<li>Build and update customer-facing presentations and proposal materials used in executive-level buying conversations</li>\n<li>Act as a trusted technical advisor to accounts post-close by communicating product updates, explaining machine behavior, and feeding customer and competitive intelligence back to Product</li>\n<li>Support MSA/contract negotiations in collaboration with Engineering and Product, ensuring technical scope is accurately reflected in commercial terms</li>\n"
+        },
+        {
+          "text": "You are a good fit if you have:",
+          "content": "\n<li>Eagerness to learn, solve challenging problems, and lead with curiosity</li>\n<li>A desire for career growth and ownership of your work</li>\n<li>3+ years of experience as a solutions engineer, sales engineer, or applications engineer in warehouse robotics, automation, or material handling, including direct experience writing statements of work and gathering requirements through site visits</li>\n<li>Demonstrated experience supporting sales cycles involving Tier 1 accounts (e.g., Amazon, Walmart, Target, Costco, UPS, FedEx, USPS, DHL, major 3PLs), either as the technical lead or in close partnership with an Account Executive</li>\n<li>A BS in Mechanical Engineering or a related technical field, with strong writing and presentation skills that turn complex technical information into clear, concise communications for engineers and executives alike</li>\n<li>Experience building executive-level business cases and ROI models</li>\n<li>Working familiarity with MSAs/SOWs and multi-site enterprise contract structures, 2D CAD experience (AutoCAD LT, BricsCAD, or similar), and strong Excel or Google Sheets proficiency</li>\n<li>(BONUS) Experience specifying WCS/WMS integrations, familiarity with DC design and operational KPIs, or existing relationships with supply chain and automation leaders at Tier 1 accounts</li>\n\n<div>&nbsp;</div>"
+        },
+        {
+          "text": "In addition to competitive compensation, we offer benefits such as:",
+          "content": "\n<li>Competitive base salary with a commission plan and significant earning potential</li>\n<li>Health, dental, and vision insurance</li>\n<li>401k with 5% matching by Ambi</li>\n<li>Equity ownership</li>\n<li>Unlimited PTO</li>\n"
+        }
+      ],
+      "text": "Solutions Engineer",
+      "country": "US",
+      "workplaceType": "onsite",
+      "opening": "",
+      "openingPlain": "",
+      "descriptionBody": "<div><span style=\"font-size: 16px;\">We are a fast-paced Series A startup growing our team of dynamic builders, tech-enthusiasts, and compassionate professionals on a mission to deploy AI-powered robotic solutions that make supply chain operations more human-friendly and efficient. </span></div>\n<div>&nbsp;</div>\n<div><span style=\"font-size: 16px;\">We're seeking a Solutions Engineer to join our Sales team as we develop and deploy robots that empower people to handle more. The Solutions Engineer will bridge the gap between prospects and engineering, leading technical discovery, designing tailored solutions, and proving out ROI before a robot ever hits the floor. In this role, you will partner closely with the VP of Sales and Director of Sales to drive the technical backbone of our largest, most complex deals.</span></div>",
+      "descriptionBodyPlain": "We are a fast-paced Series A startup growing our team of dynamic builders, tech-enthusiasts, and compassionate professionals on a mission to deploy AI-powered robotic solutions that make supply chain operations more human-friendly and efficient. \n \nWe're seeking a Solutions Engineer to join our Sales team as we develop and deploy robots that empower people to handle more. The Solutions Engineer will bridge the gap between prospects and engineering, leading technical discovery, designing tailored solutions, and proving out ROI before a robot ever hits the floor. In this role, you will partner closely with the VP of Sales and Director of Sales to drive the technical backbone of our largest, most complex deals.\n",
+      "hostedUrl": "https://jobs.lever.co/ambirobotics/0b3bbc91-6cfa-4718-b3c1-1da6055ff57e",
+      "applyUrl": "https://jobs.lever.co/ambirobotics/0b3bbc91-6cfa-4718-b3c1-1da6055ff57e/apply"
+    }
+  ]
+}

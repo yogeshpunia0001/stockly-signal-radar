@@ -1,0 +1,16 @@
+{
+  "signals": [
+    {
+      "signal_id": "manual_daily_shortage_reports",
+      "evidence_quote": "Run daily production cadence (standups, dashboard reviews, escalation), maintain planning artifacts (short-interval schedules, shortage logs, recovery plans)",
+      "confidence": 0.8,
+      "rationale": "The role involves running daily standups and maintaining shortage logs as part of the production cadence."
+    },
+    {
+      "signal_id": "frequent_production_schedule_revisions",
+      "evidence_quote": "Comfortable with high operating tempo, frequent engineering changes, and clear escalation responsibility for production-critical failures.",
+      "confidence": 0.8,
+      "rationale": "Frequent engineering changes and high operating tempo indicate constant adjustments to production schedules."
+    }
+  ]
+}
