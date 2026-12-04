@@ -19061,6 +19061,112 @@
         "errors": 10
       },
       "duration_seconds": 396.7
+    },
+    {
+      "run_id": "dbc577c4b0",
+      "timestamp": "2026-12-04T07:20:25.108696+00:00",
+      "mode": "domain_lookup",
+      "query": "supply chain planner materials manufacturing",
+      "region": "US",
+      "target_domain": "formlabs.com",
+      "target_companies": [],
+      "sources_enabled": [
+        "ats",
+        "sec_edgar"
+      ],
+      "connector_stats": [
+        {
+          "source": "ats_boards",
+          "requests_made": 0,
+          "cache_hits": 1,
+          "docs_fetched": 278,
+          "errors": 0,
+          "retries": 0,
+          "error_messages": []
+        },
+        {
+          "source": "sec_edgar",
+          "requests_made": 4,
+          "cache_hits": 0,
+          "docs_fetched": 0,
+          "errors": 0,
+          "retries": 0,
+          "error_messages": []
+        }
+      ],
+      "total_docs_fetched": 278,
+      "total_cache_hits": 1,
+      "total_requests_made": 4,
+      "total_errors": 0,
+      "total_retries": 0,
+      "signals_detected_raw": 13,
+      "signals_verified": 13,
+      "signals_dropped_unverified": 0,
+      "companies_matched": 1,
+      "companies_filtered_out": 0,
+      "llm_usage": {
+        "model": "gemini-2.5-flash",
+        "calls_made": 0,
+        "cache_hits": 3,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_cost_usd": 0.0,
+        "errors": 0
+      },
+      "duration_seconds": 4.95
+    },
+    {
+      "run_id": "93e4fd6a2f",
+      "timestamp": "2026-12-04T07:23:04.715791+00:00",
+      "mode": "domain_lookup",
+      "query": "supply chain planner materials manufacturing",
+      "region": "US",
+      "target_domain": "formlabs.com",
+      "target_companies": [],
+      "sources_enabled": [
+        "ats",
+        "sec_edgar"
+      ],
+      "connector_stats": [
+        {
+          "source": "ats_boards",
+          "requests_made": 0,
+          "cache_hits": 1,
+          "docs_fetched": 278,
+          "errors": 0,
+          "retries": 0,
+          "error_messages": []
+        },
+        {
+          "source": "sec_edgar",
+          "requests_made": 0,
+          "cache_hits": 4,
+          "docs_fetched": 0,
+          "errors": 0,
+          "retries": 0,
+          "error_messages": []
+        }
+      ],
+      "total_docs_fetched": 278,
+      "total_cache_hits": 5,
+      "total_requests_made": 0,
+      "total_errors": 0,
+      "total_retries": 0,
+      "signals_detected_raw": 13,
+      "signals_verified": 13,
+      "signals_dropped_unverified": 0,
+      "companies_matched": 1,
+      "companies_filtered_out": 0,
+      "llm_usage": {
+        "model": "gemini-2.5-flash",
+        "calls_made": 0,
+        "cache_hits": 3,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_cost_usd": 0.0,
+        "errors": 0
+      },
+      "duration_seconds": 0.93
     }
   ]
 }
